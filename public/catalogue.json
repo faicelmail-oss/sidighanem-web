@@ -22,6 +22,14 @@
         "09:30–18:30",
         "09:30–18:30",
         "closed"
+      ],
+      "email": "contact@chabi-chic.com",
+      "details": [
+        "Showroom consacré aux arts de la table, au linge de maison et à la décoration. Des ateliers de poterie sont également proposés sur réservation.",
+        "Showroom featuring tableware, home textiles and decor. Pottery workshops are also available by reservation."
+      ],
+      "extraSources": [
+        "https://chabi-chic.ma/products/atelier-de-poterie-marrakech-showroom-sidi-ghanem"
       ]
     },
     {
@@ -36,7 +44,11 @@
       "website": "https://creajitmarrakech.com/marrakech/meuble-sidi-ghanem",
       "sourceType": "official",
       "phone": "+212670024757",
-      "coordinates": null
+      "coordinates": null,
+      "details": [
+        "Le fabricant réunit son atelier et son showroom au 82 rue Sidi Ghanem. Il propose des meubles, ainsi que des réalisations sur mesure.",
+        "The maker combines its workshop and showroom at 82 Rue Sidi Ghanem, with furniture and custom projects."
+      ]
     },
     {
       "id": "scenes-de-lin",
@@ -59,6 +71,10 @@
         "09:30–13:30 / 15:30–19:30",
         "09:30–13:30 / 15:30–19:30",
         null
+      ],
+      "details": [
+        "Le showroom accompagne les projets d’aménagement et de décoration avec du mobilier et des textiles personnalisés.",
+        "The showroom supports interior design projects with bespoke furniture and textiles."
       ]
     },
     {
@@ -82,7 +98,13 @@
         "10:00–18:00",
         "10:00–18:00",
         "closed"
-      ]
+      ],
+      "email": "hello@marrakine.com",
+      "details": [
+        "Le showroom présente les tapis de la marque, avec possibilité de rendez-vous en dehors des horaires annoncés.",
+        "The showroom displays the brand’s rugs, with appointments available outside published hours."
+      ],
+      "mapLink": "https://maps.app.goo.gl/e6SDeMfu8SsUeCfv9"
     },
     {
       "id": "youssef-impressions",
@@ -96,7 +118,12 @@
       "website": "https://www.youssefimpressions.ma/qui-sommes-nous.html",
       "sourceType": "official",
       "phone": "+212524336560",
-      "coordinates": null
+      "coordinates": null,
+      "email": "contact@youssefimpressions.ma",
+      "details": [
+        "Imprimerie offset et numérique réalisant des supports administratifs, commerciaux et d’emballage.",
+        "Offset and digital printer producing business, marketing and packaging materials."
+      ]
     },
     {
       "id": "event-print",
@@ -110,7 +137,12 @@
       "website": "https://eventprint.ma/",
       "sourceType": "official",
       "phone": "+212524355135",
-      "coordinates": null
+      "coordinates": null,
+      "email": "contact@eventprint.ma",
+      "details": [
+        "Imprimerie proposant des travaux offset, UV et numériques, ainsi que du packaging et de la signalétique.",
+        "Printing workshop offering offset, UV and digital printing plus packaging and signage."
+      ]
     },
     {
       "id": "4s-print",
@@ -147,6 +179,11 @@
         "07:00–19:00",
         "07:00–18:00",
         "closed"
+      ],
+      "email": "contact@marrakechfinefood.com",
+      "details": [
+        "Épicerie fine avec comptoir de boissons, sandwicherie, boulangerie et pâtisserie. Le showroom propose également thés, cafés et gourmandises.",
+        "Gourmet shop with a drinks counter, sandwiches, baked goods and pastries. The showroom also offers tea, coffee and confectionery."
       ]
     },
     {
@@ -161,7 +198,12 @@
       "website": "https://studio-lid.com/contact/",
       "sourceType": "official",
       "phone": "",
-      "coordinates": null
+      "coordinates": null,
+      "email": "info@studiolid.com",
+      "details": [
+        "Atelier et showroom spécialisés dans les tapis marocains, notamment les tissages et créations sur mesure.",
+        "Workshop and showroom specialising in Moroccan rugs, including woven and bespoke pieces."
+      ]
     },
     {
       "id": "tapis-marocain",
@@ -212,6 +254,14 @@
         "10:00–18:00",
         "10:00–18:00",
         "appointment"
+      ],
+      "email": "direction@designandco-art.com",
+      "details": [
+        "Galerie d’art contemporain présentant peinture, sculpture, photographie et autres disciplines. Le site annonce des places de stationnement et deux places adaptées à proximité de l’entrée.",
+        "Contemporary art gallery presenting painting, sculpture, photography and other media. The gallery lists parking, including two accessible spaces by the entrance."
+      ],
+      "extraSources": [
+        "https://designandco-art.com/"
       ]
     },
     {
@@ -240,7 +290,20 @@
       "website": "https://www.tribaliste.com/fr/studio/",
       "sourceType": "official",
       "phone": "",
-      "coordinates": null
+      "coordinates": null,
+      "hours": [
+        "09:30–18:00",
+        "09:30–18:00",
+        "09:30–18:00",
+        "09:30–18:00",
+        "09:30–18:00",
+        "09:30–17:00",
+        "closed"
+      ],
+      "details": [
+        "The Lab est le studio de création et showroom de Tribaliste, dédié au tapis et aux œuvres textiles personnalisées.",
+        "The Lab is Tribaliste’s design studio and showroom, focusing on rugs and bespoke textile works."
+      ]
     },
     {
       "id": "retroplus",
@@ -254,7 +317,11 @@
       "website": "https://retroplus.ma/fr/contact-retroplus",
       "sourceType": "official",
       "phone": "",
-      "coordinates": null
+      "coordinates": null,
+      "details": [
+        "Showroom de meubles et luminaires inspirés du design. Le site présente des collections de chaises, canapés et tables.",
+        "Showroom of design-inspired furniture and lighting, including chairs, sofas and tables."
+      ]
     },
     {
       "id": "alu-inc",
@@ -296,7 +363,15 @@
       "website": "https://proec.ma/",
       "sourceType": "official",
       "phone": "+212606552044",
-      "coordinates": null
+      "coordinates": null,
+      "email": "contact@proec.ma",
+      "details": [
+        "Le fabricant dispose d’un showroom, d’un atelier et d’un espace de stockage dans le quartier. Ses collections couvrent les salons, salles à manger, chambres et le mobilier extérieur.",
+        "The maker has a showroom, workshop and storage facilities in the district. Its collections span living rooms, dining rooms, bedrooms and outdoor furniture."
+      ],
+      "extraSources": [
+        "https://proec.ma/pages/showroom"
+      ]
     },
     {
       "id": "sketch-design",
@@ -421,7 +496,8 @@
         "10:00–18:00",
         "10:00–15:00",
         "closed"
-      ]
+      ],
+      "email": "contact@magasingeneral-marrakech.com"
     },
     {
       "id": "atelier-balagan",
@@ -444,7 +520,8 @@
         "09:00–18:00",
         "09:00–13:00",
         "appointment"
-      ]
+      ],
+      "email": "contact@atelierbalagan.com"
     },
     {
       "id": "atelier-landon",
@@ -458,7 +535,11 @@
       "website": "https://atelierlandon.com/",
       "sourceType": "official",
       "phone": "+212663727002",
-      "coordinates": null
+      "coordinates": null,
+      "details": [
+        "L’atelier réunit des collections de mobilier, luminaires et quincaillerie décorative.",
+        "The workshop produces collections of furniture, lighting and decorative hardware."
+      ]
     },
     {
       "id": "the-boho-lab",
@@ -550,8 +631,25 @@
       "source": "https://www.ateliermaloukti.com/",
       "website": "https://www.ateliermaloukti.com/",
       "sourceType": "official",
-      "phone": "",
-      "coordinates": null
+      "phone": "+212693954446",
+      "coordinates": null,
+      "email": "ateliermaloukti@gmail.com",
+      "hours": [
+        "10:30–18:00",
+        "10:30–18:00",
+        "10:30–18:00",
+        "10:30–18:00",
+        "10:30–18:00",
+        "10:30–15:30",
+        null
+      ],
+      "extraSources": [
+        "https://www.ateliermaloukti.com/en/pages/contact"
+      ],
+      "details": [
+        "L’atelier présente des carreaux de zellige, des échantillons de teintes et des tables. Les pièces peuvent être commandées sur mesure.",
+        "The workshop displays zellige tiles, colour samples and tables. Custom pieces can be ordered."
+      ]
     },
     {
       "id": "cartier-saada",
@@ -607,7 +705,13 @@
       "website": "https://www.maison-nicole.com/contact/",
       "sourceType": "official",
       "phone": "+212524356277",
-      "coordinates": null
+      "coordinates": null,
+      "email": "contact@maison-nicole.com",
+      "mapLink": "https://maps.app.goo.gl/SfbtnLDCf71nmfycA",
+      "visit": [
+        "Sur rendez-vous",
+        "By appointment"
+      ]
     },
     {
       "id": "ilmatex",
@@ -654,16 +758,26 @@
     {
       "id": "acotec",
       "name": "ACOTEC",
-      "category": "industry",
+      "category": "design",
       "lot": "95",
       "street": "",
-      "fr": "Équipements et showroom",
-      "en": "Equipment and showroom",
+      "fr": "Mobilier de bureau et aménagement",
+      "en": "Office furniture and interiors",
       "source": "https://acotec.ma/contact/",
       "website": "https://acotec.ma/contact/",
       "sourceType": "official",
       "phone": "+212524336419",
-      "coordinates": null
+      "coordinates": null,
+      "email": "acotec.acotec@gmail.com",
+      "hours": [
+        "08:00–19:00",
+        "08:00–19:00",
+        "08:00–19:00",
+        "08:00–19:00",
+        "08:00–19:00",
+        "08:30–12:30",
+        null
+      ]
     },
     {
       "id": "dome-living-berberpoint",
@@ -785,11 +899,12 @@
       "street": "",
       "fr": "Création de mode",
       "en": "Fashion design",
-      "source": "https://sidi-ghanem.com/the-makers/",
-      "website": "",
-      "sourceType": "directory",
+      "source": "https://www.themakersmarrakech.com/pages/appointment-contact",
+      "website": "https://www.themakersmarrakech.com/pages/appointment-contact",
+      "sourceType": "official",
       "phone": "+212652951508",
-      "coordinates": null
+      "coordinates": null,
+      "email": "contact@themakersmarrakech.com"
     },
     {
       "id": "galerie-f",
@@ -1090,42 +1205,6 @@
       "phone": ""
     },
     {
-      "id": "smakatak",
-      "name": "Smakatak",
-      "category": "other",
-      "lot": "",
-      "street": "",
-      "fr": "",
-      "en": "",
-      "source": "https://www.openstreetmap.org/way/904393728",
-      "website": "",
-      "sourceType": "osm",
-      "mapId": "way/904393728",
-      "coordinates": [
-        -8.047813175,
-        31.67564235
-      ],
-      "phone": ""
-    },
-    {
-      "id": "ajid",
-      "name": "ajid",
-      "category": "other",
-      "lot": "",
-      "street": "Rue Principale",
-      "fr": "",
-      "en": "",
-      "source": "https://www.openstreetmap.org/way/1225903243",
-      "website": "",
-      "sourceType": "osm",
-      "mapId": "way/1225903243",
-      "coordinates": [
-        -8.045251261538462,
-        31.672753784615388
-      ],
-      "phone": ""
-    },
-    {
       "id": "lrnce-studio",
       "name": "LRNCE Studio",
       "category": "design",
@@ -1138,10 +1217,669 @@
       "sourceType": "official",
       "mapId": "directory/lrnce-59",
       "coordinates": [
-        -8.0481564,
-        31.6761604
+        -8.0483066,
+        31.6760371
       ],
-      "phone": ""
+      "phone": "+212524200108",
+      "hours": [
+        "10:00–13:00 / 14:00–18:00",
+        "10:00–13:00 / 14:00–18:00",
+        "10:00–13:00 / 14:00–18:00",
+        "10:00–13:00 / 14:00–18:00",
+        "10:00–13:00 / 14:00–18:00",
+        null,
+        null
+      ],
+      "details": [
+        "Studio et boutique de céramiques, textiles, objets et œuvres décoratives. Les horaires du samedi et du Ramadan peuvent varier; vérifier auprès du studio.",
+        "Studio and store for ceramics, textiles, objects and decorative artwork. Saturday and Ramadan opening hours may vary; check with the studio."
+      ],
+      "extraSources": [
+        "https://lrnce.com/our-studio/"
+      ]
+    },
+    {
+      "id": "biocylab",
+      "name": "BIOCYLAB",
+      "category": "industry",
+      "lot": "22, zone 3",
+      "street": "",
+      "fr": "Laboratoire cosmétique",
+      "en": "Cosmetics laboratory",
+      "source": "https://biocylab.com/contact",
+      "website": "https://biocylab.com/contact",
+      "sourceType": "official",
+      "phone": "+212660897229",
+      "email": "contact@biocylab.com",
+      "coordinates": null
+    },
+    {
+      "id": "moroccan-travertine",
+      "name": "Moroccan Travertine",
+      "category": "design",
+      "lot": "45",
+      "street": "",
+      "fr": "Atelier de pierre et showroom",
+      "en": "Stone workshop and showroom",
+      "source": "https://moroccantravertine.com/contact",
+      "website": "https://moroccantravertine.com/contact",
+      "sourceType": "official",
+      "phone": "",
+      "email": "",
+      "coordinates": null
+    },
+    {
+      "id": "rigotang-art-gallery",
+      "name": "Rigotang Art Gallery",
+      "category": "art",
+      "lot": "",
+      "street": "",
+      "fr": "Galerie sur rendez-vous",
+      "en": "Art gallery by appointment",
+      "source": "https://rigotanggallery.com/contact",
+      "website": "https://rigotanggallery.com/contact",
+      "sourceType": "official",
+      "phone": "+212667244809",
+      "email": "hello@rigotang.com",
+      "coordinates": null,
+      "visit": [
+        "Sur rendez-vous uniquement",
+        "By appointment only"
+      ],
+      "details": [
+        "La galerie développe des expositions, résidences d’artistes et commandes d’art contemporain. Les visites du lieu se font sur rendez-vous.",
+        "The gallery develops exhibitions, artist residencies and contemporary art commissions. Visits are by appointment."
+      ]
+    },
+    {
+      "id": "odora-marrakech",
+      "name": "Odora Marrakech",
+      "category": "beauty",
+      "lot": "257",
+      "street": "",
+      "fr": "Parfums d’ambiance",
+      "en": "Home fragrance",
+      "source": "https://odoramarrakech.com/pages/contact",
+      "website": "https://odoramarrakech.com/pages/contact",
+      "sourceType": "official",
+      "phone": "",
+      "email": "",
+      "coordinates": null
+    },
+    {
+      "id": "dar-cuisines",
+      "name": "Dar Cuisines",
+      "category": "design",
+      "lot": "175",
+      "street": "",
+      "fr": "Cuisines, dressings et aménagement",
+      "en": "Kitchens, wardrobes and interiors",
+      "source": "https://dar-cuisines.com/contact/",
+      "website": "https://dar-cuisines.com/contact/",
+      "sourceType": "official",
+      "phone": "+212672613707",
+      "email": "",
+      "coordinates": null,
+      "details": [
+        "Fabrication et aménagement de cuisines, dressings, salles de bains, bibliothèques et portes.",
+        "Manufacture and installation of kitchens, wardrobes, bathrooms, bookcases and doors."
+      ]
+    },
+    {
+      "id": "c-lab-dermatology-292",
+      "name": "C-Lab Dermatology 292",
+      "category": "beauty",
+      "lot": "292",
+      "street": "",
+      "fr": "Showroom de produits cosmétiques",
+      "en": "Cosmetics showroom",
+      "source": "https://clab-derm.com/contact-us/",
+      "website": "https://clab-derm.com/contact-us/",
+      "sourceType": "official",
+      "phone": "+212524335440",
+      "email": "contact@clab-derm.com",
+      "coordinates": null
+    },
+    {
+      "id": "alqasr",
+      "name": "ALQASR",
+      "category": "design",
+      "lot": "12 Rue des Ateliers",
+      "street": "",
+      "fr": "Portes et miroirs sur mesure",
+      "en": "Custom doors and mirrors",
+      "source": "https://alqasrmorocco.com/contact/",
+      "website": "https://alqasrmorocco.com/contact/",
+      "sourceType": "official",
+      "phone": "+212606530938",
+      "email": "contact@alqasrmorocco.com",
+      "coordinates": null,
+      "hours": [
+        "09:00–18:00",
+        "09:00–18:00",
+        "09:00–18:00",
+        "09:00–18:00",
+        "09:00–18:00",
+        "09:00–18:00",
+        null
+      ]
+    },
+    {
+      "id": "la-marrakechoise",
+      "name": "La Marrakechoise",
+      "category": "design",
+      "lot": "30–33",
+      "street": "",
+      "fr": "Mobilier sur mesure",
+      "en": "Custom furniture",
+      "source": "https://www.lamarrakechoise.com/contact",
+      "website": "https://www.lamarrakechoise.com/contact",
+      "sourceType": "official",
+      "phone": "+212644021099",
+      "email": "",
+      "coordinates": null,
+      "hours": [
+        "10:00–18:00",
+        "10:00–18:00",
+        "10:00–18:00",
+        "10:00–18:00",
+        "10:00–18:00",
+        "10:00–13:00",
+        null
+      ]
+    },
+    {
+      "id": "caisson-meuble",
+      "name": "Caisson Meuble",
+      "category": "design",
+      "lot": "351",
+      "street": "",
+      "fr": "Cuisines et menuiserie",
+      "en": "Kitchen cabinets and joinery",
+      "source": "https://www.caissonmeuble.com/contact/",
+      "website": "https://www.caissonmeuble.com/contact/",
+      "sourceType": "official",
+      "phone": "+212664854412",
+      "email": "info@caissonmeuble.com",
+      "coordinates": null,
+      "hours": [
+        "08:00–18:30",
+        "08:00–18:30",
+        "08:00–18:30",
+        "08:00–18:30",
+        "08:00–18:30",
+        "08:00–18:30",
+        null
+      ]
+    },
+    {
+      "id": "cote-bougie",
+      "name": "Côté Bougie",
+      "category": "design",
+      "lot": "457",
+      "street": "",
+      "fr": "Bougies artisanales",
+      "en": "Artisan candles",
+      "source": "https://www.marrakechcode.com/cote-bougies/",
+      "website": "",
+      "sourceType": "directory",
+      "phone": "+212524335764",
+      "email": "cotebougie@gmail.com",
+      "coordinates": null
+    },
+    {
+      "id": "megaconfort",
+      "name": "MegaConfort",
+      "category": "design",
+      "lot": "170",
+      "street": "",
+      "fr": "Aménagement de cuisines",
+      "en": "Kitchen design",
+      "source": "https://www.megaconfort.ma/contact.html",
+      "website": "https://www.megaconfort.ma/contact.html",
+      "sourceType": "official",
+      "phone": "+212524358090",
+      "email": "",
+      "coordinates": null
+    },
+    {
+      "id": "kech-design",
+      "name": "Kech Design",
+      "category": "design",
+      "lot": "214",
+      "street": "",
+      "fr": "Cuisines et aménagement intérieur",
+      "en": "Kitchens and interior design",
+      "source": "https://www.kechdesign.ma/contact.html",
+      "website": "https://www.kechdesign.ma/contact.html",
+      "sourceType": "official",
+      "phone": "+212661709286",
+      "email": "contact@kechdesign.ma",
+      "coordinates": null
+    },
+    {
+      "id": "ar-chic",
+      "name": "AR’CHIC",
+      "category": "design",
+      "lot": "",
+      "street": "",
+      "fr": "Showroom de décoration",
+      "en": "Interior design showroom",
+      "source": "https://archic.ma/marrakech/",
+      "website": "https://archic.ma/marrakech/",
+      "sourceType": "official",
+      "phone": "",
+      "email": "contact@ar-chic.ma",
+      "coordinates": null
+    },
+    {
+      "id": "purnaturel",
+      "name": "Purnaturel",
+      "category": "beauty",
+      "lot": "257",
+      "street": "",
+      "fr": "Produits cosmétiques",
+      "en": "Cosmetics",
+      "source": "https://www.purnaturel.ma/pages/contact",
+      "website": "https://www.purnaturel.ma/pages/contact",
+      "sourceType": "official",
+      "phone": "+212524331023",
+      "email": "contact.purnatuel@gmail.com",
+      "coordinates": null,
+      "visit": [
+        "Horaires contradictoires publiés; contacter le magasin",
+        "Conflicting published hours; contact the shop"
+      ]
+    },
+    {
+      "id": "be-artisan",
+      "name": "Be Artisan",
+      "category": "industry",
+      "lot": "5, route de Safi",
+      "street": "",
+      "fr": "Laboratoire cosmétique",
+      "en": "Cosmetics laboratory",
+      "source": "https://laboratoire-be-artisan.com/a-propos-be-artisan-laboratoire-cosmetique-maroc/",
+      "website": "https://laboratoire-be-artisan.com/a-propos-be-artisan-laboratoire-cosmetique-maroc/",
+      "sourceType": "official",
+      "phone": "+212661331281",
+      "email": "contact@be-artisan.com",
+      "coordinates": null
+    },
+    {
+      "id": "sitaara-couture",
+      "name": "Sitaara Couture",
+      "category": "fashion",
+      "lot": "606 Al Massar",
+      "street": "",
+      "fr": "Confection textile",
+      "en": "Textile manufacturing",
+      "source": "https://www.sitaara-couture.com/",
+      "website": "https://www.sitaara-couture.com/",
+      "sourceType": "official",
+      "phone": "+212524205386",
+      "email": "",
+      "coordinates": null,
+      "details": [
+        "L’atelier fabrique des vêtements et articles en textile pour des clients professionnels et particuliers, avec prototypage et finitions à la main lorsque nécessaire.",
+        "The workshop manufactures clothing and textile goods for professional and private customers, including prototyping and hand finishing where required."
+      ]
+    },
+    {
+      "id": "topolina",
+      "name": "Topolina",
+      "category": "fashion",
+      "lot": "369",
+      "street": "",
+      "fr": "Mode et accessoires",
+      "en": "Fashion and accessories",
+      "source": "https://shoptopolina.com/contactez-nous/",
+      "website": "https://shoptopolina.com/contactez-nous/",
+      "sourceType": "official",
+      "phone": "",
+      "email": "",
+      "coordinates": null,
+      "details": [
+        "La marque dispose d’une adresse à Sidi Ghanem et d’une autre à Dar El Bacha. Cette fiche concerne uniquement celle de Sidi Ghanem.",
+        "The brand lists a location in Sidi Ghanem and another in Dar El Bacha. This profile covers only Sidi Ghanem."
+      ]
+    },
+    {
+      "id": "the-atlas-craft",
+      "name": "The Atlas Craft",
+      "category": "design",
+      "lot": "",
+      "street": "",
+      "fr": "Ébénisterie sur mesure",
+      "en": "Custom cabinetry",
+      "source": "https://theatlascraft.com/",
+      "website": "https://theatlascraft.com/",
+      "sourceType": "official",
+      "phone": "",
+      "email": "contact@theatlascraft.com",
+      "coordinates": null
+    },
+    {
+      "id": "rpm-garage",
+      "name": "RPM Garage",
+      "category": "auto",
+      "lot": "162",
+      "street": "",
+      "fr": "Garage automobile",
+      "en": "Auto repair garage",
+      "source": "https://rpmgarage-marrakech.com/rpm-contact/",
+      "website": "https://rpmgarage-marrakech.com/rpm-contact/",
+      "sourceType": "official",
+      "phone": "+212524358194",
+      "email": "contact@rpmgarage-marrakech.com",
+      "coordinates": null,
+      "hours": [
+        "08:30–12:30 / 14:00–17:30",
+        "08:30–12:30 / 14:00–17:30",
+        "08:30–12:30 / 14:00–17:30",
+        "08:30–12:30 / 14:00–17:30",
+        "08:30–12:30 / 14:00–17:30",
+        "08:30–12:30",
+        null
+      ]
+    },
+    {
+      "id": "au-sable-blanc",
+      "name": "Au Sable Blanc",
+      "category": "design",
+      "lot": "276 B",
+      "street": "",
+      "fr": "Concept store artisanal",
+      "en": "Craft concept store",
+      "source": "https://ausableblanc.wixsite.com/au-sable-blanc",
+      "website": "https://ausableblanc.wixsite.com/au-sable-blanc",
+      "sourceType": "official",
+      "phone": "",
+      "email": "",
+      "coordinates": null
+    },
+    {
+      "id": "camiverre",
+      "name": "CAMIVERRE",
+      "category": "industry",
+      "lot": "274 Alkaram",
+      "street": "",
+      "fr": "Produits et travaux en verre",
+      "en": "Glass products and installation",
+      "source": "https://camiverre.com/contact-info/",
+      "website": "https://camiverre.com/contact-info/",
+      "sourceType": "official",
+      "phone": "+212524356879",
+      "email": "contact@camiverre.com",
+      "coordinates": null
+    },
+    {
+      "id": "hesperis-coffee-factory",
+      "name": "HESPERIS Coffee Factory",
+      "category": "food",
+      "lot": "243",
+      "street": "",
+      "fr": "Café et torréfaction",
+      "en": "Coffee factory and café",
+      "source": "https://hesperis.ma/contact-hours",
+      "website": "https://hesperis.ma/contact-hours",
+      "sourceType": "official",
+      "phone": "+212524202202",
+      "email": "info@hesperis.ma",
+      "coordinates": [
+        -8.04587,
+        31.67193
+      ],
+      "mapId": "directory/hesperis-243",
+      "hours": [
+        "08:00–19:00",
+        "08:00–19:00",
+        "08:00–19:00",
+        "08:00–19:00",
+        "08:00–19:00",
+        null,
+        "closed"
+      ]
+    },
+    {
+      "id": "l-as-du-carrelage",
+      "name": "L’As du Carrelage",
+      "category": "industry",
+      "lot": "25, zone 3",
+      "street": "",
+      "fr": "Carrelage et sanitaire",
+      "en": "Tiles and sanitary ware",
+      "source": "https://asducarrelage.com/",
+      "website": "https://asducarrelage.com/",
+      "sourceType": "official",
+      "phone": "",
+      "email": "contact@asducarrelage.com",
+      "coordinates": null
+    },
+    {
+      "id": "atelier-zellige",
+      "name": "Atelier Zellige",
+      "category": "design",
+      "lot": "230",
+      "street": "",
+      "fr": "Zellige artisanal",
+      "en": "Handcrafted zellige tiles",
+      "source": "https://zelijmaroc.com/",
+      "website": "https://zelijmaroc.com/",
+      "sourceType": "official",
+      "phone": "",
+      "email": "",
+      "coordinates": null
+    },
+    {
+      "id": "kim-garo",
+      "name": "Kim & Garo",
+      "category": "design",
+      "lot": "221",
+      "street": "",
+      "fr": "Ameublement et agencement",
+      "en": "Furniture and interior fitting",
+      "source": "https://kimetgaro.com/contact/",
+      "website": "https://kimetgaro.com/contact/",
+      "sourceType": "official",
+      "phone": "",
+      "email": "",
+      "coordinates": null
+    },
+    {
+      "id": "ottoman-interior",
+      "name": "Ottoman Interior",
+      "category": "design",
+      "lot": "266",
+      "street": "",
+      "fr": "Mobilier sur mesure",
+      "en": "Custom furniture",
+      "source": "https://www.ottomaninterior.com/",
+      "website": "https://www.ottomaninterior.com/",
+      "sourceType": "official",
+      "phone": "",
+      "email": "",
+      "coordinates": null
+    },
+    {
+      "id": "koala-pvc",
+      "name": "Koala PVC",
+      "category": "industry",
+      "lot": "46, zone 3",
+      "street": "",
+      "fr": "Profilés et showroom PVC",
+      "en": "PVC profiles and showroom",
+      "source": "https://koalapvc.com/contact/",
+      "website": "https://koalapvc.com/contact/",
+      "sourceType": "official",
+      "phone": "",
+      "email": "",
+      "coordinates": null
+    },
+    {
+      "id": "com-to-print",
+      "name": "Com To Print",
+      "category": "industry",
+      "lot": "25 Taissir",
+      "street": "",
+      "fr": "Impression et communication",
+      "en": "Printing and communication",
+      "source": "https://www.comtoprint.ma/fr/contact/3",
+      "website": "https://www.comtoprint.ma/fr/contact/3",
+      "sourceType": "official",
+      "phone": "",
+      "email": "contact@comtoprint.ma",
+      "coordinates": null
+    },
+    {
+      "id": "kasbah-design",
+      "name": "Kasbah Design",
+      "category": "design",
+      "lot": "533",
+      "street": "",
+      "fr": "Mobilier et atelier",
+      "en": "Furniture and workshop",
+      "source": "https://sidi-ghanem.com/kasbah-design/",
+      "website": "",
+      "sourceType": "directory",
+      "phone": "",
+      "email": "contact@kasbah-design.com",
+      "coordinates": null
+    },
+    {
+      "id": "gouartech",
+      "name": "GouarTech",
+      "category": "services",
+      "lot": "14 Al Karam",
+      "street": "",
+      "fr": "Services informatiques",
+      "en": "IT services",
+      "source": "https://www.gouartech.com/contact/",
+      "website": "https://www.gouartech.com/contact/",
+      "sourceType": "official",
+      "phone": "+212715581350",
+      "email": "contact@gouartech.com",
+      "coordinates": null
+    },
+    {
+      "id": "losning-company",
+      "name": "Lösning Company",
+      "category": "services",
+      "lot": "150",
+      "street": "",
+      "fr": "Showroom technologique",
+      "en": "Technology showroom",
+      "source": "https://www.losningcompany.com/showroom",
+      "website": "https://www.losningcompany.com/showroom",
+      "sourceType": "official",
+      "phone": "",
+      "email": "contact@losningcompany.com",
+      "coordinates": null
+    },
+    {
+      "id": "sbcit",
+      "name": "SBCIT",
+      "category": "industry",
+      "lot": "459 Almassar",
+      "street": "",
+      "fr": "Équipements industriels",
+      "en": "Industrial equipment",
+      "source": "https://sbcit.ma/contact/",
+      "website": "https://sbcit.ma/contact/",
+      "sourceType": "official",
+      "phone": "",
+      "email": "",
+      "coordinates": null
+    },
+    {
+      "id": "aquaplast",
+      "name": "Aquaplast",
+      "category": "industry",
+      "lot": "425",
+      "street": "",
+      "fr": "Équipements et produits plastiques",
+      "en": "Plastic products and equipment",
+      "source": "https://aquaplast.ma/contact-2/",
+      "website": "https://aquaplast.ma/contact-2/",
+      "sourceType": "official",
+      "phone": "",
+      "email": "",
+      "coordinates": null
+    },
+    {
+      "id": "insideast",
+      "name": "Insideast",
+      "category": "design",
+      "lot": "30, bureau 5",
+      "street": "",
+      "fr": "Entreprise de décoration",
+      "en": "Home design business",
+      "source": "https://www.insideast.com/pages/contact",
+      "website": "https://www.insideast.com/pages/contact",
+      "sourceType": "official",
+      "phone": "",
+      "email": "contact@insideast.com",
+      "coordinates": null
+    },
+    {
+      "id": "kifcom-360",
+      "name": "Kifcom 360",
+      "category": "services",
+      "lot": "208, bureau DH7",
+      "street": "",
+      "fr": "Agence de communication",
+      "en": "Communication agency",
+      "source": "https://kifcom360.com/mentions-legales/",
+      "website": "https://kifcom360.com/mentions-legales/",
+      "sourceType": "official",
+      "phone": "",
+      "email": "contact@kifcom360.com",
+      "coordinates": null
+    },
+    {
+      "id": "marrakech-fournitures-equipements",
+      "name": "Marrakech Fournitures Équipements",
+      "category": "industry",
+      "lot": "89",
+      "street": "",
+      "fr": "Fournitures et équipements",
+      "en": "Supplies and equipment",
+      "source": "https://www.mfe.ma/contact/",
+      "website": "https://www.mfe.ma/contact/",
+      "sourceType": "official",
+      "phone": "",
+      "email": "",
+      "coordinates": null
+    },
+    {
+      "id": "impelab",
+      "name": "Impelab",
+      "category": "services",
+      "lot": "7, zone 3",
+      "street": "",
+      "fr": "Laboratoire d’essais",
+      "en": "Testing laboratory",
+      "source": "https://tools.cofrac.fr/fr/organismes/fiche.php?entite_id=11113897",
+      "website": "",
+      "sourceType": "directory",
+      "phone": "+212524336378",
+      "email": "contact@impelab.com",
+      "coordinates": null
+    },
+    {
+      "id": "stella-cadente",
+      "name": "Stella Cadente",
+      "category": "design",
+      "lot": "314",
+      "street": "",
+      "fr": "Showroom de création",
+      "en": "Design showroom",
+      "source": "https://sidi-ghanem.com/stella-cadente/",
+      "website": "",
+      "sourceType": "directory",
+      "phone": "",
+      "email": "",
+      "coordinates": null
     }
   ]
 }

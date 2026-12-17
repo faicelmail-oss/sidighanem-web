@@ -1,0 +1,5 @@
+# Sidi Ghanem profile standard
+
+Waterfront.fr is the product reference. Preserve existing FR/EN profile URLs, paired languages, accessible tab navigation, clear location and category, practical information, explicit seven-day hours (unknown when unsupported), direct contact, sources and consultation dates, relevant related listings and map-to-profile navigation. Do not invent prices, hours, coordinates, images, reviews or access conditions. Use real establishment photography only when reuse rights or owner permission is clear. No generic images presented as a business.
+
+Catalogue source of truth: public/catalogue.json. Mapping source: public/district.json; only sourced coordinates, never a district centroid used as a business pin. Each catalogue entry must have unique id, source URL, source type, bilingual label, category and location qualifier. Existing user saves, comparisons and visit notes are browser-local, not accounts or public reviews. Public reviews, claims, moderation and member accounts require a persistent backend; never simulate public submissions. Maintain the same shared CSS and profile interactions for every future listing.
