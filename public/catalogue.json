@@ -146,13 +146,18 @@
       "website": "https://eventprint.ma/",
       "sourceType": "official",
       "phone": "+212524355135",
-      "coordinates": null,
+      "coordinates": [
+        -8.0460474,
+        31.6732234
+      ],
       "email": "contact@eventprint.ma",
       "details": [
         "Imprimerie proposant des travaux offset, UV et numériques, ainsi que du packaging et de la signalétique.",
         "Printing workshop offering offset, UV and digital printing plus packaging and signage."
       ],
-      "ar": "طباعة ولافتات"
+      "ar": "طباعة ولافتات",
+      "coordinateSource": "https://maps.app.goo.gl/gm5NgczETUyq2meX8",
+      "placement": "mapped-point"
     },
     {
       "id": "4s-print",
@@ -570,12 +575,17 @@
       "website": "https://atelierlandon.com/",
       "sourceType": "official",
       "phone": "+212663727002",
-      "coordinates": null,
+      "coordinates": [
+        -8.0428188,
+        31.6695629
+      ],
       "details": [
         "L’atelier réunit des collections de mobilier, luminaires et quincaillerie décorative.",
         "The workshop produces collections of furniture, lighting and decorative hardware."
       ],
-      "ar": "أثاث وإنارة وإكسسوارات"
+      "ar": "أثاث وإنارة وإكسسوارات",
+      "coordinateSource": "https://maps.app.goo.gl/oUDNP8e7s4xPR51T9",
+      "placement": "mapped-point"
     },
     {
       "id": "the-boho-lab",
@@ -730,8 +740,13 @@
       "website": "https://www.studiorachad.com/",
       "sourceType": "official",
       "phone": "",
-      "coordinates": null,
-      "ar": "عمارة داخلية وتصميم"
+      "coordinates": [
+        -8.0439375,
+        31.6660625
+      ],
+      "ar": "عمارة داخلية وتصميم",
+      "coordinateSource": "https://maps.app.goo.gl/iSk21r51G9ngXpJ57",
+      "placement": "mapped-point"
     },
     {
       "id": "fatina-food",
@@ -1500,7 +1515,10 @@
       "sourceType": "official",
       "phone": "+212664854412",
       "email": "info@caissonmeuble.com",
-      "coordinates": null,
+      "coordinates": [
+        -8.0458767,
+        31.6679789
+      ],
       "hours": [
         "08:00–18:30",
         "08:00–18:30",
@@ -1510,7 +1528,9 @@
         "08:00–18:30",
         null
       ],
-      "ar": "مطابخ ونجارة"
+      "ar": "مطابخ ونجارة",
+      "coordinateSource": "https://goo.gl/maps/qvmojmMTFRsNFEUD8",
+      "placement": "mapped-point"
     },
     {
       "id": "cote-bougie",
