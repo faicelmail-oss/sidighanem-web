@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "records": [
     {
       "id": "chabi-chic",
@@ -30,7 +30,8 @@
       ],
       "extraSources": [
         "https://chabi-chic.ma/products/atelier-de-poterie-marrakech-showroom-sidi-ghanem"
-      ]
+      ],
+      "ar": "خزف ومنسوجات وديكور"
     },
     {
       "id": "crea-jit",
@@ -48,7 +49,8 @@
       "details": [
         "Le fabricant réunit son atelier et son showroom au 82 rue Sidi Ghanem. Il propose des meubles, ainsi que des réalisations sur mesure.",
         "The maker combines its workshop and showroom at 82 Rue Sidi Ghanem, with furniture and custom projects."
-      ]
+      ],
+      "ar": "تصنيع الأثاث"
     },
     {
       "id": "scenes-de-lin",
@@ -75,7 +77,8 @@
       "details": [
         "Le showroom accompagne les projets d’aménagement et de décoration avec du mobilier et des textiles personnalisés.",
         "The showroom supports interior design projects with bespoke furniture and textiles."
-      ]
+      ],
+      "ar": "أثاث ومنسوجات حسب الطلب"
     },
     {
       "id": "marrakine",
@@ -108,7 +111,8 @@
         "The showroom displays the brand’s rugs, with appointments available outside published hours."
       ],
       "mapLink": "https://maps.app.goo.gl/e6SDeMfu8SsUeCfv9",
-      "coordinateSource": "https://maps.app.goo.gl/e6SDeMfu8SsUeCfv9"
+      "coordinateSource": "https://maps.app.goo.gl/e6SDeMfu8SsUeCfv9",
+      "ar": "زرابي مغربية"
     },
     {
       "id": "youssef-impressions",
@@ -127,7 +131,8 @@
       "details": [
         "Imprimerie offset et numérique réalisant des supports administratifs, commerciaux et d’emballage.",
         "Offset and digital printer producing business, marketing and packaging materials."
-      ]
+      ],
+      "ar": "طباعة وتغليف"
     },
     {
       "id": "event-print",
@@ -146,7 +151,8 @@
       "details": [
         "Imprimerie proposant des travaux offset, UV et numériques, ainsi que du packaging et de la signalétique.",
         "Printing workshop offering offset, UV and digital printing plus packaging and signage."
-      ]
+      ],
+      "ar": "طباعة ولافتات"
     },
     {
       "id": "4s-print",
@@ -160,7 +166,8 @@
       "website": "https://4sprint.ma/contact/",
       "sourceType": "official",
       "phone": "+212808538409",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "طباعة واتصال"
     },
     {
       "id": "marrakech-fine-food",
@@ -188,7 +195,8 @@
       "details": [
         "Épicerie fine avec comptoir de boissons, sandwicherie, boulangerie et pâtisserie. Le showroom propose également thés, cafés et gourmandises.",
         "Gourmet shop with a drinks counter, sandwiches, baked goods and pastries. The showroom also offers tea, coffee and confectionery."
-      ]
+      ],
+      "ar": "متجر أغذية ومقهى"
     },
     {
       "id": "studio-lid",
@@ -207,7 +215,8 @@
       "details": [
         "Atelier et showroom spécialisés dans les tapis marocains, notamment les tissages et créations sur mesure.",
         "Workshop and showroom specialising in Moroccan rugs, including woven and bespoke pieces."
-      ]
+      ],
+      "ar": "زرابي ونسيج"
     },
     {
       "id": "tapis-marocain",
@@ -221,7 +230,8 @@
       "website": "https://tapismarocain.com/pages/contact",
       "sourceType": "official",
       "phone": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "زرابي يدوية"
     },
     {
       "id": "les-artisans-createurs",
@@ -235,7 +245,8 @@
       "website": "https://www.lesartisanscreateurs-maroc.com/contactez-nous/",
       "sourceType": "official",
       "phone": "+212524335742",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "أثاث حسب الطلب"
     },
     {
       "id": "d-co-art-gallery",
@@ -266,7 +277,8 @@
       ],
       "extraSources": [
         "https://designandco-art.com/"
-      ]
+      ],
+      "ar": "معرض فن معاصر"
     },
     {
       "id": "le-pavillon-jit",
@@ -280,7 +292,8 @@
       "website": "https://creajit.com/le-pavillon",
       "sourceType": "official",
       "phone": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "مطعم وتموين"
     },
     {
       "id": "tribaliste-the-lab",
@@ -307,7 +320,8 @@
       "details": [
         "The Lab est le studio de création et showroom de Tribaliste, dédié au tapis et aux œuvres textiles personnalisées.",
         "The Lab is Tribaliste’s design studio and showroom, focusing on rugs and bespoke textile works."
-      ]
+      ],
+      "ar": "تصميم منسوجات وزرابي"
     },
     {
       "id": "retroplus",
@@ -325,7 +339,8 @@
       "details": [
         "Showroom de meubles et luminaires inspirés du design. Le site présente des collections de chaises, canapés et tables.",
         "Showroom of design-inspired furniture and lighting, including chairs, sofas and tables."
-      ]
+      ],
+      "ar": "أثاث وإنارة"
     },
     {
       "id": "alu-inc",
@@ -339,7 +354,8 @@
       "website": "https://alu-inc.ma/",
       "sourceType": "official",
       "phone": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "نجارة ألمنيوم"
     },
     {
       "id": "z-inside",
@@ -353,7 +369,8 @@
       "website": "https://z-inside.com/showroom/",
       "sourceType": "official",
       "phone": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "منسوجات وأثاث حسب الطلب"
     },
     {
       "id": "proec",
@@ -375,7 +392,8 @@
       ],
       "extraSources": [
         "https://proec.ma/pages/showroom"
-      ]
+      ],
+      "ar": "تصنيع الأثاث"
     },
     {
       "id": "sketch-design",
@@ -398,7 +416,8 @@
         "10:00–20:00",
         "10:00–20:00",
         "10:00–20:00"
-      ]
+      ],
+      "ar": "معرض أثاث"
     },
     {
       "id": "medflex-decoration",
@@ -421,7 +440,8 @@
         "09:00–19:30",
         "09:00–19:30",
         "11:00–14:00"
-      ]
+      ],
+      "ar": "تصنيع الأثاث"
     },
     {
       "id": "alaq-aluminium",
@@ -435,7 +455,8 @@
       "website": "https://alaqaluminium.com/contact/",
       "sourceType": "official",
       "phone": "+212624446458",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "نجارة ألمنيوم"
     },
     {
       "id": "aluminium-du-maroc",
@@ -449,7 +470,8 @@
       "website": "https://aluminiumdumaroc.com/reseaux-et-filiales/",
       "sourceType": "official",
       "phone": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "بيع الألمنيوم"
     },
     {
       "id": "mon-tapis",
@@ -463,7 +485,8 @@
       "website": "https://montapis.net/magasin-marrakech/",
       "sourceType": "official",
       "phone": "+212645817990",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "متجر زرابي"
     },
     {
       "id": "tam-tam-edit",
@@ -477,7 +500,13 @@
       "website": "https://www.tamtamedit.com/",
       "sourceType": "official",
       "phone": "",
-      "coordinates": null
+      "coordinates": [
+        -8.0425451,
+        31.6692964
+      ],
+      "ar": "زرابي وديكور",
+      "placement": "approximate",
+      "coordinateSource": "https://maps.app.goo.gl/e6SDeMfu8SsUeCfv9"
     },
     {
       "id": "magasin-general",
@@ -501,7 +530,8 @@
         "10:00–15:00",
         "closed"
       ],
-      "email": "contact@magasingeneral-marrakech.com"
+      "email": "contact@magasingeneral-marrakech.com",
+      "ar": "أثاث وديكور منزلي"
     },
     {
       "id": "atelier-balagan",
@@ -525,7 +555,8 @@
         "09:00–13:00",
         "appointment"
       ],
-      "email": "contact@atelierbalagan.com"
+      "email": "contact@atelierbalagan.com",
+      "ar": "ورشة أثاث"
     },
     {
       "id": "atelier-landon",
@@ -543,7 +574,8 @@
       "details": [
         "L’atelier réunit des collections de mobilier, luminaires et quincaillerie décorative.",
         "The workshop produces collections of furniture, lighting and decorative hardware."
-      ]
+      ],
+      "ar": "أثاث وإنارة وإكسسوارات"
     },
     {
       "id": "the-boho-lab",
@@ -557,7 +589,13 @@
       "website": "https://theboholabma.com/pages/contact",
       "sourceType": "official",
       "phone": "",
-      "coordinates": null
+      "coordinates": [
+        -8.0426274,
+        31.6691087
+      ],
+      "ar": "صناعات تقليدية وديكور",
+      "placement": "approximate",
+      "coordinateSource": "https://www.openstreetmap.org/node/3269553483"
     },
     {
       "id": "yam-distribution",
@@ -571,7 +609,13 @@
       "website": "https://yamdistribution.com/contact/",
       "sourceType": "official",
       "phone": "+212524336639",
-      "coordinates": null
+      "coordinates": [
+        -8.0426274,
+        31.6691087
+      ],
+      "ar": "توزيع مواد غذائية",
+      "placement": "approximate",
+      "coordinateSource": "https://www.openstreetmap.org/node/3269553483"
     },
     {
       "id": "agro-food-industrie",
@@ -594,7 +638,8 @@
         "09:00–18:00",
         "09:00–13:00",
         null
-      ]
+      ],
+      "ar": "صناعة غذائية"
     },
     {
       "id": "lumieres-mediterraneennes",
@@ -608,7 +653,8 @@
       "website": "https://lumieresmed.com/showroom/",
       "sourceType": "official",
       "phone": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "إنارة وديكور"
     },
     {
       "id": "screentex",
@@ -622,7 +668,8 @@
       "website": "https://www.screentexdesign.com/contact-et-ho",
       "sourceType": "official",
       "phone": "+212524335757",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "منسوجات وتجهيز داخلي"
     },
     {
       "id": "atelier-maloukti",
@@ -653,7 +700,8 @@
       "details": [
         "L’atelier présente des carreaux de zellige, des échantillons de teintes et des tables. Les pièces peuvent être commandées sur mesure.",
         "The workshop displays zellige tiles, colour samples and tables. Custom pieces can be ordered."
-      ]
+      ],
+      "ar": "زليج وأثاث"
     },
     {
       "id": "cartier-saada",
@@ -667,7 +715,8 @@
       "website": "https://www.cartiersaada.com/contact/",
       "sourceType": "official",
       "phone": "+212524335074",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "تصنيع مواد غذائية"
     },
     {
       "id": "studio-rachad",
@@ -681,7 +730,8 @@
       "website": "https://www.studiorachad.com/",
       "sourceType": "official",
       "phone": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "عمارة داخلية وتصميم"
     },
     {
       "id": "fatina-food",
@@ -695,7 +745,8 @@
       "website": "https://www.fatinafood.com/contact.php",
       "sourceType": "official",
       "phone": "+212524336316",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "إنتاج وتجارة الأغذية"
     },
     {
       "id": "maison-nicole",
@@ -719,7 +770,8 @@
         "Sur rendez-vous",
         "By appointment"
       ],
-      "coordinateSource": "https://maps.app.goo.gl/SfbtnLDCf71nmfycA"
+      "coordinateSource": "https://maps.app.goo.gl/SfbtnLDCf71nmfycA",
+      "ar": "معرض عن طريق موعد"
     },
     {
       "id": "ilmatex",
@@ -733,7 +785,8 @@
       "website": "https://ilmatex.ma/contactez-nous/",
       "sourceType": "official",
       "phone": "+212662130280",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "منسوجات مهنية"
     },
     {
       "id": "moon-garden",
@@ -747,7 +800,8 @@
       "website": "https://www.moon-garden.com/realisation2_2",
       "sourceType": "official",
       "phone": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "أثاث خارجي"
     },
     {
       "id": "soufiane-zarib",
@@ -761,7 +815,8 @@
       "website": "https://www.soufiane-zarib.com/contact/",
       "sourceType": "official",
       "phone": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "مستودع زرابي"
     },
     {
       "id": "acotec",
@@ -785,7 +840,8 @@
         "08:00–19:00",
         "08:30–12:30",
         null
-      ]
+      ],
+      "ar": "أثاث مكتبي"
     },
     {
       "id": "dome-living-berberpoint",
@@ -799,7 +855,8 @@
       "website": "https://www.dome-living.com/",
       "sourceType": "official",
       "phone": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "معرض ديكور"
     },
     {
       "id": "li-zine-zine",
@@ -813,7 +870,8 @@
       "website": "",
       "sourceType": "directory",
       "phone": "+212663760309",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "أثاث وديكور"
     },
     {
       "id": "primaconfort",
@@ -827,7 +885,8 @@
       "website": "",
       "sourceType": "directory",
       "phone": "+212660252852",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "أثاث وتجهيز داخلي"
     },
     {
       "id": "beldi-design",
@@ -841,7 +900,8 @@
       "website": "",
       "sourceType": "directory",
       "phone": "+212672135400",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "ديكور وصناعة تقليدية"
     },
     {
       "id": "antik-fauteuil",
@@ -855,7 +915,8 @@
       "website": "",
       "sourceType": "directory",
       "phone": "+212662085586",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "تصنيع الكراسي"
     },
     {
       "id": "artisanat-bladna-tissus",
@@ -869,7 +930,8 @@
       "website": "",
       "sourceType": "directory",
       "phone": "+212678456904",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "منسوجات وتنجيد"
     },
     {
       "id": "henry-cath",
@@ -883,7 +945,8 @@
       "website": "",
       "sourceType": "directory",
       "phone": "+212524338833",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "إنارة"
     },
     {
       "id": "maison-ach",
@@ -897,7 +960,8 @@
       "website": "",
       "sourceType": "directory",
       "phone": "+212607767707",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "تصميم داخلي وأثاث"
     },
     {
       "id": "the-makers",
@@ -912,7 +976,8 @@
       "sourceType": "official",
       "phone": "+212652951508",
       "coordinates": null,
-      "email": "contact@themakersmarrakech.com"
+      "email": "contact@themakersmarrakech.com",
+      "ar": "تصميم أزياء"
     },
     {
       "id": "galerie-f",
@@ -926,7 +991,8 @@
       "website": "",
       "sourceType": "directory",
       "phone": "+212661485736",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "أثاث وديكور"
     },
     {
       "id": "jad-design",
@@ -940,7 +1006,8 @@
       "website": "",
       "sourceType": "directory",
       "phone": "+212524335212",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "ديكور وفن"
     },
     {
       "id": "marrakech-sidi-ghanem",
@@ -958,7 +1025,8 @@
         -8.0468659,
         31.6708813
       ],
-      "phone": ""
+      "phone": "",
+      "ar": "مكتب بريد"
     },
     {
       "id": "le-zinc",
@@ -976,7 +1044,8 @@
         -8.0426274,
         31.6691087
       ],
-      "phone": ""
+      "phone": "",
+      "ar": "مطعم"
     },
     {
       "id": "attijariwafa-bank",
@@ -994,7 +1063,8 @@
         -8.0409743,
         31.6677313
       ],
-      "phone": ""
+      "phone": "",
+      "ar": "بنك"
     },
     {
       "id": "bank-of-africa",
@@ -1012,7 +1082,8 @@
         -8.0487312,
         31.6766979
       ],
-      "phone": ""
+      "phone": "",
+      "ar": "بنك"
     },
     {
       "id": "atraxion-4x4",
@@ -1030,7 +1101,8 @@
         -8.0482063,
         31.6785082
       ],
-      "phone": ""
+      "phone": "",
+      "ar": "خدمات سيارات"
     },
     {
       "id": "kanzek",
@@ -1048,7 +1120,8 @@
         -8.0439419,
         31.6654487
       ],
-      "phone": ""
+      "phone": "",
+      "ar": "متجر ملابس"
     },
     {
       "id": "pharmacie-al-balsam",
@@ -1066,7 +1139,8 @@
         -8.0456449,
         31.6719225
       ],
-      "phone": ""
+      "phone": "",
+      "ar": "صيدلية"
     },
     {
       "id": "pharmacie-haj-boubker",
@@ -1084,7 +1158,8 @@
         -8.0426641,
         31.6668244
       ],
-      "phone": ""
+      "phone": "",
+      "ar": "صيدلية"
     },
     {
       "id": "pharmacie-hay-sinai",
@@ -1102,7 +1177,8 @@
         -8.0427509,
         31.66984
       ],
-      "phone": ""
+      "phone": "",
+      "ar": "صيدلية"
     },
     {
       "id": "pharmacie-bismillah",
@@ -1120,7 +1196,8 @@
         -8.0470268,
         31.6742309
       ],
-      "phone": ""
+      "phone": "",
+      "ar": "صيدلية"
     },
     {
       "id": "smart-appliance",
@@ -1138,7 +1215,8 @@
         -8.0474717,
         31.6749833
       ],
-      "phone": ""
+      "phone": "",
+      "ar": "أجهزة منزلية"
     },
     {
       "id": "la-maison-du-pain",
@@ -1156,7 +1234,8 @@
         -8.0414292,
         31.667733
       ],
-      "phone": ""
+      "phone": "",
+      "ar": "مخبزة"
     },
     {
       "id": "ajiad-auto-services",
@@ -1174,7 +1253,8 @@
         -8.045275,
         31.6728314
       ],
-      "phone": ""
+      "phone": "",
+      "ar": "خدمات سيارات"
     },
     {
       "id": "data-embassy",
@@ -1192,7 +1272,8 @@
         -8.04399905,
         31.66511485
       ],
-      "phone": ""
+      "phone": "",
+      "ar": "خدمات تقنية"
     },
     {
       "id": "ebf-emerging-business-factory",
@@ -1210,7 +1291,8 @@
         -8.04728785,
         31.6761517
       ],
-      "phone": ""
+      "phone": "",
+      "ar": "مركز أعمال"
     },
     {
       "id": "lrnce-studio",
@@ -1244,7 +1326,8 @@
       ],
       "extraSources": [
         "https://lrnce.com/our-studio/"
-      ]
+      ],
+      "ar": "استوديو تصميم وصناعة تقليدية"
     },
     {
       "id": "biocylab",
@@ -1259,7 +1342,8 @@
       "sourceType": "official",
       "phone": "+212660897229",
       "email": "contact@biocylab.com",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "مختبر مستحضرات تجميل"
     },
     {
       "id": "moroccan-travertine",
@@ -1274,7 +1358,8 @@
       "sourceType": "official",
       "phone": "",
       "email": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "ورشة ومعرض حجر"
     },
     {
       "id": "rigotang-art-gallery",
@@ -1297,7 +1382,8 @@
       "details": [
         "La galerie développe des expositions, résidences d’artistes et commandes d’art contemporain. Les visites du lieu se font sur rendez-vous.",
         "The gallery develops exhibitions, artist residencies and contemporary art commissions. Visits are by appointment."
-      ]
+      ],
+      "ar": "معرض فنون عن طريق موعد"
     },
     {
       "id": "odora-marrakech",
@@ -1312,7 +1398,8 @@
       "sourceType": "official",
       "phone": "",
       "email": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "عطور منزلية"
     },
     {
       "id": "dar-cuisines",
@@ -1331,7 +1418,8 @@
       "details": [
         "Fabrication et aménagement de cuisines, dressings, salles de bains, bibliothèques et portes.",
         "Manufacture and installation of kitchens, wardrobes, bathrooms, bookcases and doors."
-      ]
+      ],
+      "ar": "مطابخ وخزائن وتجهيز داخلي"
     },
     {
       "id": "c-lab-dermatology-292",
@@ -1346,7 +1434,8 @@
       "sourceType": "official",
       "phone": "+212524335440",
       "email": "contact@clab-derm.com",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "معرض مستحضرات تجميل"
     },
     {
       "id": "alqasr",
@@ -1370,7 +1459,8 @@
         "09:00–18:00",
         "09:00–18:00",
         null
-      ]
+      ],
+      "ar": "أبواب ومرايا حسب الطلب"
     },
     {
       "id": "la-marrakechoise",
@@ -1394,7 +1484,8 @@
         "10:00–18:00",
         "10:00–13:00",
         null
-      ]
+      ],
+      "ar": "أثاث حسب الطلب"
     },
     {
       "id": "caisson-meuble",
@@ -1418,22 +1509,28 @@
         "08:00–18:30",
         "08:00–18:30",
         null
-      ]
+      ],
+      "ar": "مطابخ ونجارة"
     },
     {
       "id": "cote-bougie",
       "name": "Côté Bougie",
       "category": "design",
-      "lot": "457",
+      "lot": "396",
       "street": "",
       "fr": "Bougies artisanales",
       "en": "Artisan candles",
-      "source": "https://www.marrakechcode.com/cote-bougies/",
+      "source": "https://www.cotebougie.com/fr/magasins",
       "website": "",
       "sourceType": "directory",
       "phone": "+212524335764",
       "email": "cotebougie@gmail.com",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "شموع يدوية",
+      "extraSources": [
+        "https://www.cotebougie.com/fr/magasins"
+      ],
+      "hours": null
     },
     {
       "id": "megaconfort",
@@ -1448,7 +1545,8 @@
       "sourceType": "official",
       "phone": "+212524358090",
       "email": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "تصميم مطابخ"
     },
     {
       "id": "kech-design",
@@ -1463,7 +1561,8 @@
       "sourceType": "official",
       "phone": "+212661709286",
       "email": "contact@kechdesign.ma",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "مطابخ وتصميم داخلي"
     },
     {
       "id": "ar-chic",
@@ -1478,7 +1577,8 @@
       "sourceType": "official",
       "phone": "",
       "email": "contact@ar-chic.ma",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "معرض تصميم داخلي"
     },
     {
       "id": "purnaturel",
@@ -1497,7 +1597,8 @@
       "visit": [
         "Horaires contradictoires publiés; contacter le magasin",
         "Conflicting published hours; contact the shop"
-      ]
+      ],
+      "ar": "مستحضرات تجميل"
     },
     {
       "id": "be-artisan",
@@ -1512,7 +1613,8 @@
       "sourceType": "official",
       "phone": "+212661331281",
       "email": "contact@be-artisan.com",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "مختبر مستحضرات تجميل"
     },
     {
       "id": "sitaara-couture",
@@ -1531,7 +1633,8 @@
       "details": [
         "L’atelier fabrique des vêtements et articles en textile pour des clients professionnels et particuliers, avec prototypage et finitions à la main lorsque nécessaire.",
         "The workshop manufactures clothing and textile goods for professional and private customers, including prototyping and hand finishing where required."
-      ]
+      ],
+      "ar": "تصنيع منسوجات"
     },
     {
       "id": "topolina",
@@ -1550,7 +1653,8 @@
       "details": [
         "La marque dispose d’une adresse à Sidi Ghanem et d’une autre à Dar El Bacha. Cette fiche concerne uniquement celle de Sidi Ghanem.",
         "The brand lists a location in Sidi Ghanem and another in Dar El Bacha. This profile covers only Sidi Ghanem."
-      ]
+      ],
+      "ar": "أزياء وإكسسوارات"
     },
     {
       "id": "the-atlas-craft",
@@ -1565,7 +1669,8 @@
       "sourceType": "official",
       "phone": "",
       "email": "contact@theatlascraft.com",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "نجارة حسب الطلب"
     },
     {
       "id": "rpm-garage",
@@ -1589,7 +1694,8 @@
         "08:30–12:30 / 14:00–17:30",
         "08:30–12:30",
         null
-      ]
+      ],
+      "ar": "مرآب إصلاح السيارات"
     },
     {
       "id": "au-sable-blanc",
@@ -1604,7 +1710,8 @@
       "sourceType": "official",
       "phone": "",
       "email": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "متجر صناعة تقليدية"
     },
     {
       "id": "camiverre",
@@ -1619,7 +1726,8 @@
       "sourceType": "official",
       "phone": "+212524356879",
       "email": "contact@camiverre.com",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "زجاج وتركيب"
     },
     {
       "id": "hesperis-coffee-factory",
@@ -1647,7 +1755,8 @@
         "08:00–19:00",
         null,
         "closed"
-      ]
+      ],
+      "ar": "تحميص القهوة ومقهى"
     },
     {
       "id": "l-as-du-carrelage",
@@ -1662,7 +1771,8 @@
       "sourceType": "official",
       "phone": "",
       "email": "contact@asducarrelage.com",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "بلاط وتجهيزات صحية"
     },
     {
       "id": "atelier-zellige",
@@ -1677,7 +1787,8 @@
       "sourceType": "official",
       "phone": "",
       "email": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "زليج يدوي"
     },
     {
       "id": "kim-garo",
@@ -1692,7 +1803,8 @@
       "sourceType": "official",
       "phone": "",
       "email": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "أثاث وتجهيز داخلي"
     },
     {
       "id": "ottoman-interior",
@@ -1707,7 +1819,8 @@
       "sourceType": "official",
       "phone": "",
       "email": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "أثاث حسب الطلب"
     },
     {
       "id": "koala-pvc",
@@ -1722,7 +1835,8 @@
       "sourceType": "official",
       "phone": "",
       "email": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "منتجات PVC ومعرض"
     },
     {
       "id": "com-to-print",
@@ -1737,7 +1851,8 @@
       "sourceType": "official",
       "phone": "",
       "email": "contact@comtoprint.ma",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "طباعة واتصال"
     },
     {
       "id": "kasbah-design",
@@ -1752,7 +1867,8 @@
       "sourceType": "directory",
       "phone": "",
       "email": "contact@kasbah-design.com",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "أثاث وورشة"
     },
     {
       "id": "gouartech",
@@ -1767,7 +1883,8 @@
       "sourceType": "official",
       "phone": "+212715581350",
       "email": "contact@gouartech.com",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "خدمات معلوماتية"
     },
     {
       "id": "losning-company",
@@ -1782,7 +1899,8 @@
       "sourceType": "official",
       "phone": "",
       "email": "contact@losningcompany.com",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "معرض تكنولوجيا"
     },
     {
       "id": "sbcit",
@@ -1797,7 +1915,8 @@
       "sourceType": "official",
       "phone": "",
       "email": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "معدات صناعية"
     },
     {
       "id": "aquaplast",
@@ -1812,7 +1931,8 @@
       "sourceType": "official",
       "phone": "",
       "email": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "منتجات ومعدات بلاستيكية"
     },
     {
       "id": "insideast",
@@ -1827,7 +1947,8 @@
       "sourceType": "official",
       "phone": "",
       "email": "contact@insideast.com",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "تصميم منزلي"
     },
     {
       "id": "kifcom-360",
@@ -1842,7 +1963,8 @@
       "sourceType": "official",
       "phone": "",
       "email": "contact@kifcom360.com",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "وكالة اتصال"
     },
     {
       "id": "marrakech-fournitures-equipements",
@@ -1857,7 +1979,8 @@
       "sourceType": "official",
       "phone": "",
       "email": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "لوازم ومعدات"
     },
     {
       "id": "impelab",
@@ -1872,7 +1995,8 @@
       "sourceType": "directory",
       "phone": "+212524336378",
       "email": "contact@impelab.com",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "مختبر اختبارات"
     },
     {
       "id": "stella-cadente",
@@ -1887,7 +2011,1104 @@
       "sourceType": "directory",
       "phone": "",
       "email": "",
-      "coordinates": null
+      "coordinates": null,
+      "ar": "معرض تصميم"
+    },
+    {
+      "id": "carre-lighting",
+      "name": "Carré Lighting",
+      "category": "design",
+      "fr": "Luminaires",
+      "en": "Lighting",
+      "ar": "إنارة",
+      "lot": "",
+      "street": "",
+      "block": 1,
+      "source": "https://sidi-ghanem.com/bloc-1-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "maitre-cirier",
+      "name": "Maître Cirier",
+      "category": "design",
+      "fr": "Fabrication de bougies",
+      "en": "Candle maker",
+      "ar": "صناعة الشموع",
+      "lot": "",
+      "street": "",
+      "block": 1,
+      "source": "https://sidi-ghanem.com/bloc-1-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "pil-poele",
+      "name": "Pil Poêle",
+      "category": "design",
+      "fr": "Poêles et cheminées",
+      "en": "Stoves and fireplaces",
+      "ar": "مواقد ومدافئ",
+      "lot": "",
+      "street": "",
+      "block": 1,
+      "source": "https://sidi-ghanem.com/bloc-1-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "ks-event",
+      "name": "KS Event",
+      "category": "services",
+      "fr": "Événementiel",
+      "en": "Event services",
+      "ar": "خدمات تنظيم الفعاليات",
+      "lot": "",
+      "street": "",
+      "block": 1,
+      "source": "https://sidi-ghanem.com/bloc-1-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "kaviar-crossfit",
+      "name": "Kaviar Crossfit",
+      "category": "health",
+      "fr": "Salle de sport",
+      "en": "Fitness centre",
+      "ar": "نادي رياضي",
+      "lot": "",
+      "street": "",
+      "block": 1,
+      "source": "https://sidi-ghanem.com/bloc-1-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "design-and-co",
+      "name": "Design and Co",
+      "category": "art",
+      "fr": "Galerie de design",
+      "en": "Design gallery",
+      "ar": "معرض تصميم",
+      "lot": "",
+      "street": "",
+      "block": 1,
+      "source": "https://sidi-ghanem.com/bloc-1-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "le-matelas",
+      "name": "Le Matelas",
+      "category": "design",
+      "fr": "Literie",
+      "en": "Bedding",
+      "ar": "أفرشة",
+      "lot": "",
+      "street": "",
+      "block": 1,
+      "source": "https://sidi-ghanem.com/bloc-1-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "mimosa-collection",
+      "name": "Mimosa Collection",
+      "category": "design",
+      "fr": "Mobilier",
+      "en": "Furniture",
+      "ar": "أثاث",
+      "lot": "",
+      "street": "",
+      "block": 2,
+      "source": "https://sidi-ghanem.com/bloc-2-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "visilium",
+      "name": "Visilium",
+      "category": "services",
+      "fr": "Agence web",
+      "en": "Web agency",
+      "ar": "وكالة رقمية",
+      "lot": "",
+      "street": "",
+      "block": 2,
+      "source": "https://sidi-ghanem.com/bloc-2-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "elegance-kitchen",
+      "name": "Elegance Kitchen",
+      "category": "design",
+      "fr": "Cuisines",
+      "en": "Kitchens",
+      "ar": "مطابخ",
+      "lot": "",
+      "street": "",
+      "block": 2,
+      "source": "https://sidi-ghanem.com/bloc-2-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "luna-sarah",
+      "name": "Luna Sarah",
+      "category": "fashion",
+      "fr": "Sacs et bagages",
+      "en": "Bags and luggage",
+      "ar": "حقائب وأمتعة",
+      "lot": "",
+      "street": "",
+      "block": 2,
+      "source": "https://sidi-ghanem.com/bloc-2-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "teak-house",
+      "name": "Teak House",
+      "category": "design",
+      "fr": "Mobilier extérieur",
+      "en": "Outdoor furniture",
+      "ar": "أثاث خارجي",
+      "lot": "",
+      "street": "",
+      "block": 2,
+      "source": "https://sidi-ghanem.com/bloc-2-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "galerie-pop",
+      "name": "Galerie POP",
+      "category": "art",
+      "fr": "Galerie",
+      "en": "Gallery",
+      "ar": "معرض فني",
+      "lot": "",
+      "street": "",
+      "block": 2,
+      "source": "https://sidi-ghanem.com/bloc-2-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "chic-print",
+      "name": "Chic Print",
+      "category": "industry",
+      "fr": "Imprimerie",
+      "en": "Printing",
+      "ar": "طباعة",
+      "lot": "",
+      "street": "",
+      "block": 2,
+      "source": "https://sidi-ghanem.com/bloc-2-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "luminaires-art-deco",
+      "name": "Luminaires Art Déco",
+      "category": "design",
+      "fr": "Luminaires",
+      "en": "Lighting",
+      "ar": "إنارة",
+      "lot": "",
+      "street": "",
+      "block": 3,
+      "source": "https://sidi-ghanem.com/bloc-3-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "um-mami",
+      "name": "Um Mami",
+      "category": "other",
+      "fr": "Commerce",
+      "en": "Business",
+      "ar": "نشاط تجاري",
+      "lot": "",
+      "street": "",
+      "block": 3,
+      "source": "https://sidi-ghanem.com/bloc-3-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "lab-shop",
+      "name": "LAB Shop",
+      "category": "other",
+      "fr": "Commerce",
+      "en": "Shop",
+      "ar": "متجر",
+      "lot": "",
+      "street": "",
+      "block": 3,
+      "source": "https://sidi-ghanem.com/bloc-3-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "galerie-des-tanneurs",
+      "name": "Galerie des Tanneurs",
+      "category": "design",
+      "fr": "Mobilier",
+      "en": "Furniture",
+      "ar": "أثاث",
+      "lot": "",
+      "street": "",
+      "block": 3,
+      "source": "https://sidi-ghanem.com/bloc-3-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "bibi-home",
+      "name": "Bibi Home",
+      "category": "design",
+      "fr": "Linge de maison",
+      "en": "Home textiles",
+      "ar": "منسوجات منزلية",
+      "lot": "",
+      "street": "",
+      "block": 3,
+      "source": "https://sidi-ghanem.com/bloc-3-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "hightech-events",
+      "name": "Hightech Events",
+      "category": "services",
+      "fr": "Événementiel",
+      "en": "Event services",
+      "ar": "تنظيم فعاليات",
+      "lot": "",
+      "street": "",
+      "block": 4,
+      "source": "https://sidi-ghanem.com/bloc-4-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "les-sens-de-marrakech",
+      "name": "Les Sens de Marrakech",
+      "category": "beauty",
+      "fr": "Cosmétiques",
+      "en": "Cosmetics",
+      "ar": "مستحضرات تجميل",
+      "lot": "",
+      "street": "",
+      "block": 4,
+      "source": "https://sidi-ghanem.com/bloc-4-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "comptoir-agricole-et-industriel",
+      "name": "Comptoir Agricole et Industriel",
+      "category": "industry",
+      "fr": "Fournitures agricoles et industrielles",
+      "en": "Agricultural and industrial supplies",
+      "ar": "لوازم فلاحية وصناعية",
+      "lot": "",
+      "street": "",
+      "block": 4,
+      "source": "https://sidi-ghanem.com/bloc-4-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "nuit-et-confort",
+      "name": "Nuit et Confort",
+      "category": "design",
+      "fr": "Literie",
+      "en": "Bedding",
+      "ar": "أفرشة",
+      "lot": "",
+      "street": "",
+      "block": 5,
+      "source": "https://sidi-ghanem.com/bloc-5-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "wagarzam-tiss",
+      "name": "Wagarzam Tiss",
+      "category": "industry",
+      "fr": "Tissage",
+      "en": "Textile manufacturing",
+      "ar": "صناعة النسيج",
+      "lot": "",
+      "street": "",
+      "block": 5,
+      "source": "https://sidi-ghanem.com/bloc-5-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "deluxe-design",
+      "name": "Deluxe Design",
+      "category": "design",
+      "fr": "Mobilier et luminaires",
+      "en": "Furniture and lighting",
+      "ar": "أثاث وإنارة",
+      "lot": "",
+      "street": "",
+      "block": 5,
+      "source": "https://sidi-ghanem.com/bloc-5-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "natus",
+      "name": "Natus",
+      "category": "beauty",
+      "fr": "Cosmétiques",
+      "en": "Cosmetics",
+      "ar": "مستحضرات تجميل",
+      "lot": "214",
+      "street": "",
+      "block": 6,
+      "source": "https://sidi-ghanem.com/bloc-6-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "atelier-sana",
+      "name": "Atelier Sana",
+      "category": "fashion",
+      "fr": "Caftans",
+      "en": "Caftans",
+      "ar": "قفاطين",
+      "lot": "",
+      "street": "",
+      "block": 6,
+      "source": "https://sidi-ghanem.com/bloc-6-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "oriental-legend",
+      "name": "Oriental Legend",
+      "category": "food",
+      "fr": "Glacier",
+      "en": "Ice cream shop",
+      "ar": "محل مثلجات",
+      "lot": "",
+      "street": "",
+      "block": 6,
+      "source": "https://sidi-ghanem.com/bloc-6-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "stella-h",
+      "name": "Stella H",
+      "category": "fashion",
+      "fr": "Prêt-à-porter",
+      "en": "Clothing",
+      "ar": "ملابس",
+      "lot": "",
+      "street": "",
+      "block": 6,
+      "source": "https://sidi-ghanem.com/bloc-6-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "made-in-diva",
+      "name": "Made in Diva",
+      "category": "design",
+      "fr": "Décoration intérieure",
+      "en": "Interior design",
+      "ar": "تصميم داخلي",
+      "lot": "",
+      "street": "",
+      "block": 6,
+      "source": "https://sidi-ghanem.com/bloc-6-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "jocker-cuir",
+      "name": "Jocker Cuir",
+      "category": "fashion",
+      "fr": "Maroquinerie",
+      "en": "Leather goods",
+      "ar": "منتجات جلدية",
+      "lot": "",
+      "street": "",
+      "block": 6,
+      "source": "https://sidi-ghanem.com/bloc-6-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "nour-bougie",
+      "name": "Nour Bougie",
+      "category": "design",
+      "fr": "Bougies",
+      "en": "Candles",
+      "ar": "شموع",
+      "lot": "",
+      "street": "",
+      "block": 6,
+      "source": "https://sidi-ghanem.com/bloc-6-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "ama-garden",
+      "name": "AMA Garden",
+      "category": "design",
+      "fr": "Mobilier de jardin",
+      "en": "Garden furniture",
+      "ar": "أثاث الحدائق",
+      "lot": "",
+      "street": "",
+      "block": 6,
+      "source": "https://sidi-ghanem.com/bloc-6-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "outlet-shop",
+      "name": "Outlet Shop",
+      "category": "fashion",
+      "fr": "Boutique",
+      "en": "Shop",
+      "ar": "متجر",
+      "lot": "",
+      "street": "",
+      "block": 6,
+      "source": "https://sidi-ghanem.com/bloc-6-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "planet-kitchen",
+      "name": "Planet Kitchen",
+      "category": "design",
+      "fr": "Cuisines",
+      "en": "Kitchens",
+      "ar": "مطابخ",
+      "lot": "",
+      "street": "",
+      "block": 6,
+      "source": "https://sidi-ghanem.com/bloc-6-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "itrane-marbre",
+      "name": "Itrane Marbre",
+      "category": "industry",
+      "fr": "Marbre",
+      "en": "Marble",
+      "ar": "رخام",
+      "lot": "",
+      "street": "",
+      "block": 6,
+      "source": "https://sidi-ghanem.com/bloc-6-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "les-dix-doigts",
+      "name": "Les Dix Doigts",
+      "category": "other",
+      "fr": "Commerce",
+      "en": "Business",
+      "ar": "نشاط تجاري",
+      "lot": "",
+      "street": "",
+      "block": 6,
+      "source": "https://sidi-ghanem.com/bloc-6-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "maroc-fournitures-info",
+      "name": "Maroc Fournitures Info",
+      "category": "services",
+      "fr": "Fournitures informatiques",
+      "en": "IT supplies",
+      "ar": "لوازم معلوماتية",
+      "lot": "",
+      "street": "",
+      "block": 6,
+      "source": "https://sidi-ghanem.com/bloc-6-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "elite-et-chic",
+      "name": "Elite et Chic",
+      "category": "design",
+      "fr": "Mobilier et décoration",
+      "en": "Furniture and decor",
+      "ar": "أثاث وديكور",
+      "lot": "",
+      "street": "",
+      "block": 7,
+      "source": "https://sidi-ghanem.com/bloc-7-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "lalla",
+      "name": "Lalla",
+      "category": "fashion",
+      "fr": "Accessoires",
+      "en": "Accessories",
+      "ar": "إكسسوارات",
+      "lot": "",
+      "street": "",
+      "block": 7,
+      "source": "https://sidi-ghanem.com/bloc-7-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "flamme-plus",
+      "name": "Flamme Plus",
+      "category": "design",
+      "fr": "Équipement de maison",
+      "en": "Home equipment",
+      "ar": "تجهيزات منزلية",
+      "lot": "",
+      "street": "",
+      "block": 7,
+      "source": "https://sidi-ghanem.com/bloc-7-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "huilarome",
+      "name": "Huilarome",
+      "category": "beauty",
+      "fr": "Huiles et senteurs",
+      "en": "Oils and fragrances",
+      "ar": "زيوت وعطور",
+      "lot": "",
+      "street": "",
+      "block": 7,
+      "source": "https://sidi-ghanem.com/bloc-7-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "mcc-gallery",
+      "name": "MCC Gallery",
+      "category": "art",
+      "fr": "Galerie",
+      "en": "Gallery",
+      "ar": "معرض فني",
+      "lot": "",
+      "street": "",
+      "block": 7,
+      "source": "https://sidi-ghanem.com/bloc-7-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "trendy-interiors",
+      "name": "Trendy Interiors",
+      "category": "design",
+      "fr": "Décoration intérieure",
+      "en": "Interior design",
+      "ar": "تصميم داخلي",
+      "lot": "",
+      "street": "",
+      "block": 7,
+      "source": "https://sidi-ghanem.com/bloc-7-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "mf-interiors",
+      "name": "MF Interiors",
+      "category": "design",
+      "fr": "Architecture intérieure",
+      "en": "Interior architecture",
+      "ar": "هندسة داخلية",
+      "lot": "281",
+      "street": "",
+      "block": 7,
+      "source": "https://sidi-ghanem.com/bloc-7-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "iki-restaurant",
+      "name": "IKI Restaurant",
+      "category": "food",
+      "fr": "Restaurant japonais",
+      "en": "Japanese restaurant",
+      "ar": "مطعم ياباني",
+      "lot": "",
+      "street": "",
+      "block": 8,
+      "source": "https://sidi-ghanem.com/bloc-8-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "vision-originale",
+      "name": "Vision Originale",
+      "category": "design",
+      "fr": "Design intérieur",
+      "en": "Interior design",
+      "ar": "تصميم داخلي",
+      "lot": "",
+      "street": "",
+      "block": 8,
+      "source": "https://sidi-ghanem.com/bloc-8-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "pretty-linge",
+      "name": "Pretty Linge",
+      "category": "design",
+      "fr": "Linge de maison",
+      "en": "Home textiles",
+      "ar": "منسوجات منزلية",
+      "lot": "",
+      "street": "",
+      "block": 8,
+      "source": "https://sidi-ghanem.com/bloc-8-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "cr-alu",
+      "name": "CR Alu",
+      "category": "industry",
+      "fr": "Aluminium",
+      "en": "Aluminium",
+      "ar": "ألمنيوم",
+      "lot": "",
+      "street": "",
+      "block": 8,
+      "source": "https://sidi-ghanem.com/bloc-8-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "comptoir-paysan",
+      "name": "Comptoir Paysan",
+      "category": "food",
+      "fr": "Produits alimentaires",
+      "en": "Food products",
+      "ar": "منتجات غذائية",
+      "lot": "",
+      "street": "",
+      "block": 8,
+      "source": "https://sidi-ghanem.com/bloc-8-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "moroccan-touch",
+      "name": "Moroccan Touch",
+      "category": "other",
+      "fr": "Commerce",
+      "en": "Business",
+      "ar": "نشاط تجاري",
+      "lot": "",
+      "street": "",
+      "block": 8,
+      "source": "https://sidi-ghanem.com/bloc-8-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "glee-naturals",
+      "name": "Glee Naturals",
+      "category": "beauty",
+      "fr": "Produits naturels",
+      "en": "Natural products",
+      "ar": "منتجات طبيعية",
+      "lot": "",
+      "street": "",
+      "block": 8,
+      "source": "https://sidi-ghanem.com/bloc-8-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "verre-et-fusion",
+      "name": "Verre et Fusion",
+      "category": "design",
+      "fr": "Travail du verre",
+      "en": "Glasswork",
+      "ar": "صناعة الزجاج",
+      "lot": "",
+      "street": "",
+      "block": 8,
+      "source": "https://sidi-ghanem.com/bloc-8-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "maison-d-ete",
+      "name": "Maison d’été",
+      "category": "design",
+      "fr": "Décoration",
+      "en": "Decor",
+      "ar": "ديكور",
+      "lot": "",
+      "street": "",
+      "block": 8,
+      "source": "https://sidi-ghanem.com/bloc-8-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "cmt",
+      "name": "CMT",
+      "category": "other",
+      "fr": "Entreprise",
+      "en": "Business",
+      "ar": "مقاولة",
+      "lot": "",
+      "street": "",
+      "block": 8,
+      "source": "https://sidi-ghanem.com/bloc-8-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "editions-vetiver",
+      "name": "Éditions Vétiver",
+      "category": "design",
+      "fr": "Design",
+      "en": "Design",
+      "ar": "تصميم",
+      "lot": "",
+      "street": "",
+      "block": 8,
+      "source": "https://sidi-ghanem.com/bloc-8-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "arzen",
+      "name": "Arzen",
+      "category": "other",
+      "fr": "Commerce",
+      "en": "Business",
+      "ar": "نشاط تجاري",
+      "lot": "",
+      "street": "",
+      "block": 8,
+      "source": "https://sidi-ghanem.com/bloc-8-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "angie",
+      "name": "Angie",
+      "category": "design",
+      "fr": "Linge de maison",
+      "en": "Home textiles",
+      "ar": "منسوجات منزلية",
+      "lot": "",
+      "street": "",
+      "block": 9,
+      "source": "https://sidi-ghanem.com/bloc-9-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "stean-art-floral",
+      "name": "Stean Art Floral",
+      "category": "design",
+      "fr": "Décoration florale",
+      "en": "Floral decor",
+      "ar": "ديكور بالزهور",
+      "lot": "",
+      "street": "",
+      "block": 9,
+      "source": "https://sidi-ghanem.com/bloc-9-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "virginie-darling",
+      "name": "Virginie Darling",
+      "category": "fashion",
+      "fr": "Mode et sacs",
+      "en": "Fashion and bags",
+      "ar": "أزياء وحقائب",
+      "lot": "",
+      "street": "",
+      "block": 9,
+      "source": "https://sidi-ghanem.com/bloc-9-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "maison-sarayan",
+      "name": "Maison Sarayan",
+      "category": "design",
+      "fr": "Mobilier et décoration",
+      "en": "Furniture and decor",
+      "ar": "أثاث وديكور",
+      "lot": "",
+      "street": "",
+      "block": 9,
+      "source": "https://sidi-ghanem.com/bloc-9-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "heritage-berbere",
+      "name": "Héritage Berbère",
+      "category": "beauty",
+      "fr": "Parfums",
+      "en": "Fragrance",
+      "ar": "عطور",
+      "lot": "",
+      "street": "",
+      "block": 10,
+      "source": "https://sidi-ghanem.com/bloc-10-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "sissi-morocco",
+      "name": "Sissi Morocco",
+      "category": "design",
+      "fr": "Coussins et décoration",
+      "en": "Cushions and decor",
+      "ar": "وسائد وديكور",
+      "lot": "",
+      "street": "",
+      "block": 10,
+      "source": "https://sidi-ghanem.com/bloc-10-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "florence-teillet",
+      "name": "Florence Teillet",
+      "category": "design",
+      "fr": "Tissage",
+      "en": "Weaving",
+      "ar": "نسيج",
+      "lot": "344",
+      "street": "",
+      "block": 10,
+      "source": "https://sidi-ghanem.com/bloc-10-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "w-home",
+      "name": "W.Home",
+      "category": "design",
+      "fr": "Mobilier",
+      "en": "Furniture",
+      "ar": "أثاث",
+      "lot": "",
+      "street": "",
+      "block": 14,
+      "source": "https://sidi-ghanem.com/bloc-14-sidi-ghanem/",
+      "sourceType": "directory",
+      "website": "",
+      "coordinates": null,
+      "locationPending": true
+    },
+    {
+      "id": "gueliz-pneus",
+      "name": "Gueliz Pneus",
+      "category": "auto",
+      "fr": "Vente et montage de pneus",
+      "en": "Tyre sales and fitting",
+      "ar": "بيع وتركيب الإطارات",
+      "lot": "126",
+      "street": "",
+      "source": "https://www.telecontact.ma/annonceur/gueliz-pneus/3234905/marrakech.php",
+      "sourceType": "directory",
+      "coordinates": null,
+      "website": ""
+    },
+    {
+      "id": "zamzam-mall",
+      "name": "Zamzam Mall",
+      "category": "design",
+      "fr": "Centre commercial et équipement de maison",
+      "en": "Shopping centre and home supplies",
+      "ar": "مركز تجاري وتجهيزات منزلية",
+      "lot": "180",
+      "street": "",
+      "source": "https://www.google.com/maps/search/?api=1&query=Zamzam+Mall+Sidi+Ghanem&query_place_id=ChIJRXLs63vtrw0R5KVsXGQgcAI",
+      "sourceType": "directory",
+      "coordinates": null,
+      "website": ""
+    },
+    {
+      "id": "cogemil",
+      "name": "Cogemil",
+      "category": "industry",
+      "fr": "Matériel de construction",
+      "en": "Construction supplies",
+      "ar": "معدات البناء",
+      "lot": "189",
+      "street": "",
+      "source": "https://sidi-ghanem.com/cogemil/",
+      "sourceType": "directory",
+      "coordinates": null,
+      "website": ""
+    },
+    {
+      "id": "kader-oudainia",
+      "name": "Kader Oudainia",
+      "category": "design",
+      "fr": "Création de luminaires",
+      "en": "Lighting design",
+      "ar": "تصميم الإنارة",
+      "lot": "379",
+      "street": "",
+      "source": "https://sidi-ghanem.com/category/bloc9/",
+      "sourceType": "directory",
+      "coordinates": null,
+      "website": ""
     }
   ]
 }
