@@ -1,0 +1,20 @@
+:root{--ink:#25231e;--muted:#695f52;--paper:#f7f4ec;--line:#c8bfb0;--accent:#913f2d;--deep:#41392c;--green:#665744;--shadow:none;font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+.atlas-map .sidebar{background:var(--paper);border-color:var(--line)}
+.atlas-map .sidebar h1{font-size:1.32rem;letter-spacing:-.03em;font-weight:760}
+html[dir=rtl] .atlas-map .sidebar h1{letter-spacing:normal}
+.atlas-map .sidebar .search{border:1px solid var(--line);border-radius:0;background:transparent;box-shadow:none}
+.atlas-map .sidebar .chip-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 13px}
+.atlas-map .sidebar .chip{display:flex;align-items:center;justify-content:space-between;text-align:start;padding:8px 0;min-height:33px;border:0;border-block-start:1px solid var(--line);border-radius:0;min-width:0;background:transparent;color:var(--ink);font-weight:570;white-space:normal}
+.atlas-map .sidebar .chip.active{background:none;color:var(--accent);border-block-start-color:var(--accent);font-weight:780}
+.atlas-map .sidebar .chip.active .chip-count{color:var(--accent)}
+.atlas-map .sidebar .chip:hover{color:var(--accent)}
+.atlas-map .map-filter input{accent-color:var(--accent)}
+.atlas-map .modebar,.atlas-map .map-actions,.atlas-map .map-chip,.atlas-map .selection,.atlas-map .layers-panel,.atlas-map .mobile-list{border-radius:0;box-shadow:none}
+.atlas-map .mode{background:none;border-radius:0}
+.atlas-map .mode.active{background:none;color:var(--accent);box-shadow:inset 0 -2px var(--accent)}
+.atlas-map .result-icon,.atlas-map .brandmark{border-radius:0}
+.atlas-map .result:hover,.atlas-map .result.selected{background:#eee8dd}
+.atlas-map .map-actions button:hover,.atlas-map .map-actions button.active{background:#eee8dd;color:var(--accent)}
+.atlas-map .maplibregl-ctrl-group{border-radius:0;box-shadow:none;border:1px solid var(--line);background:var(--paper)}
+.atlas-map .mobile-list{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+@media(max-width:650px){.atlas-map .sidebar{border-radius:0}.atlas-map .sidebar h1{font-size:1.1rem}.atlas-map .sidebar .chip-row{display:flex;gap:0 12px}.atlas-map .sidebar .chip{flex:none;padding-inline:4px;white-space:nowrap}}

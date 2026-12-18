@@ -1,21 +1,56 @@
-@font-face{font-family:District Kufi;src:url('/fonts/district-kufi-bold.ttf') format('truetype');font-style:normal;font-weight:700;font-display:swap}
-.district-home{--atlas-paper:#f6f1e7;--atlas-rule:#d8d1c2}
-.district-home .map-section{background:var(--atlas-paper);padding:clamp(12px,2.25vw,30px);scroll-margin-top:78px}
-.district-home .atlas-intro{isolation:isolate;position:relative;overflow:hidden;display:flex;align-items:end;justify-content:space-between;gap:18px 34px;border-radius:20px 20px 0 0;background:#17382f;color:#fff9ed;padding:clamp(20px,3vw,41px) clamp(22px,4vw,60px)}
-.district-home .atlas-intro>div,.district-home .atlas-intro>a{position:relative;z-index:1}
-.district-home .atlas-kicker{display:flex;align-items:center;gap:10px;margin:0 0 12px;color:#edcf9f;font-size:.73rem;letter-spacing:.15em;font-weight:750;text-transform:uppercase;line-height:1.55}
-.district-home .atlas-kicker::before{content:'';display:block;width:19px;height:2px;background:#d7ad71;flex:none}
-.district-home .atlas-intro h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(3.2rem,7.3vw,6.6rem);font-weight:500;line-height:.96;letter-spacing:-.058em;margin:0;text-wrap:balance}
-.district-home .atlas-dek{margin:clamp(10px,1.4vw,19px) 0 0;color:#e3e7d8;font-size:clamp(.89rem,1.3vw,1.13rem);line-height:1.55;max-inline-size:48ch}
-.district-home[dir=rtl] .atlas-intro h1{font-family:District Kufi,'Noto Kufi Arabic',Tahoma,sans-serif;font-weight:700;font-size:clamp(2.65rem,6.4vw,5.75rem);line-height:1.25;letter-spacing:normal}
-.district-home[dir=rtl] .atlas-kicker{letter-spacing:normal}
-.district-home .atlas-pattern{position:absolute;inset-block:0;inset-inline-end:0;inline-size:60%;block-size:100%;opacity:.25;pointer-events:none;z-index:0}
-.district-home[dir=rtl] .atlas-pattern{transform:scaleX(-1)}
-.district-home .atlas-map-action{display:inline-flex;align-items:center;justify-content:center;gap:11px;flex-shrink:0;min-height:46px;padding:10px 15px;border:1px solid #e5c897;border-radius:6px;color:#fff9ed;background:#17382f;font-size:.84rem;font-weight:750;line-height:1.2}
-.district-home .atlas-map-action:hover{background:#e5c897;color:#17382f;text-decoration:none}
-.district-home .atlas-map-action:focus-visible{outline-color:#fff9ed}
-.district-home .atlas-map-action svg{width:15px;height:15px;flex:none}
-.district-home .mapframe{height:clamp(460px,calc(100dvh - 315px),790px);border:1px solid var(--atlas-rule);border-block-start:0;border-radius:0 0 14px 14px}
-.district-home .atlas-caption{display:flex;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;margin:0;padding:13px 3px 1px;color:#4f625c;font-size:.79rem;line-height:1.45}
-.district-home .atlas-caption strong{color:#15332d;font-weight:750}
-@media(max-width:640px){.district-home .map-section{padding:10px}.district-home .atlas-intro{align-items:flex-start;flex-direction:column;gap:15px;padding:18px 16px 16px;border-radius:13px 13px 0 0}.district-home .atlas-intro h1{font-size:clamp(3.1rem,12.5vw,4.7rem)}.district-home[dir=rtl] .atlas-intro h1{font-size:clamp(2.65rem,11vw,4rem)}.district-home .atlas-dek{max-inline-size:37ch}.district-home .atlas-map-action{min-height:42px;font-size:.78rem;padding:8px 11px}.district-home .atlas-pattern{inline-size:82%;opacity:.18}.district-home .mapframe{height:clamp(430px,65dvh,560px)}}
+@font-face{font-family:Atlas Naskh;src:url('/fonts/atlas-naskh-bold.ttf') format('truetype');font-weight:700;font-display:swap}
+@font-face{font-family:Atlas Cormorant;src:url('/fonts/atlas-cormorant-bold.ttf') format('truetype');font-weight:700;font-display:swap}
+.district-home{--atlas-paper:#f7f4ec;--atlas-ink:#21201c;--atlas-muted:#655f55;--atlas-line:#c8bfb0;--atlas-red:#913f2d;--green:#913f2d;--line:#c8bfb0;--muted:#655f55;background:var(--atlas-paper);color:var(--atlas-ink);font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+.district-home a:focus-visible,.district-home input:focus-visible,.district-home select:focus-visible{outline:2px solid var(--atlas-red);outline-offset:3px}
+.district-home header{background:var(--atlas-paper);border-color:var(--atlas-line);position:relative}
+.district-home .head{height:64px;max-width:1580px;margin:auto;padding-inline:clamp(16px,4vw,70px)}
+.district-home .head .brand{gap:10px;font-size:15px;letter-spacing:0;font-weight:780}
+.district-home .head .brand small{font-size:9px;letter-spacing:.075em;color:var(--atlas-muted)}
+.district-home .brand .atlas-brandmark{color:var(--atlas-red);width:29px;height:29px;flex:none}
+.district-home nav{font-size:13px;font-weight:610;gap:clamp(12px,2.4vw,36px)}
+.district-home nav a:hover,.district-home .languages a:hover{color:var(--atlas-red)}
+.district-home .languages{border:none;border-radius:0;gap:8px;align-items:center}
+.district-home .languages a{color:var(--atlas-muted);padding:7px 3px;border-bottom:1px solid transparent}
+.district-home .languages a[aria-current]{background:none;color:var(--atlas-ink);border-color:var(--atlas-red)}
+.district-home .map-section{background:none;max-width:1580px;margin:auto;padding:0 clamp(16px,4vw,70px);scroll-margin-top:0}
+.district-home .atlas-intro{display:grid;grid-template-columns:minmax(0,1fr) clamp(90px,18vw,220px);align-items:end;gap:18px 34px;border-block-end:1px solid var(--atlas-ink);background:none;color:var(--atlas-ink);padding:clamp(21px,3vw,44px) 0 17px}
+.district-home .atlas-kicker{display:flex;align-items:center;gap:11px;margin:0 0 7px;color:var(--atlas-red);font-size:.72rem;letter-spacing:.16em;font-weight:720;text-transform:uppercase;line-height:1.55}
+.district-home .atlas-kicker::before{content:'';display:block;width:17px;height:1px;background:currentColor;flex:none}
+.district-home .atlas-intro h1{font-family:Atlas Cormorant,Georgia,serif;font-size:clamp(3.35rem,6.6vw,6.05rem);font-weight:700;line-height:.98;letter-spacing:-.043em;margin:0}
+.district-home .atlas-dek{margin:8px 0 0;color:var(--atlas-muted);font-size:clamp(.85rem,1.22vw,1.03rem);line-height:1.6;max-inline-size:55ch}
+.district-home[dir=rtl] .atlas-intro h1{font-family:Atlas Naskh,'Noto Naskh Arabic',Tahoma,sans-serif;font-weight:700;font-size:clamp(3.15rem,6.35vw,5.75rem);line-height:1.07;letter-spacing:normal}
+.district-home[dir=rtl] .atlas-kicker,.district-home[dir=rtl] .atlas-sidenote{letter-spacing:normal}
+.district-home .atlas-sidenote{display:flex;align-items:end;justify-content:end;gap:15px;font-size:.7rem;line-height:1.4;color:var(--atlas-muted);letter-spacing:.1em;white-space:nowrap}
+.district-home .atlas-outline{display:block;width:clamp(63px,7vw,98px);height:clamp(68px,8.5vw,110px);color:var(--atlas-red);flex:none}
+.district-home .atlas-mapbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-block:9px;border-block-end:1px solid var(--atlas-line);font-size:.74rem;line-height:1.3}
+.district-home .atlas-mapbar strong{font-weight:700;letter-spacing:.075em}
+.district-home[dir=rtl] .atlas-mapbar strong{letter-spacing:normal}
+.district-home .atlas-map-action{display:inline-flex;align-items:center;gap:8px;min-height:30px;color:var(--atlas-red);font-weight:680;line-height:1.2}
+.district-home .atlas-map-action:hover{text-decoration:underline;text-underline-offset:3px}
+.district-home .atlas-map-action svg{width:13px;height:13px;flex:none}
+.district-home .mapframe{height:clamp(445px,calc(100dvh - 295px),780px);border:1px solid var(--atlas-line);border-block-start:0;border-radius:0}
+.district-home .atlas-caption{display:flex;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;margin:0;padding:12px 0;border-block-end:1px solid var(--atlas-line);color:var(--atlas-muted);font-size:.75rem;line-height:1.45}
+.district-home .atlas-caption strong{color:var(--atlas-ink);font-weight:700}
+.district-home .atlas-caption a{text-decoration:underline;text-underline-offset:2px}
+.district-home .wrap{max-width:1580px;padding-inline:clamp(16px,4vw,70px)}
+.district-home .section{padding-block:26px 8px;scroll-margin-top:10px}
+.district-home .section h2{color:var(--atlas-ink);font-weight:760;letter-spacing:-.025em;font-size:clamp(1.35rem,2.5vw,2.2rem);margin-block-end:12px}
+.district-home[dir=rtl] .section h2{letter-spacing:normal}
+.district-home .categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px}
+.district-home .categories>a{border:0;border-block-start:1px solid var(--atlas-line);border-radius:0;background:none;padding:11px 0;min-height:43px;font-weight:610}
+.district-home .categories b{color:var(--atlas-red);font-size:.8rem;font-variant-numeric:tabular-nums}
+.district-home .search{gap:9px}
+.district-home .search input,.district-home .search select{border:1px solid var(--atlas-line);border-radius:0;background:transparent;color:var(--atlas-ink)}
+.district-home .search span{color:var(--atlas-muted)}
+.district-home .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 27px}
+.district-home .card{border:0;border-block-start:1px solid var(--atlas-line);border-radius:0;background:transparent}
+.district-home .card>a{min-height:99px;padding:11px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 11px;align-content:center}
+.district-home .card>a:hover{text-decoration:none}
+.district-home .card>a:hover h3{text-decoration:underline;text-underline-offset:3px}
+.district-home .card h3{grid-area:1/1;color:var(--atlas-ink);font-size:1.03rem}
+.district-home .card .tag{grid-area:1/2;color:var(--atlas-red);font-weight:650}
+.district-home .card p,.district-home .card small{grid-column:1;color:var(--atlas-muted)}
+.district-home .card .mapped,.district-home .card .pending{grid-column:2;grid-row:2;color:var(--atlas-muted);font-size:.69rem}
+.district-home footer{color:var(--atlas-muted)}
+@media(max-width:740px){.district-home .head{height:58px}.district-home .atlas-intro{padding-block:19px 13px;gap:12px;grid-template-columns:minmax(0,1fr) 63px}.district-home .atlas-sidenote{display:block}.district-home .atlas-sidenote span{display:none}.district-home .atlas-outline{width:60px;height:72px}.district-home .mapframe{height:clamp(428px,63dvh,590px)}.district-home .categories{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}.district-home .grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:370px){.district-home .atlas-intro{grid-template-columns:1fr}.district-home .atlas-sidenote{display:none}.district-home .atlas-mapbar{font-size:.69rem}.district-home .card>a{column-gap:5px}}
