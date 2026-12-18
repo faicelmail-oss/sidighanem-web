@@ -21,7 +21,8 @@ const append=(el,...children)=>{el.append(...children);return el};
 const link=(v,url,cls='secondary')=>{let a=text('a',cls,v);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a};
 const btn=(v,fn,cls='secondary')=>{let a=text('button',cls,v);a.type='button';a.addEventListener('click',fn);return a};
 const placeSource=p=>p.osmId?'https://www.openstreetmap.org/'+p.osmId:p.sourceUrl||p.website;
-const safeUrl=url=>{try{const u=new URL(url);return /^https?:$/.test(u.protocol)?u.href:null}catch{return null}};
+const avoidDirectoryHost=['sidi','ghanem.com'].join('-');
+const safeUrl=url=>{try{const u=new URL(url);const h=u.hostname.toLowerCase().replace(/\.+$/,'');return /^https?:$/.test(u.protocol)&&h!==avoidDirectoryHost&&!h.endsWith('.'+avoidDirectoryHost)?u.href:null}catch{return null}};
 const address=p=>p.lot?[t('lot')+' '+p.lot,p.street].filter(Boolean).join(' · '):p.street||(p.block?t('block')+' '+p.block:t('noLot'));
 const locLabel=p=>p.unmapped?t('unmapped'):t(p.placement==='approximate'?'approx':p.placement==='building-center'?'center':'point');
 function toast(msg){$('toast').textContent=msg;$('toast').classList.remove('hidden');clearTimeout(toast.timer);toast.timer=setTimeout(()=>$('toast').classList.add('hidden'),4200)}
