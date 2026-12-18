@@ -18,3 +18,10 @@ html[dir=rtl] .atlas-map .sidebar h1{letter-spacing:normal}
 .atlas-map .maplibregl-ctrl-group{border-radius:0;box-shadow:none;border:1px solid var(--line);background:var(--paper)}
 .atlas-map .mobile-list{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
 @media(max-width:650px){.atlas-map .sidebar{border-radius:0}.atlas-map .sidebar h1{font-size:1.1rem}.atlas-map .sidebar .chip-row{display:flex;gap:0 12px}.atlas-map .sidebar .chip{flex:none;padding-inline:4px;white-space:nowrap}}
+
+/* Match the directory’s white interface; do not recolour basemap or marker data. */
+:root{--ink:#131820;--muted:#505d68;--paper:#fff;--line:#c5ccd3;--accent:#174f79;--deep:#102d48;--green:#505d68}
+.atlas-map .sidebar{background:#fff}
+.atlas-map .sidebar-head .search{background:#fff}
+.atlas-map .result:hover,.atlas-map .result.selected,.atlas-map .map-actions button:hover,.atlas-map .map-actions button.active{background:#eff3f6}
+.atlas-map .map-chip,.atlas-map .modebar,.atlas-map .map-actions,.atlas-map .legend,.atlas-map .coords,.atlas-map .selection{border-color:var(--line)}
