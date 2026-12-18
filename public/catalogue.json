@@ -168,7 +168,16 @@
       ],
       "ar": "طباعة ولافتات",
       "coordinateSource": "https://maps.app.goo.gl/gm5NgczETUyq2meX8",
-      "placement": "mapped-point"
+      "placement": "mapped-point",
+      "profileCheckedOn": "2026-12-18",
+      "hours": [
+        "08:30–12:30 / 14:30–18:30",
+        "08:30–12:30 / 14:30–18:30",
+        "08:30–12:30 / 14:30–18:30",
+        "08:30–12:30 / 14:30–18:30",
+        "08:30–12:30 / 15:00–18:30",
+        "08:30–13:00"
+      ]
     },
     {
       "id": "4s-print",
@@ -598,7 +607,7 @@
       "fr": "Atelier de mobilier",
       "en": "Furniture workshop",
       "source": "https://atelierbalagan.com/contact",
-      "website": "https://atelierbalagan.com/contact",
+      "website": "https://atelierbalagan.com/",
       "sourceType": "official",
       "phone": "+212668558189",
       "coordinates": [
@@ -611,15 +620,18 @@
         "09:00–18:00",
         "09:00–18:00",
         "09:00–18:00",
-        "09:00–13:00",
-        "appointment"
+        "09:00–13:00"
       ],
       "email": "contact@atelierbalagan.com",
       "ar": "ورشة أثاث",
       "coordinateSource": "https://atelierbalagan.com/contact",
       "placement": "mapped-point",
       "coordinateEvidence": "https://www.google.com/maps?cid=17528777559752842326",
-      "coordinatePrecision": "plus-code-cell-center-14m"
+      "coordinatePrecision": "plus-code-cell-center-14m",
+      "profileCheckedOn": "2026-12-18",
+      "social": [
+        "https://linktr.ee/atelierbalagan"
+      ]
     },
     {
       "id": "atelier-landon",
@@ -2165,12 +2177,12 @@
       "fr": "Luminaires",
       "en": "Lighting",
       "ar": "إنارة",
-      "lot": "",
+      "lot": "166",
       "street": "",
       "block": 1,
-      "source": "",
-      "sourceType": "directory",
-      "website": "",
+      "source": "https://carrelighting.com/",
+      "sourceType": "official",
+      "website": "https://carrelighting.com/",
       "coordinates": [
         -8.0373376,
         31.6635067
@@ -2183,7 +2195,10 @@
       "coordinateConfidence": 0.6011826992034912,
       "coordinateSourceRecord": "297790650291283",
       "coordinateSourceDate": "2026-12-07T00:00:00.000Z",
-      "coordinateSourceAddress": ""
+      "coordinateSourceAddress": "",
+      "phone": "+212659573465",
+      "email": "direction@carrelighting.com",
+      "profileCheckedOn": "2026-12-18"
     },
     {
       "id": "maitre-cirier",
@@ -2778,12 +2793,12 @@
       "fr": "Marbre",
       "en": "Marble",
       "ar": "رخام",
-      "lot": "",
+      "lot": "223",
       "street": "",
       "block": 6,
-      "source": "",
-      "sourceType": "directory",
-      "website": "",
+      "source": "https://www.itranemarbre.com/contact/",
+      "sourceType": "official",
+      "website": "https://www.itranemarbre.com/",
       "coordinates": [
         -8.0490093,
         31.673813
@@ -2796,7 +2811,10 @@
       "coordinateConfidence": 0.905594527721405,
       "coordinateSourceRecord": "216612865157998",
       "coordinateSourceDate": "2026-12-07T00:00:00.000Z",
-      "coordinateSourceAddress": "223, Q.I Sidi Ghanem "
+      "coordinateSourceAddress": "223, Q.I Sidi Ghanem ",
+      "phone": "+212524335656",
+      "email": "info@itranemarbre.com",
+      "profileCheckedOn": "2026-12-18"
     },
     {
       "id": "les-dix-doigts",
@@ -2869,12 +2887,12 @@
       "fr": "Équipement de maison",
       "en": "Home equipment",
       "ar": "تجهيزات منزلية",
-      "lot": "",
+      "lot": "275",
       "street": "",
       "block": 7,
-      "source": "",
-      "sourceType": "directory",
-      "website": "",
+      "source": "https://flammeplus.com/contact/",
+      "sourceType": "official",
+      "website": "https://flammeplus.com/",
       "coordinates": [
         -8.0430509,
         31.6698628
@@ -2887,7 +2905,10 @@
       "coordinateConfidence": 0.634424090385437,
       "coordinateSourceRecord": "105918011147582",
       "coordinateSourceDate": "2026-12-07T00:00:00.000Z",
-      "coordinateSourceAddress": "FLAMME PLUS, Sidi ghanem Lot 275"
+      "coordinateSourceAddress": "FLAMME PLUS, Sidi ghanem Lot 275",
+      "phone": "+212526621621",
+      "email": "kajoune.flammeplus@gmail.com",
+      "profileCheckedOn": "2026-12-18"
     },
     {
       "id": "huilarome",
@@ -2896,14 +2917,17 @@
       "fr": "Huiles et senteurs",
       "en": "Oils and fragrances",
       "ar": "زيوت وعطور",
-      "lot": "",
+      "lot": "257",
       "street": "",
       "block": 7,
-      "source": "",
-      "sourceType": "directory",
-      "website": "",
+      "source": "https://huilaromelab.com/a-propos/",
+      "sourceType": "official",
+      "website": "https://huilaromelab.com/",
       "coordinates": null,
-      "locationPending": true
+      "locationPending": true,
+      "phone": "+212524331023",
+      "email": "contact@huilaromelab.com",
+      "profileCheckedOn": "2026-12-18"
     },
     {
       "id": "mcc-gallery",
@@ -2971,14 +2995,19 @@
       "fr": "Restaurant japonais",
       "en": "Japanese restaurant",
       "ar": "مطعم ياباني",
-      "lot": "",
+      "lot": "308",
       "street": "",
       "block": 8,
-      "source": "",
-      "sourceType": "directory",
-      "website": "",
+      "source": "https://japaneseikisushi.com/",
+      "sourceType": "official",
+      "website": "https://japaneseikisushi.com/",
       "coordinates": null,
-      "locationPending": true
+      "locationPending": true,
+      "phone": "+212664001549",
+      "profileCheckedOn": "2026-12-18",
+      "social": [
+        "https://www.instagram.com/sushiikimarrakech/"
+      ]
     },
     {
       "id": "vision-originale",
@@ -3035,11 +3064,11 @@
       "fr": "Produits alimentaires",
       "en": "Food products",
       "ar": "منتجات غذائية",
-      "lot": "",
+      "lot": "534",
       "street": "",
       "block": 8,
-      "source": "",
-      "sourceType": "directory",
+      "source": "https://www.petitfute.com/v48159-marrakech/c650-produits-gourmands-vins/c1185-bio/1691496-comptoir-paysan.html",
+      "sourceType": "public",
       "website": "",
       "coordinates": [
         -8.0427986,
@@ -3053,7 +3082,12 @@
       "coordinateConfidence": 0.8932064175605774,
       "coordinateSourceRecord": "214927105904255",
       "coordinateSourceDate": "2026-12-07T00:00:00.000Z",
-      "coordinateSourceAddress": "534 Q.I"
+      "coordinateSourceAddress": "534 Q.I",
+      "phone": "+212525087020",
+      "profileCheckedOn": "2026-12-18",
+      "social": [
+        "https://www.facebook.com/214927105904255/"
+      ]
     },
     {
       "id": "moroccan-touch",
@@ -3244,14 +3278,19 @@
       "fr": "Mobilier et décoration",
       "en": "Furniture and decor",
       "ar": "أثاث وديكور",
-      "lot": "",
+      "lot": "377",
       "street": "",
       "block": 9,
-      "source": "",
-      "sourceType": "directory",
+      "source": "https://www.elle.fr/Deco/Reportages/City-guide/Les-bonnes-adresses-deco-de-la-redaction-a-Marrakech-4402413",
+      "sourceType": "public",
       "website": "",
       "coordinates": null,
-      "locationPending": true
+      "locationPending": true,
+      "phone": "+212524336441",
+      "profileCheckedOn": "2026-12-18",
+      "social": [
+        "https://www.instagram.com/maisonsarayan/"
+      ]
     },
     {
       "id": "heritage-berbere",
@@ -3365,8 +3404,8 @@
       "ar": "معدات البناء",
       "lot": "189",
       "street": "",
-      "source": "",
-      "sourceType": "directory",
+      "source": "https://www.telecontact.ma/annonceur/cogemil-s-a-r-l/3145687/marrakech.php",
+      "sourceType": "public",
       "coordinates": [
         -8.0499628,
         31.6765184
@@ -3379,7 +3418,9 @@
       "coordinateConfidence": 0.7882137894630432,
       "coordinateSourceRecord": "460116597393529",
       "coordinateSourceDate": "2026-12-07T00:00:00.000Z",
-      "coordinateSourceAddress": "189, Rte de Safi"
+      "coordinateSourceAddress": "189, Rte de Safi",
+      "phone": "+212524356262",
+      "profileCheckedOn": "2026-12-18"
     },
     {
       "id": "kader-oudainia",
