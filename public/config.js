@@ -1,1 +1,1 @@
-window.SG_CONFIG={ satelliteTileUrl:"", satelliteAttribution:"", satelliteMaxZoom:19 };
+window.SG_CONFIG={ satelliteTileUrl:"https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg", satelliteAttribution:'<a href="https://cloudless.eox.at" target="_blank" rel="noopener">EOxCloudless</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017) · CC BY 4.0', satelliteMaxZoom:14 };

@@ -297,8 +297,15 @@
       "website": "https://creajit.com/le-pavillon",
       "sourceType": "official",
       "phone": "",
-      "coordinates": null,
-      "ar": "مطعم وتموين"
+      "coordinates": [
+        -8.0444293,
+        31.6730845
+      ],
+      "ar": "مطعم وتموين",
+      "coordinateSource": "https://creajit.com/le-pavillon",
+      "placement": "mapped-point",
+      "coordinateEvidence": "https://www.google.com/maps/dir/?api=1&destination=Le+Pavillon+Jit&destination_place_id=ChIJ0wUzGgDtrw0R2Nd8pzjF4Q0",
+      "coordinatePrecision": "business-published-map-destination"
     },
     {
       "id": "tribaliste-the-lab",
@@ -550,7 +557,10 @@
       "website": "https://atelierbalagan.com/contact",
       "sourceType": "official",
       "phone": "+212668558189",
-      "coordinates": null,
+      "coordinates": [
+        -8.0438125,
+        31.6664375
+      ],
       "hours": [
         "09:00–18:00",
         "09:00–18:00",
@@ -561,7 +571,11 @@
         "appointment"
       ],
       "email": "contact@atelierbalagan.com",
-      "ar": "ورشة أثاث"
+      "ar": "ورشة أثاث",
+      "coordinateSource": "https://atelierbalagan.com/contact",
+      "placement": "mapped-point",
+      "coordinateEvidence": "https://www.google.com/maps?cid=17528777559752842326",
+      "coordinatePrecision": "plus-code-cell-center-14m"
     },
     {
       "id": "atelier-landon",
