@@ -1,0 +1,26 @@
+name: Sidi Ghanem open places audit
+on:
+  push:
+    paths:
+      - '.github/workflows/places-audit.yml'
+      - 'scripts/places-audit.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  candidates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install overturemaps
+      - run: overturemaps download --bbox=-8.0534063,31.6618928,-8.03447,31.6809858 -f geojson --type=place -o /tmp/sg-places.geojson
+      - run: python scripts/places-audit.py /tmp/sg-places.geojson
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coordinate-candidates
+          path: coordinate-candidates.json
+          retention-days: 7
