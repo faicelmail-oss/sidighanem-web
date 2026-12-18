@@ -74,21 +74,32 @@ function fallbackMap(){
  const host=$('map');host.replaceChildren();host.style.background='#f1eee5';const svgNS='http://www.w3.org/2000/svg',el=(name,attrs={})=>{const n=document.createElementNS(svgNS,name);Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,v));return n};
  const [w,s,e,n]=data.bbox,fac=Math.cos((s+n)/2*Math.PI/180)*111320,Y=111320,project=([x,y])=>[(x-w)*fac,(n-y)*Y],unproject=([x,y])=>[w+x/fac,n-y/Y],W=(e-w)*fac,H=(n-s)*Y;
  const svg=el('svg',{width:'100%',height:'100%',role:'img','aria-label':'Sidi Ghanem map · OpenStreetMap'});svg.style.cssText='display:block;touch-action:none;cursor:grab;user-select:none;overflow:hidden';host.append(svg);
- const g={};for(const k of ['area','roads','buildings','outline','highlight','lots','places','position']){g[k]=el('g');svg.append(g[k])}
+ const g={};for(const k of ['tiles','area','roads','buildings','outline','highlight','lots','places','position']){g[k]=el('g');svg.append(g[k])}
  const paths=coords=>coords.map((p,i)=>(i?'L':'M')+project(p).map(v=>v.toFixed(2)).join(' ')).join(' ');
  const poly=f=>f.geometry.coordinates.map(r=>paths(r)+' Z').join(' ');
  const path=(p,attrs)=>el('path',{d:p,'vector-effect':'non-scaling-stroke',...attrs});
- const defs=el('defs');const clip=el('clipPath',{id:'district-clip'});clip.append(path(poly(data.boundary),{}));defs.append(clip);svg.prepend(defs);for(const k of ['roads','buildings','highlight'])g[k].setAttribute('clip-path','url(#district-clip)');g.area.append(path(poly(data.boundary),{fill:'#e8d9cb','fill-opacity':'.35'}));
- g.outline.append(path(poly(data.boundary),{fill:'none',stroke:'#aa503d','stroke-width':'2.2','stroke-dasharray':'7 5'}));
+ const defs=el('defs');const clip=el('clipPath',{id:'district-clip'});clip.append(path(poly(data.boundary),{}));defs.append(clip);svg.prepend(defs);for(const k of ['roads','buildings','highlight'])g[k].setAttribute('clip-path','url(#district-clip)');g.area.append(path(poly(data.boundary),{fill:'#e1e9e2','fill-opacity':'.25'}));
+ g.outline.append(path(poly(data.boundary),{fill:'none',stroke:'#286451','stroke-width':'2.2','stroke-dasharray':'7 5'}));
  for(const f of data.streets.features){const p=f.properties;g.roads.append(path(paths(f.geometry.coordinates),{fill:'none',stroke:'#cbbb9d','stroke-width':p.highway==='primary'||p.highway==='secondary'?'6':'3.8','stroke-linecap':'round','stroke-linejoin':'round'}));g.roads.append(path(paths(f.geometry.coordinates),{fill:'none',stroke:'#fffefa','stroke-width':p.highway==='primary'||p.highway==='secondary'?'4.4':'2.4','stroke-linecap':'round','stroke-linejoin':'round'}));}
- for(const f of data.buildings.features){const p=path(poly(f),{fill:'#cbb49b','fill-opacity':'.9',stroke:'#a68b71','stroke-width':'.6','fill-rule':'evenodd'});p.style.cursor='pointer';p.addEventListener('click',()=>{if(!dragged)showBuilding(f)});g.buildings.append(p)}
+ for(const f of data.buildings.features){const p=path(poly(f),{fill:'#c4b8a7','fill-opacity':'.85',stroke:'#9a8b7b','stroke-width':'.6','fill-rule':'evenodd'});p.style.cursor='pointer';p.addEventListener('click',()=>{if(!dragged)showBuilding(f)});g.buildings.append(p)}
  const scaleBox=document.createElement('div');scaleBox.style.cssText='position:absolute;bottom:40px;left:16px;background:#fffdf5db;border-radius:4px;padding:4px 8px;color:#403c31;font-size:10px;pointer-events:none';host.append(scaleBox);
- const attrib=document.createElement('a');attrib.href='https://www.openstreetmap.org/copyright';attrib.target='_blank';attrib.rel='noopener';attrib.textContent='© OpenStreetMap · ODbL';attrib.style.cssText='position:absolute;bottom:7px;right:9px;color:#595348;background:#fffdf5e0;padding:3px 6px;font-size:10px;text-decoration:none';host.append(attrib);
+ const attrib=document.createElement('a');attrib.href='https://www.openstreetmap.org/copyright';attrib.target='_blank';attrib.rel='noopener';attrib.textContent='© OpenStreetMap contributors · ODbL';attrib.style.cssText='position:absolute;bottom:7px;right:9px;color:#595348;background:#fffdf5e0;padding:3px 6px;font-size:10px;text-decoration:none';host.append(attrib);
  const controls=document.createElement('div');controls.className='fallback-zoom';controls.style.cssText='position:absolute;right:16px;top:254px;z-index:2;background:#fffdf8;border:1px solid #dcd5c6;border-radius:10px;box-shadow:0 2px 8px #0001;overflow:hidden;display:grid';host.append(controls);
  for(const [glyph,mult,label] of [['+',.65,'Zoom in'],['−',1.55,'Zoom out']]){const b=document.createElement('button');b.type='button';b.textContent=glyph;b.setAttribute('aria-label',label);b.style.cssText='width:37px;height:37px;font-size:24px;color:#423a31;background:white;border:0;border-bottom:1px solid #e8e4da;cursor:pointer';b.addEventListener('click',()=>zoomAt(mult,host.clientWidth/2,host.clientHeight/2));controls.append(b)}
  const sources={'sg-places':fcoll(filtered().filter(f=>f.geometry)),'sg-highlight':fcoll([]),'sg-position':fcoll([]),'sg-boundary':data.boundary};
  let cx=W/2,cy=H/2,span=Math.max(W,H)*1.25,maxSpan=span,dragged=false,points=new Map(),initiallyFit=true;
  function viewport(){const width=Math.max(1,host.clientWidth),height=Math.max(1,host.clientHeight),aspect=width/height,vw=span*Math.max(aspect,1),vh=span*Math.max(1,1/aspect);return{width,height,vw,vh,x:cx-vw/2,y:cy-vh/2,unit:vw/width}}
+
+ let tileImages=new Map(),paintedTiles=0;
+ function drawTiles(){const v=viewport(),z=Math.max(14,Math.min(19,Math.round(Math.log2(156543.03392*Math.cos((n+s)/2*Math.PI/180)/v.unit)))),scale=2**z;
+ const tileX=lon=>(lon+180)/360*scale,tileY=lat=>(1-Math.asinh(Math.tan(lat*Math.PI/180))/Math.PI)/2*scale;
+ const tileLon=x=>x/scale*360-180,tileLat=y=>Math.atan(Math.sinh(Math.PI*(1-2*y/scale)))*180/Math.PI;
+ const [minLon,maxLat]=unproject([v.x,v.y]),[maxLon,minLat]=unproject([v.x+v.vw,v.y+v.vh]);
+ const minX=Math.floor(tileX(minLon)),maxX=Math.floor(tileX(maxLon)),minY=Math.floor(tileY(maxLat)),maxY=Math.floor(tileY(minLat)),wanted=new Set();
+ if((maxX-minX+1)*(maxY-minY+1)>70)return;
+ for(let x=minX;x<=maxX;x++)for(let y=minY;y<=maxY;y++){let k=z+'/'+x+'/'+y;wanted.add(k);if(tileImages.has(k))continue;const a=project([tileLon(x),tileLat(y)]),b=project([tileLon(x+1),tileLat(y+1)]);let im=el('image',{x:a[0],y:a[1],width:b[0]-a[0]+.15,height:b[1]-a[1]+.15,preserveAspectRatio:'none','pointer-events':'none'});im.addEventListener('load',()=>{paintedTiles++;g.buildings.style.opacity='.32';g.roads.style.opacity='.32';g.area.style.opacity='.22'});im.setAttribute('href','https://tile.openstreetmap.org/'+k+'.png');tileImages.set(k,im);g.tiles.append(im)}
+ for(const [k,im] of tileImages)if(!wanted.has(k)){im.remove();tileImages.delete(k)}
+ }
  function drawPoints(){const {unit}=viewport(),sz=unit*12;
   for(const key of ['places','highlight','position','lots'])g[key].replaceChildren();
   for(const f of sources['sg-highlight'].features)g.highlight.append(path(poly(f),{fill:'#be644c','fill-opacity':'.6',stroke:'#a74630','stroke-width':'2'}));
@@ -97,10 +108,10 @@ function fallbackMap(){
    (user?g.position:g.places).append(group)};
   sources['sg-places'].features.forEach(f=>drawPin(f));sources['sg-position'].features.forEach(f=>drawPin(f,true));
   if(visibility.lots)for(const f of data.buildings.features.filter(f=>f.properties.lot)){const p=f.geometry.coordinates[0],x=p.reduce((a,b)=>a+b[0],0)/p.length,y=p.reduce((a,b)=>a+b[1],0)/p.length,[a,b]=project([x,y]),label=el('text',{x:a,y:b,'font-size':unit*9,fill:'#513c2b','text-anchor':'middle','paint-order':'stroke',stroke:'#fff8eb','stroke-width':unit*2});label.textContent=f.properties.lot;g.lots.append(label)}
-  g.area.style.display=g.outline.style.display=visibility.boundary?'':'none';g.buildings.style.display=visibility.buildings?'':'none';g.places.style.display=visibility.places?'':'none';g.lots.style.display=visibility.lots?'':'none';g.roads.style.opacity=visibility.roads?'1':'.7';
+  g.area.style.display=g.outline.style.display=visibility.boundary?'':'none';g.buildings.style.display=visibility.buildings?'':'none';g.places.style.display=visibility.places?'':'none';g.lots.style.display=visibility.lots?'':'none';g.roads.style.opacity=paintedTiles?(visibility.roads?'.32':'0'):(visibility.roads?'1':'.7');
   const base=Math.max(1,unit*85),pow=10**Math.floor(Math.log10(base)),dist=[1,2,5,10].map(v=>v*pow).filter(v=>v<=base).pop()||pow;scaleBox.textContent=(dist>=1000?dist/1000+' km':dist+' m');scaleBox.style.borderBottom='2px solid #403c31';scaleBox.style.minWidth=(dist/unit)+'px';
  }
- function clampView(){const v=viewport();cx=Math.max(Math.min(W/2,v.vw/2),Math.min(Math.max(W/2,W-v.vw/2),cx));cy=Math.max(Math.min(H/2,v.vh/2),Math.min(Math.max(H/2,H-v.vh/2),cy))}function render(){clampView();const v=viewport();svg.setAttribute('viewBox',[v.x,v.y,v.vw,v.vh].join(' '));drawPoints();const z=controls.querySelectorAll('button');if(z.length===2){z[0].disabled=span<=55.01;z[1].disabled=span>=maxSpan-.01}}
+ function clampView(){const v=viewport();cx=Math.max(Math.min(W/2,v.vw/2),Math.min(Math.max(W/2,W-v.vw/2),cx));cy=Math.max(Math.min(H/2,v.vh/2),Math.min(Math.max(H/2,H-v.vh/2),cy))}function render(){clampView();const v=viewport();svg.setAttribute('viewBox',[v.x,v.y,v.vw,v.vh].join(' '));drawTiles();drawPoints();const z=controls.querySelectorAll('button');if(z.length===2){z[0].disabled=span<=55.01;z[1].disabled=span>=maxSpan-.01}}
  function zoomAt(mult,x,y){const v=viewport(),px=v.x+x*v.unit,py=v.y+y*v.unit;const next=Math.max(55,Math.min(maxSpan,span*mult)),ratio=next/span;cx=px+(cx-px)*ratio;cy=py+(cy-py)*ratio;span=next;initiallyFit=false;render()}
  svg.addEventListener('wheel',ev=>{ev.preventDefault();const r=svg.getBoundingClientRect();zoomAt(Math.exp(Math.sign(ev.deltaY)*.18),ev.clientX-r.left,ev.clientY-r.top)},{passive:false});
  svg.addEventListener('pointerdown',ev=>{if(points.size===0)dragged=false;points.set(ev.pointerId,[ev.clientX,ev.clientY]);if(points.size>1)dragged=true;svg.style.cursor='grabbing'});
@@ -110,7 +121,7 @@ function fallbackMap(){
  const fitLocal=(bbox,opts={})=>{const a=project(bbox[0]),b=project(bbox[1]),v=viewport(),factor=1.2;cx=(a[0]+b[0])/2;cy=(a[1]+b[1])/2;span=Math.max(Math.abs(a[0]-b[0])/Math.max(v.width/v.height,1),Math.abs(a[1]-b[1])/Math.max(v.height/v.width,1),80)*factor;if(initiallyFit)maxSpan=span;span=Math.min(span,maxSpan);render()};
  const adapter={fallback:true,getSource:id=>sources[id]?{setData:d=>{sources[id]=d;drawPoints()}}:null,getStyle:()=>({}),getLayer:id=>Object.values(layerIds).flat().includes(id)?{}:null,setLayoutProperty:()=>drawPoints(),getCenter:()=>{const [lng,lat]=unproject([cx,cy]);return{lng,lat}},getZoom:()=>Math.max(11,Math.min(20.5,17+Math.log2(1000/span))),flyTo:({center,zoom})=>{[cx,cy]=project(center);span=Math.max(70,1000/2**(zoom-17));initiallyFit=false;render()},fitBounds:fitLocal,easeTo:()=>{},remove:()=>host.replaceChildren()};
  if(typeof ResizeObserver!=='undefined')new ResizeObserver(()=>{if(initiallyFit)fitLocal([[w,s],[e,n]]);else render()}).observe(host);
- visibility.roads=true;document.querySelector('[data-layer=roads]').checked=true;const d3=document.querySelector('[data-mode="3d"]');d3.title=lang==='fr'?'3D nécessite WebGL':'3D requires WebGL';d3.disabled=true;d3.style.opacity='.45';$('mapError').classList.add('hidden');
+ visibility.roads=true;document.querySelector('[data-layer=roads]').checked=true;const d3=document.querySelector('[data-mode="3d"]');d3.title=lang==='ar'?'تتطلب الخريطة ثلاثية الأبعاد WebGL':lang==='fr'?'3D nécessite WebGL':'3D requires WebGL';d3.disabled=true;d3.style.opacity='.45';$('mapError').classList.add('hidden');
  fitLocal([[w,s],[e,n]]);return adapter;
 }
 
