@@ -38,3 +38,5 @@ html.night-atlas .maplibregl-ctrl-scale{background:#071d35dd;color:#e3effb;borde
 
 html.night-atlas .atlas-map .map-actions button{background:#0d2b48;color:#e3effb}
 html.night-atlas .atlas-map .map-actions button:hover,html.night-atlas .atlas-map .map-actions button.active{background:#183a59;color:#fff}
+
+@media(max-width:650px){html.night-atlas .atlas-map .mobile-list{background:#fff;color:#102b47;border:2px solid #fff;box-shadow:0 4px 14px #06192d96;max-width:calc(100% - 24px);width:max-content;white-space:normal;line-height:1.2;font-size:13px;min-height:44px;padding:10px 13px}html.night-atlas .map-bottom{pointer-events:none}}
