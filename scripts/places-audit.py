@@ -39,3 +39,7 @@ for r in cat:
 Path('coordinate-candidates.json').write_text(json.dumps(out,ensure_ascii=False,indent=2))
 print('Inside district:',len(places),'exact-name candidates:',len(out))
 for x in out:print(json.dumps(x,ensure_ascii=False))
+
+# Compact names and business identifiers for manual review of spelling variations.
+for p,x,y in places:
+    print('PLACE '+json.dumps(dict(name=names(p),location=[x,y],confidence=p.get('confidence'),addresses=obj(p.get('addresses')),websites=obj(p.get('websites')),phones=obj(p.get('phones')),sources=obj(p.get('sources'))),ensure_ascii=False))
