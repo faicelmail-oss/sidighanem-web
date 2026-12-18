@@ -1,0 +1,21 @@
+@font-face{font-family:District Kufi;src:url('/fonts/district-kufi-bold.ttf') format('truetype');font-style:normal;font-weight:700;font-display:swap}
+.district-home{--atlas-paper:#f6f1e7;--atlas-rule:#d8d1c2}
+.district-home .map-section{background:var(--atlas-paper);padding:clamp(12px,2.25vw,30px);scroll-margin-top:78px}
+.district-home .atlas-intro{isolation:isolate;position:relative;overflow:hidden;display:flex;align-items:end;justify-content:space-between;gap:18px 34px;border-radius:20px 20px 0 0;background:#17382f;color:#fff9ed;padding:clamp(20px,3vw,41px) clamp(22px,4vw,60px)}
+.district-home .atlas-intro>div,.district-home .atlas-intro>a{position:relative;z-index:1}
+.district-home .atlas-kicker{display:flex;align-items:center;gap:10px;margin:0 0 12px;color:#edcf9f;font-size:.73rem;letter-spacing:.15em;font-weight:750;text-transform:uppercase;line-height:1.55}
+.district-home .atlas-kicker::before{content:'';display:block;width:19px;height:2px;background:#d7ad71;flex:none}
+.district-home .atlas-intro h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(3.2rem,7.3vw,6.6rem);font-weight:500;line-height:.96;letter-spacing:-.058em;margin:0;text-wrap:balance}
+.district-home .atlas-dek{margin:clamp(10px,1.4vw,19px) 0 0;color:#e3e7d8;font-size:clamp(.89rem,1.3vw,1.13rem);line-height:1.55;max-inline-size:48ch}
+.district-home[dir=rtl] .atlas-intro h1{font-family:District Kufi,'Noto Kufi Arabic',Tahoma,sans-serif;font-weight:700;font-size:clamp(2.65rem,6.4vw,5.75rem);line-height:1.25;letter-spacing:normal}
+.district-home[dir=rtl] .atlas-kicker{letter-spacing:normal}
+.district-home .atlas-pattern{position:absolute;inset-block:0;inset-inline-end:0;inline-size:60%;block-size:100%;opacity:.25;pointer-events:none;z-index:0}
+.district-home[dir=rtl] .atlas-pattern{transform:scaleX(-1)}
+.district-home .atlas-map-action{display:inline-flex;align-items:center;justify-content:center;gap:11px;flex-shrink:0;min-height:46px;padding:10px 15px;border:1px solid #e5c897;border-radius:6px;color:#fff9ed;background:#17382f;font-size:.84rem;font-weight:750;line-height:1.2}
+.district-home .atlas-map-action:hover{background:#e5c897;color:#17382f;text-decoration:none}
+.district-home .atlas-map-action:focus-visible{outline-color:#fff9ed}
+.district-home .atlas-map-action svg{width:15px;height:15px;flex:none}
+.district-home .mapframe{height:clamp(460px,calc(100dvh - 315px),790px);border:1px solid var(--atlas-rule);border-block-start:0;border-radius:0 0 14px 14px}
+.district-home .atlas-caption{display:flex;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;margin:0;padding:13px 3px 1px;color:#4f625c;font-size:.79rem;line-height:1.45}
+.district-home .atlas-caption strong{color:#15332d;font-weight:750}
+@media(max-width:640px){.district-home .map-section{padding:10px}.district-home .atlas-intro{align-items:flex-start;flex-direction:column;gap:15px;padding:18px 16px 16px;border-radius:13px 13px 0 0}.district-home .atlas-intro h1{font-size:clamp(3.1rem,12.5vw,4.7rem)}.district-home[dir=rtl] .atlas-intro h1{font-size:clamp(2.65rem,11vw,4rem)}.district-home .atlas-dek{max-inline-size:37ch}.district-home .atlas-map-action{min-height:42px;font-size:.78rem;padding:8px 11px}.district-home .atlas-pattern{inline-size:82%;opacity:.18}.district-home .mapframe{height:clamp(430px,65dvh,560px)}}
