@@ -1,0 +1,35 @@
+name: Rebuild company profile pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/build-professional-profiles.cjs'
+      - 'scripts/profile-approved/**'
+permissions:
+  contents: write
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/build-professional-profiles.cjs
+      - run: |
+          python3 - <<'PY'
+          import json, pathlib
+          base=pathlib.Path('public')
+          records=json.loads((base/'catalogue.json').read_text())['records']
+          assert len(records)==175
+          for prefix in ['etablissement','ar/place','en/place']:
+              for row in records:
+                  html=(base/prefix/row['id']/'index.html').read_text()
+                  assert 'class="sg-sourcing-form"' in html, (prefix,row['id'])
+                  assert 'sgpro-form' not in html and 'sgpro-sources' not in html, (prefix,row['id'])
+                  assert '<h1' in html and 'rel="canonical"' in html
+          PY
+      - run: |
+          git add public/etablissement public/ar/place public/en/place
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Regenerate and validate company profile pages"
+          git push origin HEAD:main
