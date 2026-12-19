@@ -25,3 +25,7 @@
 .sg-map-first .portal-register .portal-lookup input,.sg-map-first .portal-register .portal-lookup button{min-height:44px}
 @media(max-width:720px){.sg-map-first .portal-map .mapframe{height:clamp(435px,69dvh,620px)}.sg-map-first .sgcat-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px}.sg-map-first .sgcat-grid .sgcat{gap:8px}.sg-map-first .portal-map .portal-sectionbar{gap:10px}.sg-map-first .portal-map .portal-sectionbar>a{max-width:46%}}
 @media(max-width:350px){.sg-map-first .sgcat-grid{grid-template-columns:1fr}}
+html:has(body.sg-map-first),body.sg-map-first,.sg-map-first main.portal-wrap,.sg-map-first .portal-head,.sg-map-first .portal-register,.sg-map-first .sgdistrict-categories,.sg-map-first .portal-foot,.sg-map-first .portal-foot footer{background:#fff}
+.sg-map-first .sgcat-grid .sgcat:hover,.sg-map-first .registry .card a:hover{background:#fff;text-decoration:underline;text-underline-offset:.2em}
+.sg-map-first .registry .card{background:#fff;border-radius:0;box-shadow:none}
+.sg-map-first .hp-intro h1{max-width:23ch}
