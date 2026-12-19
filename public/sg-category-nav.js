@@ -1,0 +1,1 @@
+'use strict';const categoryNav=document.querySelector('[data-category-prefix]');if(categoryNav)categoryNav.addEventListener('change',()=>{location.href=categoryNav.value?categoryNav.dataset.categoryPrefix+encodeURIComponent(categoryNav.value)+'/':categoryNav.dataset.home+'#categories'});
