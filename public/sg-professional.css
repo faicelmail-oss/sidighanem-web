@@ -25,3 +25,6 @@ body .sgpro-heroactions{display:grid;grid-template-columns:1fr;width:100%}
 body .sgpro-heroactions a{justify-content:center}
 body .sgpro-hero h1{font-size:27px}
 }
+@font-face{font-family:Manrope;src:url('/type/manrope.woff2') format('woff2');font-style:normal;font-weight:200 800;font-display:swap}
+@font-face{font-family:DistrictArabic;src:url('/type/arabic.woff2') format('woff2');font-style:normal;font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+body.sg-portal,body:has(.sgpro-header),body.sg-category-professional{font-family:DistrictArabic,Manrope,system-ui,sans-serif}

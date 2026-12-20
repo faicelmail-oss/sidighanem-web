@@ -34,6 +34,29 @@ const clear=button($('.desk-sectors h2'),reset,()=>{q.value=category.value='';on
 const moreBtn=button($('.desk-results'),more,()=>{limit+=12;filter()},'more');
 const undo=button($('.desk-results'),reset,()=>clear.click(),'more');
 const suffix=$('#count').textContent.replace(/^\s*\d+\s*/,'');
+const form=$('.portal-lookup'),suggest=document.createElement('div');
+suggest.className='matches';suggest.hidden=true;form.append(suggest);
+function suggestPlaces(){
+ suggest.replaceChildren();
+ const rows=cards.filter(row=>!row.c.hidden);
+ if(!q.value.trim()||!form.contains(document.activeElement)){suggest.hidden=true;return}
+ for(const {c} of rows.slice(0,4)){
+  const a=document.createElement('a');a.href=c.querySelector('a').href;
+  a.append(c.querySelector('h3').cloneNode(true),c.querySelector('.sg-row-location small').cloneNode(true));suggest.append(a)
+ }
+ if(!rows.length)suggest.textContent=original;
+ suggest.hidden=false
+}
+form.addEventListener('focusout',e=>{if(!form.contains(e.relatedTarget))suggest.hidden=true});
+form.addEventListener('keydown',e=>{
+ if(e.key==='Escape'){q.focus();suggest.hidden=true}
+ if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+  const items=[q,...suggest.querySelectorAll('a')];
+  if(suggest.hidden)return;
+  e.preventDefault();items[(items.indexOf(e.target)+(e.key==='ArrowDown'?1:-1)+items.length)%items.length].focus()
+ }
+});
+q.addEventListener('focus',suggestPlaces);
 function filter(){
  const terms=key(q.value).split(' '),ids=[];
  let n=0;
@@ -52,6 +75,7 @@ function filter(){
  $('#desk-clear').hidden=!q.value;clear.hidden=!(onlyMap||onlySaved||category.value||q.value);
  empty.hidden=undo.hidden=n>0;empty.textContent=onlySaved&&!saved.size?none:original;
  moreBtn.hidden=n<=limit;
+ suggestPlaces();
  frame.contentWindow.postMessage({type:'district-filter',ids},location.origin)
 }
 function refresh(){limit=12;filter()}

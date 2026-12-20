@@ -7,3 +7,10 @@ html.directory .atlas-map .selection{max-height:85%;overflow:auto;bottom:22px}
 html.directory .atlas-map #map{background-color:#e4ece8!important}
 html.directory .atlas-map .layers-panel{top:15px;right:64px;max-width:70%}
 html.directory .atlas-map #map>svg{touch-action:pan-y!important}
+html.directory .atlas-map #map{background-image:linear-gradient(90deg,#12554408 1px,transparent 1px),linear-gradient(#12554408 1px,transparent 1px);background-size:44px 44px}
+html.directory [data-place]:is(:focus,:hover) circle{fill:#b44321;stroke:#fff}
+html.directory .selection a.primary{background:#006654;color:white}
+html.directory .cluster-choice{display:block;width:100%;text-align:start;font:600 14px/1.35 system-ui;color:#123831;background:#edf5f2;padding:12px;border:0;border-radius:8px;cursor:pointer}
+html.directory .cluster-choice:hover,html.directory .cluster-choice:focus{background:#d7ece3}
+html.directory [data-cluster]:is(:focus,:hover) circle{fill:#b44321}
+html.directory .atlas-map .selection{top:auto;bottom:28px;border-radius:15px}

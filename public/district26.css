@@ -89,3 +89,73 @@ iframe{min-height:0;flex:none;height:clamp(330px,49svh,490px)}
 .filter,select{padding:7px 9px;font-size:13px}select{flex:1;min-width:96px}.desk-filter a{order:5}
 #register-title{font-size:25px}h1{font-size:31px}.card a{padding:18px}.tag{top:29px;inset-inline-start:70px}.bookmark{top:18px}
 }
+@font-face{font-family:Manrope;src:url('/type/manrope.woff2') format('woff2');font-style:normal;font-weight:200 800;font-display:swap}
+@font-face{font-family:DistrictArabic;src:url('/type/arabic.woff2') format('woff2');font-style:normal;font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+body.sg-portal,body:has(.sgpro-header),body.sg-category-professional{font-family:DistrictArabic,Manrope,system-ui,sans-serif}
+
+/* District panorama */
+body.sg-portal{background:#f8f9f7}
+.portal-wrap{width:min(93%,1460px)}
+.masthead{height:74px}
+.portal-brand{align-items:center}
+.portal-brand small{margin-top:3px}
+.portal-languages a{font-weight:750}
+.desk-search{margin:18px 0;isolation:isolate;position:relative;display:grid;grid-template-columns:48% 1fr;gap:21px;padding:clamp(28px,2.4vw,48px) 3%;background:#0b3732;border-radius:20px;color:white;z-index:3}
+.desk-search:before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:url('/ateliers.webp') center 53%/cover;inset-inline-start:50%;border-start-start-radius:96px;border-end-start-radius:0}
+.desk-identity p{font-size:clamp(12px,1vw,15px);font-weight:600;letter-spacing:.015em;color:#d0e6dc;display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.desk-identity p:before{content:"";display:block;width:24px;height:2px;background:#ff985e}
+h1{font-size:clamp(30px,3.8vw,60px);font-weight:700;letter-spacing:-.05em;line-height:1.24}
+[dir=rtl] h1{line-height:1.48}
+.portal-lookup{grid-column:1;width:97%;color:var(--ink)}
+.portal-lookup>div:first-of-type{box-shadow:0 6px 20px #0001;border:0;border-radius:12px;padding:5px}
+.portal-lookup input{font-size:15px}
+.portal-lookup button:not(.desk-clear){padding:11px 20px;border-radius:8px;background:#b13f1e}
+.portal-lookup button:hover:not(.desk-clear){background:#913317}
+.desk-clear{display:none}
+.portal-lookup>.matches{position:absolute;z-index:5;inset-inline:0;top:calc(100% + 6px);display:block;padding:8px;background:white;border-radius:13px;font-size:14px;box-shadow:0 15px 40px #03171135}
+.matches a{padding:10px;display:flex;justify-content:space-between;align-items:center;gap:12px;border-radius:8px}
+.matches h3{font-size:15px;letter-spacing:0}
+.matches small{color:var(--muted)}
+.matches a:is(:hover,:focus){background:#e8f4ef}
+.desk-layout{gap:18px;grid-template-columns:minmax(0,1fr) clamp(295px,25vw,390px)}
+.sgcat{min-height:42px}
+.sgcat strong{font-weight:650}
+.sgcat small{min-width:28px;text-align:center;padding:2px 6px;border-radius:20px;background:#f1f5f2;font-weight:700}
+.chosen small{background:#ffffff22}
+.desk-sectors h2{letter-spacing:-.035em;font-weight:800}
+.portal-sectionbar{font-weight:600}
+.portal-sectionbar a,#desk-sector-link{font-weight:750;text-decoration:none}
+.desk-results{margin-top:30px}
+#register-title{font-weight:760}
+.sg-row-main h3{font-weight:770}
+.card a{gap:13px}
+.sg-row-location{font-weight:550}
+@media(min-width:851px) and (max-width:1024px){
+.desk-search:before{inset-inline-start:55%}.desk-search{grid-template-columns:54% 1fr}
+.portal-lookup input{font-size:14px}.portal-lookup button:not(.desk-clear){padding-inline:13px}
+}
+@media(max-width:850px){
+.desk-search{display:flex;gap:16px;padding:24px 4%;margin:12px 0}
+.desk-search:before{inset-inline-start:58%;border-start-start-radius:68px}
+.desk-identity,.portal-lookup{width:55%}
+.portal-lookup input{font-size:16px}
+.portal-lookup button:not(.desk-clear){padding-inline:12px}
+.sgcat small{min-width:22px}
+}
+@media(max-width:680px){
+.masthead{height:62px}
+.desk-search{padding:0 14px 14px;gap:11px;border-radius:15px;margin-top:8px}
+.desk-search:before{position:relative;inset:auto;display:block;margin-inline:-14px;height:clamp(90px,29vw,146px);border-radius:15px 15px 0 0;background-position:center 45%}
+.desk-identity,.portal-lookup{width:100%}
+.desk-identity p{margin:2px 0;font-size:11px}
+.desk-identity p:before{width:14px}
+h1{font-size:clamp(24px,6.8vw,34px)}
+.portal-lookup button:not(.desk-clear){font-size:13px;padding:10px 12px}
+.portal-lookup input{padding:5px 6px}
+.portal-lookup input::placeholder{font-size:12px}
+.desk-layout{gap:9px}
+.sgcat-grid{padding-inline:0}
+.sgcat{font-size:13px}
+.portal-sectionbar{font-size:11px}
+.tag{font-size:12px}
+}
