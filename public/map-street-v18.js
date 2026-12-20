@@ -210,7 +210,13 @@ if(document.documentElement.classList.contains('directory')){
  const baseFilter=filtered;
  filtered=()=>baseFilter().filter(f=>!allowed||allowed.has(f.properties.id));
  addEventListener('message',event=>{
-  if(event.origin!==location.origin||event.source!==parent||event.data?.type!=='district-filter')return;
+  if(event.origin!==location.origin||event.source!==parent)return;
+  if(event.data?.type==='district-focus'){
+   const found=places.find(f=>f.properties.id===event.data.id&&f.geometry);
+   if(found&&map)showPlace(found,true);
+   return
+  }
+  if(event.data?.type!=='district-filter')return;
   allowed=new Set(event.data.ids);
   saved=new Set(readStore('sg-save-v1',[]));
   if(!data||!map)return;

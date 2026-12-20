@@ -30,7 +30,7 @@ chips.forEach(a=>{
  a.onclick=e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();category.value=category.value===a.dataset.key?'':a.dataset.key;refresh()}
 });
 const tools=$('.desk-filter'),fav=button(tools,'',()=>{onlySaved=!onlySaved;refresh()},'filter'),geo=button(tools,mapped,()=>{onlyMap=!onlyMap;refresh()},'filter');
-const clear=button($('.desk-sectors h2'),reset,()=>{q.value=category.value='';onlySaved=onlyMap=false;refresh()},'reset');
+const clear=button($('.desk-sectors h2'),reset,()=>{q.value=category.value=info.value='';onlySaved=onlyMap=false;refresh()},'reset');
 const moreBtn=button($('.desk-results'),more,()=>{limit+=12;filter()},'more');
 const undo=button($('.desk-results'),reset,()=>clear.click(),'more');
 const suffix=$('#count').textContent.replace(/^\s*\d+\s*/,'');
@@ -57,12 +57,126 @@ form.addEventListener('keydown',e=>{
  }
 });
 q.addEventListener('focus',suggestPlaces);
+const [quick,compare,clearText,full,call,email,website,hours,today,closed,appt,unknown,locate,closeText,choose,available,allInfo,contact,locationText,services]={
+ en:['Quick view','Compare','Clear','Full profile','Call','Email','Website','Opening hours','Today in Marrakech','Closed','By appointment','Not listed','Show on map','Close','Select up to 3 businesses','Filter by available information','All listings','Contact','Location','Products and services'],
+ fr:['Aperçu','Comparer','Effacer','Fiche complète','Appeler','E-mail','Site web','Horaires','Aujourd’hui à Marrakech','Fermé','Sur rendez-vous','Non renseigné','Voir sur la carte','Fermer','Sélectionnez jusqu’à 3 établissements','Filtrer par information disponible','Toutes les fiches','Contact','Adresse','Produits et services'],
+ ar:['نظرة سريعة','مقارنة','مسح','الملف الكامل','اتصال','البريد الإلكتروني','الموقع الإلكتروني','ساعات العمل','اليوم في مراكش','مغلق','بموعد مسبق','غير متوفر','عرض على الخريطة','إغلاق','اختر حتى 3 مؤسسات','تصفية حسب المعلومات المتاحة','جميع المؤسسات','التواصل','العنوان','المنتجات والخدمات']
+}[lang];
+const localeIndex={fr:0,en:1,ar:2}[lang],picked=new Set();
+function make(host,tag,cls='',label=''){
+ const e=document.createElement(tag);e.className=cls;e.textContent=label;host.append(e);return e
+}
+const info=make(tools,'select','info-choice');
+info.setAttribute('aria-label',available);info.hidden=true;
+for(const [v,l] of [['',allInfo],['phone',{fr:'Téléphone',ar:'رقم الهاتف',en:'Phone'}[lang]],['email',email],['website',website],['hours',hours]])info.add(new Option(l,v));
+info.onchange=refresh;
+const sheet=make(document.body,'dialog','preview');
+sheet.setAttribute('aria-labelledby','sheetTitle');
+const tray=make(document.body,'div','compare-tray');
+tray.hidden=true;
+const caption=make(tray,'span');caption.setAttribute('aria-live','polite');
+button(tray,clearText,()=>{picked.clear();sync()},'clear-pick');
+const go=button(tray,compare,()=>openSheet([...picked]),'go');
+function sync(){
+ tray.hidden=!picked.size;go.disabled=picked.size<2;
+ caption.textContent= picked.size+' / 3  ·  '+(picked.size<2?choose:[...picked].map(r=>r.record.name).join(' · '));
+ for(const row of cards){
+  if(!row.pick)continue;
+  row.pick.setAttribute('aria-pressed',picked.has(row));
+  row.pick.disabled=picked.size>=3&&!picked.has(row)
+ }
+}
+function action(host,label,href,kind=''){
+ const a=make(host,'a',kind,label);a.href=href;
+ if(/^https?:/.test(href)){a.rel='noopener noreferrer';a.target='_blank'}
+ return a
+}
+function hoursText(h){return h==='closed'?closed:h==='appointment'?appt:h||unknown}
+function openSheet(rows){
+ sheet.replaceChildren();sheet.classList.toggle('multi',rows.length>1);
+ const header=make(sheet,'header');
+ make(header,'h2','',rows.length>1?compare:quick).id='sheetTitle';
+ button(header,'×',()=>sheet.close(),'close-sheet').setAttribute('aria-label',closeText);
+ const tabs=make(sheet,'div','business-tabs');
+ const rail=make(sheet,'div','sheet-grid');
+ if(rows.length>1){
+  rows.forEach((row,i)=>{
+   const tab=button(tabs,row.record.name,()=>{
+    rail.children[i].scrollIntoView({block:'nearest',inline:'start'});
+    sheet.scrollTop=0
+   },'business-tab');
+   tab.setAttribute('aria-pressed',i===0)
+  });
+  rail.onscroll=()=>{
+   const index=Math.round(Math.abs(rail.scrollLeft)/rail.clientWidth);
+   [...tabs.children].forEach((tab,i)=>tab.setAttribute('aria-pressed',i===index))
+  }
+ }
+ rail.style.setProperty('--cols',rows.length);
+ const now=new Intl.DateTimeFormat('en-US',{timeZone:'Africa/Casablanca',weekday:'short'}).format(new Date());
+ const day=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(now);
+ const formatter=new Intl.DateTimeFormat(lang,{weekday:'long',timeZone:'UTC'});
+ for(const row of rows){
+  const {record:r,c,pin}=row,box=make(rail,'section');
+  make(box,'small','sector-label',c.querySelector('.tag').textContent);
+  make(box,'h3','',r.name).dir='auto';
+  make(box,'p','summary',r[lang]);
+  const actions=make(box,'div','quick-actions');
+  action(actions,full,c.querySelector('a').getAttribute('href'),'primary-action');
+  if(pin)button(actions,locate,()=>{
+   sheet.close();frame.contentWindow.postMessage({type:'district-focus',id:r.id},location.origin);
+   $('#carte').scrollIntoView({block:'center'})
+  },'map-action');
+  function block(title){const el=make(box,'div','detail-block');make(el,'h4','',title);return el}
+  const address=block(locationText);
+  make(address,'p','',[c.querySelector('.sg-row-location small').textContent,r.street].filter(Boolean).join(' · '));
+  make(address,'small','',c.querySelector('.sg-row-location span').textContent);
+  const links=block(contact);
+  if(r.phone)action(links,r.phone,'tel:'+r.phone).dir='ltr';
+  if(r.email)action(links,r.email,'mailto:'+r.email).dir='ltr';
+  if(/^https?:\/\//i.test(r.website))action(links,website,r.website);
+  if(!links.querySelector('a'))make(links,'p','',unknown);
+  const schedule=block(today);
+  make(schedule,'p','',hoursText(r.hours?.[day])).dir='auto';
+  if(r.hours){
+   const details=make(schedule,'details');make(details,'summary','',hours);
+   r.hours.forEach((value,i)=>{
+    const line=make(details,'div',day===i?'current-day':'');
+    make(line,'span','',formatter.format(new Date(Date.UTC(2024,0,i+1))));
+    make(line,'span','',hoursText(value)).dir='auto'
+   })
+  }
+  const offers=r.offers?.map(item=>item[localeIndex]).filter(Boolean);
+  if(offers?.length){const list=make(block(services),'ul');offers.forEach(label=>make(list,'li','',label))}
+  const desc=lang==='ar'?r.detailsAr:r.details?.[localeIndex];
+  if(typeof desc==='string')make(box,'p','description',desc)
+ }
+ sheet.showModal();sheet.scrollTop=0
+}
+sheet.onclick=e=>{if(e.target===sheet){const rect=sheet.getBoundingClientRect();if(e.clientX<rect.left||e.clientX>rect.right||e.clientY<rect.top||e.clientY>rect.bottom)sheet.close()}};
+fetch('/catalogue.json').then(res=>res.json()).then(data=>{
+ const records=new Map(data.records.map(r=>[r.id,r]));
+ if(cards.some(x=>!records.has(x.id)))return;
+ for(const row of cards){
+  const r=row.record=records.get(row.id);
+  row.text+=' '+key([r.street,...(r.offers||[]).flat()].join(' '));
+  const bar=make(row.c,'div','card-tools');
+  button(bar,quick,()=>openSheet([row]),'quick').setAttribute('aria-label',quick+' · '+r.name);
+  row.pick=button(bar,compare,()=>{
+   if(picked.has(row))picked.delete(row);else if(picked.size<3)picked.add(row);
+   sync()
+  },'pick');
+  row.pick.setAttribute('aria-label',compare+' · '+r.name)
+ }
+ info.hidden=false;sync();filter()
+}).catch(err=>console.warn('Directory details unavailable',err));
+
 function filter(){
  const terms=key(q.value).split(' '),ids=[];
  let n=0;
- for(const {c,b,id,pin,text} of cards){
+ for(const {c,b,id,pin,text,record} of cards){
  b.setAttribute('aria-pressed',saved.has(id));
- const show=(!category.value||category.value===c.dataset.cat)&&(!onlySaved||saved.has(id))&&(!onlyMap||pin)&&terms.every(x=>text.includes(x));
+ const show=(!info.value||record?.[info.value])&&(!category.value||category.value===c.dataset.cat)&&(!onlySaved||saved.has(id))&&(!onlyMap||pin)&&terms.every(x=>text.includes(x));
  c.hidden=!show||++n>limit;
  if(show&&pin)ids.push(id)
  }
@@ -72,7 +186,7 @@ function filter(){
  fav.innerHTML=mark+favorites+' ('+saved.size+')';fav.setAttribute('aria-pressed',onlySaved);geo.setAttribute('aria-pressed',onlyMap);
  $('#count').textContent=n+' '+suffix;
  $('.portal-sectionbar p').textContent=n+' '+suffix+' · '+ids.length+' '+mapped;
- $('#desk-clear').hidden=!q.value;clear.hidden=!(onlyMap||onlySaved||category.value||q.value);
+ $('#desk-clear').hidden=!q.value;clear.hidden=!(info.value||onlyMap||onlySaved||category.value||q.value);
  empty.hidden=undo.hidden=n>0;empty.textContent=onlySaved&&!saved.size?none:original;
  moreBtn.hidden=n<=limit;
  suggestPlaces();
