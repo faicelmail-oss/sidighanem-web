@@ -5,7 +5,7 @@ const kinds=JSON.parse($('kinds').textContent);
 function adapt(){
  const i=type.selectedIndex;
  $('hint').textContent=JSON.parse($('hints').textContent)[i];
- document.querySelectorAll('#sg-top .switch a').forEach(a=>{a.hash=(location.hash||document.activeElement===type)?kinds[i]:'';a.search=location.search})
+ document.querySelectorAll('#sg-top .switch a').forEach(a=>{a.hash=kinds[i];a.search=location.search})
 }
 function choose(){const i=kinds.indexOf(location.hash.slice(1));if(i>=0)type.selectedIndex=i;adapt()}
 type.onchange=adapt;choose();
@@ -13,6 +13,11 @@ let saved=[];
 const place=new URLSearchParams(location.search).get('place');
 if(contact&&Object.hasOwn(JSON.parse($('places').textContent),place)&&location.hash==='#correct'&&place&&/^[a-z0-9-]+$/.test(place))$('details').value=JSON.parse($('places').textContent)[place]+' — ';
 if(!contact){
+ const area=$('area'),city=$('supplierCity');
+ if(area&&city){
+  area.onchange=()=>{const specific=area.selectedIndex===4;city.disabled=city.parentElement.hidden=!specific;city.required=specific;if(!specific)city.value=''};
+  area.onchange();
+ }
  const places=JSON.parse($('places').textContent);
  try{saved=JSON.parse(localStorage.getItem('sg-save-v1')||'[]').filter(x=>Object.hasOwn(places,x)).map(x=>places[x])}catch{}
  if(saved.length){$('savedLabel').hidden=false;$('list').textContent=saved.join(', ')}
