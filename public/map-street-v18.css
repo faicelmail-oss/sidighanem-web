@@ -43,3 +43,5 @@ html.directory .atlas-map #map{background-color:#edf2f6!important}
 .atlas-map .selection-actions a.sg-map-quote{background:#aa3c23;color:white;border-color:#aa3c23}
 .atlas-map .selection-actions a.sg-map-quote:hover{background:#842b18}
 .atlas-map .map-area:has(.selection:not(.hidden)) #businessIndex{visibility:hidden}
+
+#indexFilters,#indexHelp,#coords,.map-filter{display:none!important}.atlas-map .block-marker{background:#10283f;border-radius:50%}.selection-actions a{overflow-wrap:anywhere}#indexResults{margin-top:4px}#businessPanel{border-radius:3px}#businessIndex{border-radius:3px}

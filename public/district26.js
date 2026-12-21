@@ -23,23 +23,23 @@ const cards=[...document.querySelectorAll('.card')].map(c=>{
  },'bookmark');b.innerHTML=mark;b.setAttribute('aria-label',save+' · '+c.querySelector('h3').textContent);
  return {c,id,b,pin:c.hasAttribute('data-pin'),text:key(c.dataset.search+' '+c.textContent)}
 });
-const pinned=new Set(cards.filter(r=>r.pin).map(r=>r.id));
+
 const blockIds=new Set(["scenes-de-lin","youssef-impressions","marrakech-fine-food","studio-lid","les-artisans-createurs","sketch-design","medflex-decoration","atelier-maloukti","acotec","li-zine-zine","primaconfort","artisanat-bladna-tissus","maison-ach","galerie-f","dar-cuisines","ar-chic","kim-garo","kasbah-design","maitre-cirier","pil-poele","kaviar-crossfit","design-and-co","le-matelas","mimosa-collection","visilium","elegance-kitchen","luna-sarah","teak-house","galerie-pop","chic-print","luminaires-art-deco","um-mami","lab-shop","galerie-des-tanneurs","bibi-home","hightech-events","nuit-et-confort","wagarzam-tiss","deluxe-design","natus","atelier-sana","oriental-legend","stella-h","made-in-diva","jocker-cuir","nour-bougie","planet-kitchen","les-dix-doigts","maroc-fournitures-info","elite-et-chic","trendy-interiors","vision-originale","pretty-linge","cr-alu","moroccan-touch","verre-et-fusion","maison-d-ete","cmt","editions-vetiver","arzen","angie","stean-art-floral","sissi-morocco","florence-teillet","w-home","kader-oudainia"]);
-const captions={en:['pins','by block','awaiting location'],fr:['repères','par bloc','à localiser'],ar:['نقطة','حسب المجموعة','قيد التحقق']}[lang];
+
 const savedNote={en:'Bookmarks stay in this browser. You can include them in your project request without an account.',fr:'Vos favoris restent dans ce navigateur. Vous pouvez les joindre à votre demande sans créer de compte.',ar:'تبقى المفضلة في هذا المتصفح ويمكنك إرفاقها بطلبك دون إنشاء حساب.'}[lang];
 const note=document.createElement('p');note.className='bookmark-note';note.textContent=savedNote;
 $('.desk-tools').after(note);
 const chips=[...document.querySelectorAll('.sgcat')];
 chips.forEach(a=>{
  a.dataset.key=a.pathname.split('/').filter(Boolean).pop();
- a.querySelector('small').textContent=a.querySelector('small').textContent.match(/\d+/)?.[0]||'';
+
  a.onclick=e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();category.value=category.value===a.dataset.key?'':a.dataset.key;refresh()}
 });
-const tools=$('.desk-filter'),fav=button(tools,'',()=>{onlySaved=!onlySaved;refresh()},'filter'),geo=button(tools,({en:'Pins only',fr:'Repères seuls',ar:'النقاط فقط'})[lang],()=>{onlyMap=!onlyMap;refresh()},'filter');
+const tools=$('.desk-filter'),fav=button(tools,'',()=>{onlySaved=!onlySaved;refresh()},'filter');
 const clear=button($('.desk-sectors h2'),reset,()=>{q.value=category.value=info.value='';onlySaved=onlyMap=false;refresh()},'reset');
 const moreBtn=button($('.desk-results'),more,()=>{limit+=12;filter()},'more');
 const undo=button($('.desk-results'),reset,()=>clear.click(),'more');
-const suffix=$('#count').textContent.replace(/^\s*\d+\s*/,'');
+
 const form=$('.portal-lookup'),suggest=document.createElement('div');
 suggest.className='matches';suggest.hidden=true;form.append(suggest);
 function suggestPlaces(){
@@ -64,7 +64,7 @@ form.addEventListener('keydown',e=>{
 });
 q.addEventListener('focus',suggestPlaces);
 const [quick,,clearText,full,call,email,website,hours,today,closed,appt,unknown,locate,closeText,choose,available,allInfo,contact,locationText,services]={
- en:['Quick view','','Clear','Full profile','Call','Email','Website','Opening hours','Today in Marrakech','Closed','By appointment','Not listed','Show on map','Close','','Filter by available information','All listings','Contact','Location','Products and services'],
+ en:['Quick view','','Clear','Full profile','Call','Email','Website','Opening hours','Today in Marrakech','Closed','By appointment','Not listed','Show on map','Close','','Filter by available information','All businesses','Contact','Location','Products and services'],
  fr:['Aperçu','','Effacer','Fiche complète','Appeler','E-mail','Site web','Horaires','Aujourd’hui à Marrakech','Fermé','Sur rendez-vous','Non renseigné','Voir sur la carte','Fermer','','Filtrer par information disponible','Toutes les fiches','Contact','Adresse','Produits et services'],
  ar:['نظرة سريعة','','مسح','الملف الكامل','اتصال','البريد الإلكتروني','الموقع الإلكتروني','ساعات العمل','اليوم في مراكش','مغلق','بموعد مسبق','غير متوفر','عرض على الخريطة','إغلاق','','تصفية حسب المعلومات المتاحة','جميع المؤسسات','التواصل','العنوان','المنتجات والخدمات']
 }[lang];
@@ -102,7 +102,7 @@ function openSheet(rows){
   make(box,'p','summary',r[lang]);
   const actions=make(box,'div','quick-actions');
   action(actions,full,c.querySelector('a').getAttribute('href'),'primary-action');
-  action(actions,{ar:'طلب عرض سعر',fr:'Demander un devis',en:'Request a quote'}[lang],({ar:'/ar/projects/',fr:'/fr/projets/',en:'/en/projects/'})[lang]+'?place='+encodeURIComponent(r.id)+'#other','quote-action');
+
   button(actions,pin||blockIds.has(r.id)?locate:({ar:'العنوان',fr:'Adresse',en:'Address'})[lang],()=>{
    sheet.close();frame.contentWindow.postMessage({type:'district-focus',id:r.id},location.origin);
    $('#carte').scrollIntoView({block:'center'})
@@ -110,21 +110,22 @@ function openSheet(rows){
   function block(title){const el=make(box,'div','detail-block');make(el,'h4','',title);return el}
   const address=block(locationText);
   make(address,'p','',[c.querySelector('.sg-row-location small').textContent,r.street].filter(Boolean).join(' · '));
-  make(address,'small','',c.querySelector('.sg-row-location span').textContent);
+
   const links=block(contact);
   if(r.phone)action(links,r.phone,'tel:'+r.phone).dir='ltr';
   if(r.email)action(links,r.email,'mailto:'+r.email).dir='ltr';
   if(/^https?:\/\//i.test(r.website))action(links,website,r.website);
-  if(!links.querySelector('a'))make(links,'p','',unknown);
-  const schedule=block(today);
+  if(!links.querySelector('a'))links.remove();
+  if(r.hours){const schedule=block(today);
   make(schedule,'p','',hoursText(r.hours?.[day])).dir='auto';
-  if(r.hours){
+  {
    const details=make(schedule,'details');make(details,'summary','',hours);
    r.hours.forEach((value,i)=>{
     const line=make(details,'div',day===i?'current-day':'');
     make(line,'span','',formatter.format(new Date(Date.UTC(2024,0,i+1))));
     make(line,'span','',hoursText(value)).dir='auto'
    })
+  }
   }
   const offers=r.offers?.map(item=>item[localeIndex]).filter(Boolean);
   if(offers?.length){const list=make(block(services),'ul');offers.forEach(label=>make(list,'li','',label))}
@@ -134,7 +135,7 @@ function openSheet(rows){
  sheet.showModal();sheet.scrollTop=0
 }
 sheet.onclick=e=>{if(e.target===sheet){const rect=sheet.getBoundingClientRect();if(e.clientX<rect.left||e.clientX>rect.right||e.clientY<rect.top||e.clientY>rect.bottom)sheet.close()}};
-fetch('/catalogue.json?v=7').then(res=>res.json()).then(data=>{
+fetch('/catalogue.json?v=12').then(res=>res.json()).then(data=>{
  const records=new Map(data.records.map(r=>[r.id,r]));
  if(cards.some(x=>!records.has(x.id)))return;
  for(const row of cards){
@@ -145,7 +146,7 @@ fetch('/catalogue.json?v=7').then(res=>res.json()).then(data=>{
 
  }
  info.hidden=false;filter()
-}).catch(err=>console.warn('Directory details unavailable',err));
+}).catch(err=>console.warn('Business details unavailable',err));
 
 function filter(){
  const terms=key(q.value).split(' '),ids=[];
@@ -159,16 +160,7 @@ function filter(){
  chips.forEach(a=>a.classList.toggle('chosen',category.value===a.dataset.key));
  const current=chips.find(a=>a.classList.contains('chosen'));
  sector.hidden=!current;if(current)sector.href=current.href;
- fav.innerHTML=mark+favorites+' ('+saved.size+')';fav.setAttribute('aria-pressed',onlySaved);geo.setAttribute('aria-pressed',onlyMap);
- $('#count').textContent=n+' '+suffix;
- const points=ids.filter(id=>pinned.has(id)).length,blocks=ids.filter(id=>blockIds.has(id)).length;
- const mapLegend=$('.portal-sectionbar p');
- mapLegend.replaceChildren(...[points,blocks,n-points-blocks].map((v,i)=>{
- const b=document.createElement('button');b.type='button';b.disabled=!v;
- b.textContent=v+' '+captions[i];
- b.onclick=()=>{frame.scrollIntoView({block:'nearest'});frame.contentWindow.postMessage({type:'district-index',bucket:i+1},location.origin)};
- return b
- }));
+ fav.innerHTML=mark+favorites+' ('+saved.size+')';fav.setAttribute('aria-pressed',onlySaved);
  $('#desk-clear').hidden=!q.value;clear.hidden=!(info.value||onlyMap||onlySaved||category.value||q.value);
  empty.hidden=undo.hidden=n>0;empty.textContent=onlySaved&&!saved.size?none:original;
  moreBtn.hidden=n<=limit;
