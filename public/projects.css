@@ -1,0 +1,28 @@
+.sgp{background:#103c34;color:white;margin-top:26px;border-radius:20px;padding:clamp(20px,3vw,46px);display:grid;grid-template-columns:1fr 2fr;gap:4%}
+.sgp small,.brief small{color:#f5c69d;font-weight:700;font-size:14px}
+.sgp h2,.brief h1{font-size:clamp(26px,2.7vw,42px);line-height:1.16;letter-spacing:-.035em;margin:12px 0}
+.sgp p,.brief p{line-height:1.65;margin:12px 0;color:#d4e4dd}
+.sgp nav{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.sgp nav a{padding:18px;border:1px solid #ffffff36;border-radius:13px;background:#ffffff08;transition:background .2s}
+.sgp nav a:hover,.sgp nav a:focus-visible{background:#276355}
+.sgp svg{display:block;color:#f5c69d;margin-bottom:16px}
+.sgp b{font-size:16px;line-height:1.3}
+.sgp span{display:block;font-size:13px;color:#d4e4dd;margin-top:5px}
+.brief{max-width:1080px;display:grid;grid-template-columns:2fr 3fr;gap:24px;padding:36px 0 64px;align-items:start}
+.brief aside{background:#103c34;color:white;padding:30px;border-radius:18px}
+.brief a:not(.act){text-decoration:underline;text-underline-offset:4px}
+.brief aside a{display:inline-block;margin-top:16px}
+.brief form,.brief section{background:white;border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,36px);min-width:0}
+.brief label{display:block;font-weight:600;margin-bottom:16px;font-size:14px;min-width:0}
+.brief input:not([type=checkbox]),.brief select,.brief textarea{display:block;width:100%;margin-top:6px;border:1px solid #afc3bc;padding:11px;border-radius:8px;font:400 16px/1.4 system-ui;background:white;color:var(--ink);cursor:auto;resize:vertical}
+.brief p{color:#48635b;font-size:14px}
+.brief aside p{color:#deebe7;font-size:16px}
+.brief h2{margin:22px 0 14px;font-size:21px}
+.brief .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.brief .act{display:inline-block;padding:13px 20px;background:#006654;color:white;border-radius:10px;font-weight:650;margin:10px 0}
+.brief .act:hover{background:#08483d}
+.brief .alt{background:#e8f1ed;color:#13453c}
+.brief .alt:hover{background:#d4e4dd}
+.brief #edit{text-decoration:underline;padding:12px}
+@media(max-width:980px){.sgp,.brief{grid-template-columns:1fr;gap:14px}.brief{max-width:680px;padding-top:16px}.brief aside{padding:22px}}
+@media(max-width:680px){.sgp nav{grid-template-columns:1fr 1fr}.sgp nav a{padding:12px}.sgp svg{margin-bottom:10px}.sgp b{font-size:14px}.sgp span{font-size:12px}.brief .pair{grid-template-columns:1fr;gap:0}.sgp{padding:16px}}
