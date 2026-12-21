@@ -48,3 +48,4 @@
 #sg-top small{font-size:11px}
 }
 @media(max-width:370px){#sg-top nav a{font-size:12px}#sg-top .switch a{padding:7px 5px}}
+#fallback{margin-top:16px;border-top:1px solid #dfe7e2;padding:14px 0}#fallback summary{cursor:pointer;font-weight:600}.brief #edit{padding-inline-start:0}.brief .act:disabled{opacity:.6;cursor:progress}
