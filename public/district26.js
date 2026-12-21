@@ -135,7 +135,7 @@ function openSheet(rows){
  sheet.showModal();sheet.scrollTop=0
 }
 sheet.onclick=e=>{if(e.target===sheet){const rect=sheet.getBoundingClientRect();if(e.clientX<rect.left||e.clientX>rect.right||e.clientY<rect.top||e.clientY>rect.bottom)sheet.close()}};
-fetch('/catalogue.json?v=12').then(res=>res.json()).then(data=>{
+fetch('/catalogue.json?v=13').then(res=>res.json()).then(data=>{
  const records=new Map(data.records.map(r=>[r.id,r]));
  if(cards.some(x=>!records.has(x.id)))return;
  for(const row of cards){
