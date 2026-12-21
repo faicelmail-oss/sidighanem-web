@@ -86,7 +86,7 @@ function updateIndex(rows){
   const items=rows.filter(f=>String(blockOf(f))===block);
   if(!items.length)continue;
   const b=btn(items.length,()=>chooseGroup(items,lex[0]),'block-marker');
-  b.setAttribute('aria-label',items.length+' '+({ar:'مؤسسات',fr:'établissements',en:'businesses'})[lang]);
+  b.setAttribute('aria-label',groupLabel(items.length));
   areaMarkers.push(new maplibregl.Marker({element:b}).setLngLat(center).addTo(map))
  }
 }
@@ -98,7 +98,14 @@ function saveControl(p){
 
 
 function toast(msg){$('toast').textContent=msg;$('toast').classList.remove('hidden');clearTimeout(toast.timer);toast.timer=setTimeout(()=>$('toast').classList.add('hidden'),4200)}
-function translate(){document.querySelector('.independent').href=lang==='ar'?'/':'/'+lang+'/';document.title={ar:'خريطة سيدي غانم | مراكش',fr:'Carte de Sidi Ghanem | Marrakech',en:'Sidi Ghanem map | Marrakech'}[lang];$('map').parentElement.setAttribute('aria-label',document.title);document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr'; document.querySelectorAll('[data-aria]').forEach(x=>{x.title=t(x.dataset.aria);x.setAttribute('aria-label',t(x.dataset.aria))});document.querySelectorAll('[data-t]').forEach(el=>el.textContent=t(el.dataset.t));$('query').placeholder=t('query');$('query').setAttribute('aria-label',t('query'));$('language').value=lang;mobileMapLabel();renderCats();renderResults();if(selected)showPlace(selected,false);if(selectedBuilding)showBuilding(selectedBuilding);}
+function groupLabel(n){if(lang==='ar')return n===1?'مؤسسة واحدة':n===2?'مؤسستان':n+(n<=10?' مؤسسات':' مؤسسة');return n+' '+(lang==='fr'?'établissement':'business')+(n===1?'':lang==='fr'?'s':'es')}
+function translate(){
+ document.querySelector('.brand').href=lang==='ar'?'/':'/'+lang+'/';
+ document.querySelector('.independent').textContent={ar:'الرئيسية',fr:'Accueil',en:'Home'}[lang];
+ $('categories').setAttribute('aria-label',{ar:'الأنشطة',fr:'Secteurs',en:'Sectors'}[lang]);
+ document.querySelector('.modebar').setAttribute('aria-label',{ar:'عرض الخريطة',fr:'Mode de carte',en:'Map view'}[lang]);
+ $('language').setAttribute('aria-label',{ar:'اللغة',fr:'Langue',en:'Language'}[lang]);
+ document.querySelector('.independent').href=lang==='ar'?'/':'/'+lang+'/';document.title={ar:'خريطة سيدي غانم | مراكش',fr:'Carte de Sidi Ghanem | Marrakech',en:'Sidi Ghanem map | Marrakech'}[lang];$('map').parentElement.setAttribute('aria-label',document.title);document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr'; document.querySelectorAll('[data-aria]').forEach(x=>{x.title=t(x.dataset.aria);x.setAttribute('aria-label',t(x.dataset.aria))});document.querySelectorAll('[data-t]').forEach(el=>el.textContent=t(el.dataset.t));$('query').placeholder=t('query');$('query').setAttribute('aria-label',t('query'));$('language').value=lang;mobileMapLabel();renderCats();renderResults();if(selected)showPlace(selected,false);if(selectedBuilding)showBuilding(selectedBuilding);}
 function renderCats(){const e=$('categories'),pool=$('mappedOnly').checked?places.filter(f=>f.geometry):places;e.replaceChildren();if(activeCat!=='all'&&!pool.some(f=>f.properties.category===activeCat))activeCat='all';Object.keys(cats).forEach(k=>{if(k!=='all'&&!pool.some(f=>f.properties.category===k))return;const b=btn(t(k),()=>{activeCat=k;renderCats();renderResults()},'chip '+(k===activeCat?'active':''));b.setAttribute('aria-pressed',String(k===activeCat));if(k!=='all'){const swatch=text('span','category-dot','');swatch.style.background=atlasEdition?atlasPalette[k]:cats[k].color;b.prepend(swatch)}e.append(b)})}
 function filtered(){const q=norm($('query').value).split(/\s+/).filter(Boolean);return places.filter(f=>{let p=f.properties;return (!$('mappedOnly').checked||f.geometry)&&(view!=='saved'||saved.has(p.id))&&(activeCat==='all'||p.category===activeCat)&&(q.every(term=>norm([p.name,p.lot,p.street,p.kind,p.fr,p.en,p.ar,p.block,p.keywords,t(p.category)].join(' ')).includes(term)))}).sort((a,b)=>a.properties.name.localeCompare(b.properties.name,lang))}
 function updateMapPlaces(rows){updateIndex(rows);if(map?.getSource('sg-places'))map.getSource('sg-places').setData(fcoll(rows.filter(f=>f.geometry)));const q=norm($('query').value);if(map?.getSource('sg-highlight')){let m=q&&/^\d+$/.test(q)?data.buildings.features.filter(x=>norm(x.properties.lot)===q):[];map.getSource('sg-highlight').setData(fcoll(m))}}
@@ -196,7 +203,7 @@ function fallbackMap(){
    }
    for(const {x,y,items} of clusters){
     if(items.length===1&&items[0].geometry){drawPin(items[0]);continue}
-    const caption=items.length+' '+({ar:'مؤسسات',fr:'établissements',en:'businesses'})[lang];
+    const caption=groupLabel(items.length);
     const node=el('g',{transform:'translate('+x+' '+y+')',role:'button',tabindex:0,'aria-label':caption,'data-cluster':items.length});
     node.style.cursor='pointer';
     const num=el('text',{'font-size':unit*12,'font-family':'Arial','font-weight':700,'text-anchor':'middle',y:unit*4,fill:'white'});
@@ -224,7 +231,7 @@ function fallbackMap(){
  const fitLocal=(bbox,opts={})=>{const a=project(bbox[0]),b=project(bbox[1]),v=viewport(),factor=1.2;cx=(a[0]+b[0])/2;cy=(a[1]+b[1])/2;span=Math.max(Math.abs(a[0]-b[0])/Math.max(v.width/v.height,1),Math.abs(a[1]-b[1])/Math.max(v.height/v.width,1),80)*factor;if(initiallyFit)maxSpan=span;span=Math.min(span,maxSpan);render()};
  const adapter={fallback:true,switchBase:m=>{if(m==='satellite'&&!cfg.satelliteTileUrl){toast(t('satError'));return}baseMode=m;for(const im of tileImages.values())im.remove();tileImages.clear();paintedTiles=0;tileErrors=0;attrib.textContent=m==='satellite'?'EOxCloudless by EOX IT Services GmbH · Contains modified Copernicus Sentinel data 2016 & 2017 · CC BY 4.0 · © OSM contributors': '© OpenStreetMap contributors · ODbL';attrib.href=m==='satellite'?'https://cloudless.eox.at/license-non-commercial':'https://www.openstreetmap.org/copyright';g.buildings.style.opacity=m==='satellite'?'.12':'1';g.area.style.opacity=m==='satellite'?'.22':'1';render()},getSource:id=>sources[id]?{setData:d=>{sources[id]=d;drawPoints()}}:null,getStyle:()=>({}),getLayer:id=>Object.values(layerIds).flat().includes(id)?{}:null,setLayoutProperty:()=>drawPoints(),getCenter:()=>{const [lng,lat]=unproject([cx,cy]);return{lng,lat}},getZoom:()=>Math.max(11,Math.min(20.5,17+Math.log2(1000/span))),flyTo:({center,zoom})=>{[cx,cy]=project(center);span=Math.max(70,1000/2**(zoom-17));initiallyFit=false;render()},fitBounds:fitLocal,easeTo:()=>{},remove:()=>host.replaceChildren()};
  if(typeof ResizeObserver!=='undefined')new ResizeObserver(()=>{if(initiallyFit)fitLocal([[w,s],[e,n]]);else render()}).observe(host);
- visibility.roads=true;document.querySelector('[data-layer=roads]').checked=true;const d3=document.querySelector('[data-mode="3d"]');d3.title=lang==='ar'?'تتطلب الخريطة ثلاثية الأبعاد WebGL':lang==='fr'?'3D nécessite WebGL':'3D requires WebGL';d3.disabled=true;d3.style.opacity='.45';$('mapError').classList.add('hidden');
+ visibility.roads=true;document.querySelector('[data-layer=roads]').checked=true;const d3=document.querySelector('[data-mode="3d"]');d3.title=lang==='ar'?'تتطلب الخريطة ثلاثية الأبعاد WebGL':lang==='fr'?'3D nécessite WebGL':'3D requires WebGL';d3.disabled=true;d3.style.display='none';$('mapError').classList.add('hidden');
  fitLocal([[w,s],[e,n]]);return adapter;
 }
 
