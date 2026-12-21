@@ -5,7 +5,7 @@ const kinds=JSON.parse($('kinds').textContent);
 function adapt(){
  const i=type.selectedIndex;
  $('hint').textContent=JSON.parse($('hints').textContent)[i];
- document.querySelectorAll('#sg-top .switch a').forEach(a=>{a.hash=kinds[i];a.search=location.search})
+ document.querySelectorAll('#sg-top .switch a').forEach(a=>{a.hash=(location.hash||document.activeElement===type)?kinds[i]:'';a.search=location.search})
 }
 function choose(){const i=kinds.indexOf(location.hash.slice(1));if(i>=0)type.selectedIndex=i;adapt()}
 type.onchange=adapt;choose();
@@ -38,7 +38,7 @@ form.onsubmit=e=>{
  e.preventDefault();adapt();
  const lines=[];
  for(const el of form.elements){
- if(!el.id||el.type==='checkbox'||el.id==='webpage')continue;
+ if(el.disabled||!el.id||el.type==='checkbox'||el.id==='webpage')continue;
  const value=el.value.trim();
  if(el.required&&!value){el.value='';el.reportValidity();return}
  if(value)lines.push(el.labels[0].querySelector('span').textContent+' — '+value)
@@ -49,7 +49,7 @@ form.onsubmit=e=>{
  const mail='mailto:contact@sidighanem.com?subject='+encodeURIComponent('Sidi Ghanem · '+val('kind'))+'&body='+encodeURIComponent(body.value);
  $('emailDraft').href=mail.length<=1900?mail:'mailto:contact@sidighanem.com';
  $('long').hidden=mail.length<=1900;$('fallback').open=false;
- payload={Name:val('name'),Email:val('email'),Company:val('company'),Topic:val('kind'),Message:[val('details'),list].filter(Boolean).join('\n\n'),Destination:val('location'),Budget:val('budget'),Currency:val('currency'),Timing:val('time'),Stage:val('stage'),webpage:val('webpage')};
+ payload={Name:val('name'),Email:val('email'),Company:val('company'),Topic:val('kind'),Message:[val('details'),...['area','supplierCity'].filter(id=>val(id)).map(id=>$(id).labels[0].querySelector('span').textContent+' — '+val(id)),list].filter(Boolean).join('\n\n'),Destination:val('location'),Budget:val('budget'),Currency:val('currency'),Timing:val('time'),Stage:val('stage'),webpage:val('webpage')};
  $('status').textContent='';show(false);display()
 };
 $('send').onclick=async()=>{
