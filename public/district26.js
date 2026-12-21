@@ -25,7 +25,7 @@ const cards=[...document.querySelectorAll('.card')].map(c=>{
 });
 const pinned=new Set(cards.filter(r=>r.pin).map(r=>r.id));
 const blockIds=new Set(["scenes-de-lin","youssef-impressions","marrakech-fine-food","studio-lid","les-artisans-createurs","sketch-design","medflex-decoration","atelier-maloukti","acotec","li-zine-zine","primaconfort","artisanat-bladna-tissus","maison-ach","galerie-f","dar-cuisines","ar-chic","kim-garo","kasbah-design","maitre-cirier","pil-poele","kaviar-crossfit","design-and-co","le-matelas","mimosa-collection","visilium","elegance-kitchen","luna-sarah","teak-house","galerie-pop","chic-print","luminaires-art-deco","um-mami","lab-shop","galerie-des-tanneurs","bibi-home","hightech-events","nuit-et-confort","wagarzam-tiss","deluxe-design","natus","atelier-sana","oriental-legend","stella-h","made-in-diva","jocker-cuir","nour-bougie","planet-kitchen","les-dix-doigts","maroc-fournitures-info","elite-et-chic","trendy-interiors","vision-originale","pretty-linge","cr-alu","moroccan-touch","verre-et-fusion","maison-d-ete","cmt","editions-vetiver","arzen","angie","stean-art-floral","sissi-morocco","florence-teillet","w-home","kader-oudainia"]);
-const captions={en:['pins','by block','area pending'],fr:['repères','par bloc','zone à préciser'],ar:['نقطة','حسب المجموعة','قيد التحقق']}[lang];
+const captions={en:['pins','by block','awaiting location'],fr:['repères','par bloc','à localiser'],ar:['نقطة','حسب المجموعة','قيد التحقق']}[lang];
 const savedNote={en:'Bookmarks stay in this browser. You can include them in your project request without an account.',fr:'Vos favoris restent dans ce navigateur. Vous pouvez les joindre à votre demande sans créer de compte.',ar:'تبقى المفضلة في هذا المتصفح ويمكنك إرفاقها بطلبك دون إنشاء حساب.'}[lang];
 const note=document.createElement('p');note.className='bookmark-note';note.textContent=savedNote;
 $('.desk-tools').after(note);
@@ -134,7 +134,7 @@ function openSheet(rows){
  sheet.showModal();sheet.scrollTop=0
 }
 sheet.onclick=e=>{if(e.target===sheet){const rect=sheet.getBoundingClientRect();if(e.clientX<rect.left||e.clientX>rect.right||e.clientY<rect.top||e.clientY>rect.bottom)sheet.close()}};
-fetch('/catalogue.json?v=6').then(res=>res.json()).then(data=>{
+fetch('/catalogue.json?v=7').then(res=>res.json()).then(data=>{
  const records=new Map(data.records.map(r=>[r.id,r]));
  if(cards.some(x=>!records.has(x.id)))return;
  for(const row of cards){
@@ -162,7 +162,13 @@ function filter(){
  fav.innerHTML=mark+favorites+' ('+saved.size+')';fav.setAttribute('aria-pressed',onlySaved);geo.setAttribute('aria-pressed',onlyMap);
  $('#count').textContent=n+' '+suffix;
  const points=ids.filter(id=>pinned.has(id)).length,blocks=ids.filter(id=>blockIds.has(id)).length;
- $('.portal-sectionbar p').textContent=[points,blocks,n-points-blocks].map((v,i)=>v+' '+captions[i]).join(' · ');
+ const mapLegend=$('.portal-sectionbar p');
+ mapLegend.replaceChildren(...[points,blocks,n-points-blocks].map((v,i)=>{
+ const b=document.createElement('button');b.type='button';b.disabled=!v;
+ b.textContent=v+' '+captions[i];
+ b.onclick=()=>{frame.scrollIntoView({block:'nearest'});frame.contentWindow.postMessage({type:'district-index',bucket:i+1},location.origin)};
+ return b
+ }));
  $('#desk-clear').hidden=!q.value;clear.hidden=!(info.value||onlyMap||onlySaved||category.value||q.value);
  empty.hidden=undo.hidden=n>0;empty.textContent=onlySaved&&!saved.size?none:original;
  moreBtn.hidden=n<=limit;

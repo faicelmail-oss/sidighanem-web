@@ -113,3 +113,13 @@ body:has(#sg-top){background:#f5f7f9;color:#142437;font-family:Arial,"Noto Sans 
 .sgpro-hero .sg-request-link:hover,.c-company-heading .sg-request-link:hover{background:#a83720}
 .quick-actions a.quote-action{background:#a83720;color:white}
 @media(max-width:680px){.sgp{gap:13px}.sgp .more-needs{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px}.more-needs a{font-size:13px}.portal-sectionbar p{font-size:12px;line-height:1.4}.sg-edit-link{display:block!important;margin-inline-start:0}}
+
+.portal-sectionbar{flex-wrap:wrap;gap:6px 12px;padding-block:8px}
+.portal-sectionbar p{display:flex;align-items:center;flex-wrap:wrap;gap:0 12px}
+.portal-sectionbar p button{font:600 12px/1.3 system-ui;background:transparent;color:#24374a;border:0;padding:8px 0;cursor:pointer;display:inline-flex;align-items:center;gap:5px;text-underline-offset:3px;text-decoration:underline;text-decoration-color:#9cabb8}
+.portal-sectionbar p button:before{content:'';display:block;width:9px;height:9px;border-radius:50%;background:#142437}
+.portal-sectionbar p button:nth-child(2):before{background:#a83b23;border-radius:2px}
+.portal-sectionbar p button:nth-child(3):before{border:1px dashed currentColor;background:none}
+.portal-sectionbar p button:hover{color:#a83b23;text-decoration-color:currentColor}
+.portal-sectionbar p button:disabled{opacity:.55;cursor:default;text-decoration:none}
+@media(max-width:600px){.portal-sectionbar p{gap:0 10px}.portal-sectionbar p button{font-size:11px}.portal-sectionbar a{padding:5px 0}}

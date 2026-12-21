@@ -39,3 +39,7 @@ html[dir=rtl] #businessPanel{direction:rtl}
 .atlas-map .result-save{display:grid;place-items:center}
 html.directory .atlas-map #map{background-color:#edf2f6!important}
 @media(max-height:350px){#indexHelp{display:none}.index-filter{min-height:26px}}
+
+.atlas-map .selection-actions a.sg-map-quote{background:#aa3c23;color:white;border-color:#aa3c23}
+.atlas-map .selection-actions a.sg-map-quote:hover{background:#842b18}
+.atlas-map .map-area:has(.selection:not(.hidden)) #businessIndex{visibility:hidden}
