@@ -14,3 +14,28 @@ html.directory .cluster-choice{display:block;width:100%;text-align:start;font:60
 html.directory .cluster-choice:hover,html.directory .cluster-choice:focus{background:#d7ece3}
 html.directory [data-cluster]:is(:focus,:hover) circle{fill:#b44321}
 html.directory .atlas-map .selection{top:auto;bottom:28px;border-radius:15px}
+
+#businessIndex,#businessPanel{position:absolute;z-index:6;left:12px;top:76px;border:1px solid #cbd4dd;background:white;color:#142437;border-radius:7px;box-shadow:0 3px 12px #11253618;font:600 14px/1.35 system-ui}
+#businessIndex{padding:10px 13px;max-width:calc(100% - 85px);cursor:pointer}
+#businessIndex:before{content:'☰';margin-inline-end:9px}
+html.directory #businessIndex{top:12px}
+#businessIndex:hover{background:#142437;color:white}
+#businessPanel{inset:10px auto 10px 10px;width:min(410px,calc(100% - 20px));display:flex;flex-direction:column;z-index:15;overflow:hidden;padding:12px;direction:ltr}
+html[dir=rtl] #businessPanel{direction:rtl}
+#businessPanel[hidden]{display:none}
+.index-top{display:flex;gap:8px;margin-bottom:10px}
+#indexQuery{width:100%;min-width:0;border:1px solid #abb8c4;border-radius:4px;padding:8px;font-size:16px;background:white;color:#142437}
+#indexClose{padding:0 8px;background:white;color:#142437;border:0;font:25px/1 system-ui}
+#indexFilters{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.index-filter{border:1px solid #cbd4dd;color:#142437;background:white;font-size:12px;font-weight:600;min-height:32px;border-radius:4px}
+.index-filter[aria-pressed=true]{background:#142437;color:white}
+#indexResults{overflow:auto;overscroll-behavior:contain}
+#indexHelp{padding:7px 0;color:#516274;font-weight:400}
+.index-entry,.atlas-map .cluster-choice{background:white;border:0;border-top:1px solid #dce1ea;border-radius:0;color:#142437;display:block;width:100%;text-align:start;font:600 14px/1.35 system-ui;padding:11px 6px}
+.index-entry small,.cluster-choice small{display:block;color:#516274;font-weight:400;margin-top:3px}
+.index-entry:hover,.cluster-choice:hover{background:#f2f5f8}
+.atlas-map .selection{overflow:auto;max-height:70%}
+.atlas-map .block-marker{background:#a83b23;color:white;border:2px solid white;border-radius:5px;font:bold 13px system-ui;width:30px;height:30px;cursor:pointer}
+.atlas-map .result-save{display:grid;place-items:center}
+html.directory .atlas-map #map{background-color:#edf2f6!important}
+@media(max-height:350px){#indexHelp{display:none}.index-filter{min-height:26px}}

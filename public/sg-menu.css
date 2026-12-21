@@ -96,7 +96,20 @@ body:has(#sg-top){background:#f5f7f9;color:#142437;font-family:Arial,"Noto Sans 
 .map-choice{display:block;width:100%;min-height:44px;padding:10px 16px;border:0;border-top:1px solid #d6dee5;background:#fff;color:#18344c;font-size:15px;cursor:pointer}
 .sgpro-wrap a.sg-request-link{display:inline-block;background:#142437;color:white;border-radius:4px;padding:10px 14px;margin:10px 0;font-size:15px;font-weight:600}
 .sgpro-wrap a.sg-request-link:hover{background:#a83720}
-.sgp nav a:first-child{background:#fff;color:#142437}
-.sgp nav a:first-child span{color:#405269}
-.sgp nav a:first-child svg{color:#b43e24}
-.sgp nav a:first-child:hover{background:#fff3ec}
+
+.sgp{gap:26px 4%;align-items:start}
+.sgp nav a,.sgp nav a:hover,.sgp nav a:focus-visible{background:#ffffff08;color:white;border:1px solid #ffffff47}
+.sgp nav a:focus-visible{outline:3px solid #ffad90}
+@media(hover:hover) and (pointer:fine){.sgp nav a:hover{background:#28445f;border-color:#95b0c9}}
+.sgp .more-needs{grid-column:1/-1;border-top:1px solid #ffffff47;display:flex;flex-wrap:wrap;gap:6px 26px;padding-top:16px}
+.more-needs a{font-size:14px;font-weight:600;line-height:1.55;padding:6px 0;color:#eaf1fa;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#8fabc5}
+.more-needs a:hover{color:#ffad90}
+.bookmark-note{font-size:14px;color:#516274;line-height:1.5;margin:6px 0 16px}
+.sg-edit-link,.sg-area-link,.sgpro-wrap a.sg-edit-link,.sgpro-wrap a.sg-area-link{display:inline-block;text-decoration:underline;text-underline-offset:3px;font-size:14px;padding-block:10px;font-weight:600}
+.sg-edit-link{margin-inline-start:13px}
+.sgpro-panel:has(.sgpro-facts:empty){display:none}
+.sgpro-panel,.sgpro-related-card,.sgpro-hero,.sg-sourcing,.sg-sourcing-form input,.sg-sourcing-form textarea,.sg-sourcing-form select,.sg-sourcing-actions button{border-radius:6px!important}
+.sgpro-hero .sg-request-link,.c-company-heading .sg-request-link{background:#142437;color:white!important;padding:12px 16px;display:inline-block;border-radius:4px;text-decoration:none}
+.sgpro-hero .sg-request-link:hover,.c-company-heading .sg-request-link:hover{background:#a83720}
+.quick-actions a.quote-action{background:#a83720;color:white}
+@media(max-width:680px){.sgp{gap:13px}.sgp .more-needs{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px}.more-needs a{font-size:13px}.portal-sectionbar p{font-size:12px;line-height:1.4}.sg-edit-link{display:block!important;margin-inline-start:0}}
