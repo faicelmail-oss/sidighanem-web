@@ -55,3 +55,40 @@
 #sg-top .sgname:hover{background:transparent}
 @media(max-width:600px){#sg-top .sgname{column-gap:7px;font-size:17px}#sg-top .sgname:before{width:42px;height:34px}}
 @media(max-width:355px){#sg-top .sgname{font-size:15px}#sg-top .sgname:before{width:34px;height:28px}}
+
+:root{--ink:#132336;--green:#1a3e59;--line:#d6dee5;--muted:#516274;--clay:#ae3920;--sg-brand:#18344c;--sg-bg:#f5f7f9}
+body:has(#sg-top){background:#f5f7f9;color:#142437;font-family:Arial,"Noto Sans Arabic",system-ui,sans-serif}
+#sg-top{border-block:4px solid #142437;border-bottom:1px solid #ccd6df;color:#142437}
+#sg-top .bar{min-height:84px}
+#sg-top .sgname{display:flex;align-items:center;gap:14px;font-size:22px}
+#sg-top .sgname small{display:none}
+#sg-top .sgname:before{width:63px;height:50px}
+#sg-top nav a,#sg-top .switch a{border-radius:4px;font-weight:600}
+#sg-top .switch{border-inline-start:1px solid #d3dae0;padding-inline-start:14px}
+#sg-top a:hover,#sg-top a[aria-current=page]{background:#edf1f5;color:#142437}
+#sg-top .mainlink,#sg-top .mainlink[aria-current],#sg-top .mainlink:hover{background:#142437;color:white}
+#sg-top .sgname:hover{background:none}
+#sg-top .switch [aria-current=page]{color:#a6361e;background:#fdf0eb}
+#sg-base,.brief aside,.sgp{background:#142437}
+#sg-base b:first-child,.brief aside small,.brief aside .sgpath a,.sgp small,.sgp svg{color:#ffad90}
+#sg-base p,#sg-base a,.brief aside p,.sgp p,.sgp span{color:#dbe4ed}
+.district-desk .desk-search{background:transparent;color:#142437;padding:12px 0;margin:20px auto;border-radius:0;grid-template-columns:1fr 46%}
+.desk-search .desk-identity p{color:#516274;font-weight:600}
+.desk-search .desk-identity p:before{background:#cb492e;width:8px;height:8px;border-radius:0}
+.desk-search #desk-title{font-size:clamp(28px,3vw,44px);line-height:1.2;color:#132336;letter-spacing:-.035em;font-weight:700}
+.desk-search .portal-lookup{width:100%}
+.desk-search .portal-lookup>div{border:1px solid #aebdcb;box-shadow:none;border-radius:5px;color:#142437}
+.desk-search .portal-lookup button:not(.desk-clear){background:#b63c22;border-radius:3px}
+.portal-map,.desk-sectors,.card,.sgp,.sgp nav a,.brief aside,.brief form,.brief section,.brief .act,.sgpro-related-card,.sgpro-panel,.sgpro-hero,.sg-sourcing,.sgcat,.sgcat small,.more{border-radius:6px;box-shadow:none}
+.sgcat:not(.chosen) small{background:#edf1f5;color:#415264}
+.sgcat:not(.chosen):hover,.filter:hover,.bookmark:hover{background:#e8eef4}
+.sgp nav a:hover,.sgp nav a:focus-visible{background:#28445f}
+.brief .act,.more{background:#18344c}
+.brief .act:hover,.more:hover{background:#a83720}
+.brief .alt{background:#e8eef4;color:#142437}
+.brief .alt:hover{background:#dce6ee}
+.brief input:not([type=checkbox]),.brief select,.brief textarea{border-radius:4px;border-color:#bbc7d1}
+@media(min-width:981px){.desk-sectors h2{border-bottom:2px solid #142437}.sgcat+.sgcat{border-top:1px solid #edf1f4}}
+@media(max-width:980px){#sg-top .bar{display:grid;min-height:0}#sg-top .sgname:before{width:50px;height:40px}.district-desk .desk-search{margin:12px auto;padding:8px 0}}
+@media(max-width:600px){#sg-top .sgname{font-size:18px;gap:9px}#sg-top .switch{padding-inline-start:4px;border:0}#sg-top .sgname:before{width:44px;height:35px}.desk-search #desk-title{font-size:26px}.desk-search .desk-identity p{font-size:12px}}
+@media(max-width:360px){#sg-top .sgname strong{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}}
