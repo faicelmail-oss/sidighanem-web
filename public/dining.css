@@ -161,3 +161,46 @@
 @media(max-width:820px){.dn-filter{display:grid;gap:10px;padding:11px}.dn-search{min-width:0}.dn-controls{grid-template-columns:repeat(4,minmax(0,1fr)) auto}.dn-result-layout{display:flex;flex-direction:column;gap:17px}.dn-map-pane{order:-1;position:static;width:100%}.dn-feed{width:100%}.dn-map-pane #dn-map,.dn-map-pane #dn-map-fallback{height:270px}.dn-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dn-hero{align-items:flex-start}.dn-profile-layout,.dn-profile-layout:not(:has(.dn-map-panel)){grid-template-columns:minmax(0,1fr) minmax(240px,.9fr);gap:15px}}
 @media(max-width:600px){.dn-wrap{width:94%;padding-top:12px}.dn-crumb{margin-bottom:10px}.dn-hero{display:block;padding-bottom:12px}.dn-hero h1{font-size:29px;letter-spacing:-.02em}.dn-hero p{font-size:14px}.dn-all-link{display:inline-block;font-size:13px;padding:8px 0 0}.dn-meal-nav{display:flex;overflow:auto;scrollbar-width:thin;gap:8px;padding:2px 2px 6px;margin:0 0 10px;scroll-snap-type:x proximity}.dn-meal-tile{flex:0 0 132px;display:flex;flex-direction:column;gap:6px;align-items:stretch;padding:5px;scroll-snap-align:start}.dn-meal-media{height:63px}.dn-meal-name{font-size:12px;padding:0 4px 4px;line-height:1.25}.dn-filter{margin-bottom:13px;border:0;border-radius:7px;padding:11px}.dn-controls{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}.dn-controls button{grid-column:span 2;min-height:35px}.dn-control select,.dn-search input{min-height:42px}.dn-map-pane .dn-map-panel{padding:9px}.dn-map-pane #dn-map,.dn-map-pane #dn-map-fallback{height:220px}.dn-map-pane .dn-note{font-size:11px}.dn-grid{grid-template-columns:1fr;gap:9px}.dn-grid .dn-card{padding:14px;gap:4px}.dn-grid .dn-card h3{font-size:20px}.dn-grid .dn-card-actions>a{min-height:38px;padding:8px 12px;font-size:13px}.dn-grid .dn-card>p:not(.dn-address){min-height:0}.dn-profile-layout,.dn-profile-layout:not(:has(.dn-map-panel)){display:flex;flex-direction:column;gap:11px}.dn-profile-main,.dn-profile-side{display:contents}.dn-profile-main .dn-hero{order:1;padding:2px 0}.dn-profile-main .dn-hero h1{font-size:31px;margin:4px 0 10px}.dn-profile-main .dn-hero p{font-size:15px}.dn-profile-side .dn-card{order:2;width:100%;padding:16px}.dn-profile-main .dn-info{order:3;width:100%;padding:16px}.dn-profile-side .dn-map-panel{order:4;width:100%}.dn-profile-layout #dn-map,.dn-profile-layout #dn-map-fallback{height:225px}.dn-related>div{grid-template-columns:1fr 1fr}.dn-cta{padding:15px;align-items:stretch;gap:10px}.dn-cta .dn-primary{align-self:flex-start}}
 html[dir=rtl] .dn-hero h1,html[dir=rtl] .dn-grid .dn-card h3{letter-spacing:0;line-height:1.35}
+
+/* Restaurant profiles — practical venue record, shared across all three languages. */
+.dn-record-layout{max-width:1160px;margin:12px auto 0;grid-template-columns:minmax(0,1.52fr) minmax(290px,1fr);gap:clamp(20px,4vw,48px)}
+.dn-record-layout:not(:has(.dn-map-panel)){grid-template-columns:minmax(0,1.52fr) minmax(290px,1fr)}
+.dn-record-layout .dn-profile-main{gap:0;min-width:0}.dn-record-layout .dn-profile-side{gap:15px;min-width:0}
+.dn-record-layout .dn-record-hero{padding:9px 0 23px}.dn-record-layout .dn-record-hero h1{font-size:clamp(31px,3.8vw,47px);font-weight:750;margin:5px 0 11px;line-height:1.16}.dn-record-layout .dn-record-hero .dn-type{font-size:13px;font-weight:650;margin-bottom:8px;color:#a23a25}.dn-record-layout .dn-record-hero p{font-size:18px;line-height:1.58;color:#46535e}
+.dn-record-block{padding:18px 0 22px;min-width:0}
+.dn-record-block h2{margin:0 0 10px;font-size:23px;font-weight:720;letter-spacing:-.02em;color:#182a36}
+.dn-record-block p{margin:0;color:#43535f;font-size:16px;line-height:1.8}
+.dn-record-about{padding-top:0}
+.dn-record-offerings{padding:19px 22px;background:#fff;border-radius:8px;margin:0 0 14px;box-shadow:0 1px 3px #1424370b}
+.dn-record-offerings h2{margin-bottom:13px}
+.dn-specialties{margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 20px;list-style:none}
+.dn-specialties li{position:relative;padding-inline-start:18px;font-size:15px;line-height:1.5;color:#2d3f4b;overflow-wrap:anywhere;list-style:none}
+.dn-specialties li:before{content:"";position:absolute;inset-inline-start:0;top:.56em;width:7px;height:7px;border-radius:50%;background:#a23a25}
+.dn-record-menu{display:flex;flex-wrap:wrap;gap:8px;margin:19px 0 0}
+.dn-record-menu .dn-record-link{display:inline-flex;align-items:center;padding:11px 15px;border-radius:5px;background:#182a36;color:#fff!important;font-size:14px;font-weight:650;text-align:start;text-decoration:none}
+.dn-record-menu .dn-record-link:hover{background:#a23a25}
+.dn-record-layout .dn-card{padding:20px;gap:10px}
+.dn-record-layout .dn-card h2,.dn-record-layout .dn-info h2{font-size:19px;font-weight:700;margin:0 0 3px;color:#182a36}
+.dn-record-layout .dn-card .dn-address{color:#334652;font-size:16px;font-weight:600;line-height:1.55}
+.dn-record-layout .dn-card>.dn-record-status{display:block;color:#9a522f;font-size:13px;font-weight:650}
+.dn-record-layout .dn-tags{margin:0 0 2px}
+.dn-record-actions{display:flex;flex-direction:column;gap:8px}
+.dn-record-action{display:flex;align-items:center;justify-content:space-between;padding:11px 13px;border-radius:5px;min-height:44px;background:#f1eee8;color:#253541!important;font-weight:650;font-size:14px;gap:12px;text-decoration:none}
+.dn-record-action:hover{background:#e8e1d8}
+.dn-record-action.dn-record-phone{background:#182a36;color:white!important}
+.dn-record-action.dn-record-phone:hover{background:#a23a25}
+.dn-record-phone bdi{font-variant-numeric:tabular-nums;white-space:nowrap;letter-spacing:.015em}
+.dn-record-links{display:flex;flex-direction:column;align-items:stretch;gap:7px;padding-top:3px}
+.dn-record-links .dn-record-link{color:#344d60;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:3px 12px;font-size:14px;text-decoration:none;min-height:34px;padding:4px 2px;overflow-wrap:anywhere}
+.dn-record-links .dn-record-link:hover{text-decoration:underline;color:#a23a25}
+.dn-record-link-email bdi{font-size:13px;color:#53616c;overflow-wrap:anywhere}
+.dn-week{display:grid;gap:0;margin:13px 0 0}
+.dn-week>div{display:grid;grid-template-columns:minmax(72px,.75fr) minmax(0,1fr);gap:10px;align-items:center;padding:7px 0;font-size:14px;color:#334652}
+.dn-week>div:nth-child(odd){background:#f8f6f2;border-radius:3px;padding-inline:7px}
+.dn-week dt{font-weight:580;margin:0}.dn-week dd{margin:0;text-align:end;white-space:normal;line-height:1.5;font-variant-numeric:tabular-nums}.dn-week dd[dir=ltr]{text-align:right}html[dir=rtl] .dn-week dd[dir=ltr]{text-align:left}
+.dn-week .dn-closed{color:#796c63}.dn-record-hours .dn-note{margin:8px 0 0;font-size:12px}
+.dn-record-layout .dn-profile-side .dn-map-panel{padding:14px}
+.dn-record-layout .dn-map-head h2{margin:0;line-height:1.3}
+html[dir=rtl] .dn-record-block h2,html[dir=rtl] .dn-record-layout .dn-record-hero h1{letter-spacing:0}
+@media(max-width:820px) and (min-width:641px){.dn-record-layout,.dn-record-layout:not(:has(.dn-map-panel)){grid-template-columns:minmax(0,1fr) minmax(240px,.88fr);gap:17px}.dn-specialties{grid-template-columns:1fr}}
+@media(max-width:640px){.dn-record-layout,.dn-record-layout:not(:has(.dn-map-panel)){display:flex;flex-direction:column;gap:10px;width:100%;margin-top:5px}.dn-record-layout .dn-profile-main,.dn-record-layout .dn-profile-side{display:contents}.dn-record-layout .dn-record-hero{order:0;padding:2px 0 8px;width:100%}.dn-record-layout .dn-record-hero h1{font-size:32px}.dn-record-layout .dn-record-hero p{font-size:16px}.dn-record-layout .dn-card{order:1;padding:16px;width:100%}.dn-record-about{order:2}.dn-record-offerings{order:3;margin:0;padding:17px 15px}.dn-record-practical{order:4}.dn-record-layout .dn-record-hours{order:5;padding:16px;width:100%}.dn-record-layout .dn-map-panel{order:6;width:100%}.dn-record-block{width:100%;padding:12px 0}.dn-record-offerings{padding:17px 15px}.dn-record-block h2{font-size:21px;margin-bottom:9px}.dn-record-block p{font-size:15px;line-height:1.7}.dn-specialties{grid-template-columns:1fr;gap:11px}.dn-specialties li{font-size:15px}.dn-record-actions{gap:7px}.dn-record-menu .dn-record-link{min-height:44px}}

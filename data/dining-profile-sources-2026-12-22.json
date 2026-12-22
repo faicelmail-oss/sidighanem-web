@@ -1,0 +1,337 @@
+{
+  "updated": "2026-12-22",
+  "scope": "Restaurant, cafe, food retail and catering profile content. Sources retained for internal editorial maintenance. Indicative or unconfirmed hours are not asserted in business schema.",
+  "establishments": {
+    "hesperis-coffee-factory": {
+      "urls": [
+        "https://hesperis.ma/",
+        "https://hesperis.ma/coffee-house",
+        "https://hesperis.ma/menu-hesperis",
+        "https://hesperis.ma/our-roastery"
+      ],
+      "hours": [
+        [
+          0,
+          5,
+          "08:00",
+          "19:00"
+        ]
+      ],
+      "officialHours": true,
+      "requiresOpeningConfirmation": false
+    },
+    "marrakech-fine-food": {
+      "urls": [
+        "https://ma.marrakechfinefood.com/fr/module/storelocator/storedetails?id=1&rewrite=showroom-mff-sidi-ghanem"
+      ],
+      "hours": [
+        [
+          0,
+          4,
+          "07:00",
+          "19:00"
+        ],
+        [
+          5,
+          5,
+          "07:00",
+          "18:00"
+        ]
+      ],
+      "officialHours": true,
+      "requiresOpeningConfirmation": false
+    },
+    "jajjah": {
+      "urls": [
+        "https://riad-yima.com/",
+        "https://en.le360.ma/people/conan-obrien-wraps-up-morocco-trip-with-a-stop-at-hassan-hajjajs-jajjah-tea_A3ESDBVGUJCOBNGV7VMSEKZBMU/",
+        "https://www.cntravellerme.com/story/the-best-tea-rooms-and-cafes-in-marrakech",
+        "https://priorworld.com/guides/marrakech/ma-where-to-shop/shop/post/jajjah"
+      ],
+      "hours": [
+        [
+          0,
+          4,
+          "08:30",
+          "18:30"
+        ],
+        [
+          5,
+          5,
+          "08:30",
+          "18:00"
+        ]
+      ],
+      "officialHours": false,
+      "requiresOpeningConfirmation": false
+    },
+    "le-pavillon-jit": {
+      "urls": [
+        "https://creajit.com/le-pavillon",
+        "https://creajit.com/pavillon-traiteur"
+      ],
+      "hours": [
+        [
+          0,
+          5,
+          "08:00",
+          "00:00"
+        ]
+      ],
+      "officialHours": true,
+      "requiresOpeningConfirmation": false
+    },
+    "iki-restaurant": {
+      "urls": [
+        "https://sidi-ghanem.com/iki-restaurant-japonais/",
+        "https://book.eat-now.io/iki-authentic-japanese",
+        "https://japaneseikisushi.com/",
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d34465070-Reviews-IKI_Authentic_Japanese-Marrakech_Marrakech_Safi.html"
+      ],
+      "hours": [
+        [
+          1,
+          5,
+          "12:30",
+          "14:30"
+        ],
+        [
+          1,
+          5,
+          "19:00",
+          "22:00"
+        ]
+      ],
+      "officialHours": false,
+      "requiresOpeningConfirmation": false
+    },
+    "zamzam-fb": {
+      "urls": [
+        "https://zamzamfb.ma/",
+        "https://zamzamfb.ma/menu-1/"
+      ],
+      "hours": [
+        [
+          0,
+          6,
+          "08:00",
+          "23:00"
+        ]
+      ],
+      "officialHours": true,
+      "requiresOpeningConfirmation": false
+    },
+    "maison-sarayan": {
+      "urls": [
+        "https://sidi-ghanem.com/maison-sarayan/"
+      ],
+      "hours": null,
+      "officialHours": false,
+      "requiresOpeningConfirmation": false
+    },
+    "um-mami": {
+      "urls": [
+        "https://sidi-ghanem.com/um-mami/",
+        "https://ummami.squarespace.com/"
+      ],
+      "hours": [
+        [
+          0,
+          4,
+          "08:00",
+          "17:00"
+        ]
+      ],
+      "officialHours": true,
+      "requiresOpeningConfirmation": false
+    },
+    "oriental-legend": {
+      "urls": [
+        "https://www.oriental-legend.net/contact",
+        "https://sidi-ghanem.com/oriental-legend/"
+      ],
+      "hours": [
+        [
+          0,
+          4,
+          "09:00",
+          "18:00"
+        ],
+        [
+          5,
+          5,
+          "09:00",
+          "14:00"
+        ]
+      ],
+      "officialHours": true,
+      "requiresOpeningConfirmation": false
+    },
+    "fiasom": {
+      "urls": [
+        "https://www.linkedin.com/company/fiasom/",
+        "https://latribunedemarrakech.com/fiasom-quand-le-cafe-devient-un-etat-desprit-a-sidi-ghanem/",
+        "https://remembrew.com/cafes/fiasom-marrakech/"
+      ],
+      "hours": [
+        [
+          0,
+          4,
+          "09:00",
+          "18:00"
+        ],
+        [
+          5,
+          5,
+          "10:00",
+          "14:00"
+        ]
+      ],
+      "officialHours": false,
+      "requiresOpeningConfirmation": false
+    },
+    "gelato-art": {
+      "urls": [
+        "https://latribunedemarrakech.com/gelato-art-litalie-au-coeur-de-marrakech/",
+        "https://www.marrakechfestivals.org/gelato-art/"
+      ],
+      "hours": null,
+      "officialHours": false,
+      "requiresOpeningConfirmation": false
+    },
+    "comptoir-paysan": {
+      "urls": [
+        "https://www.petitfute.com/v48159-marrakech/c650-produits-gourmands-vins/c1185-bio/1691496-comptoir-paysan.html",
+        "https://www.globuya.com/MA/Marrakesh/214927105904255/Comptoir-paysan"
+      ],
+      "hours": [
+        [
+          0,
+          4,
+          "08:30",
+          "18:30"
+        ],
+        [
+          5,
+          5,
+          "08:30",
+          "14:30"
+        ]
+      ],
+      "officialHours": false,
+      "requiresOpeningConfirmation": false
+    },
+    "la-cantina": {
+      "urls": [
+        "https://sidi-ghanem.com/la-cantina/",
+        "https://sidi-ghanem.com/restaurant-la-cantina-sidi-ghanem/",
+        "https://fr.restaurantguru.com/la-cantina-Marrakesh-2"
+      ],
+      "hours": null,
+      "officialHours": false,
+      "requiresOpeningConfirmation": true
+    },
+    "mosaic-traiteur": {
+      "urls": [
+        "https://mosaic-morocco.com/",
+        "https://mosaic-morocco.com/mosaic-pro"
+      ],
+      "hours": [
+        [
+          0,
+          6,
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "officialHours": true,
+      "requiresOpeningConfirmation": false
+    },
+    "temps-des-saveurs": {
+      "urls": [
+        "https://www.marrakechcode.com/traiteurs-marrakech/temps-des-saveurs/",
+        "https://www.telecontact.ma/liens/epicerie-fine-gros/marrakech.php"
+      ],
+      "hours": null,
+      "officialHours": false,
+      "requiresOpeningConfirmation": true
+    },
+    "corto": {
+      "urls": [
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d10376906-Reviews-Corto-Marrakech_Marrakech_Safi.html",
+        "https://restaurantguru.com/Marchal-Marrakesh",
+        "https://emergingbusinessfactory.com/about/"
+      ],
+      "hours": null,
+      "officialHours": false,
+      "requiresOpeningConfirmation": true
+    },
+    "tacos-de-sidi-ghanem": {
+      "urls": [
+        "https://fr.restaurantguru.com/tacos-de-sidi-ghanem-Marrakesh"
+      ],
+      "hours": [
+        [
+          0,
+          5,
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "officialHours": false,
+      "requiresOpeningConfirmation": true
+    },
+    "alarzak": {
+      "urls": [
+        "https://besoin.ma/entreprises/alarzak"
+      ],
+      "hours": null,
+      "officialHours": false,
+      "requiresOpeningConfirmation": true
+    },
+    "cafe-leon": {
+      "urls": [
+        "https://www.telecontact.ma/annonceur/cafe-leon/3174295/marrakech.php",
+        "https://besoin.ma/entreprises/cafe-leon"
+      ],
+      "hours": null,
+      "officialHours": false,
+      "requiresOpeningConfirmation": true
+    },
+    "la-maison-du-pain": {
+      "urls": [
+        "https://mapcarta.com/fr/N4258561755",
+        "https://mapcarta.com/fr/N3269553483"
+      ],
+      "hours": null,
+      "officialHours": false,
+      "requiresOpeningConfirmation": true
+    },
+    "sidi": {
+      "urls": [
+        "https://www.tripadvisor.com/Restaurant_Review-g293734-d10021868-Reviews-Sidi-Marrakech_Marrakech_Safi.html",
+        "https://emergingbusinessfactory.com/contact-us/"
+      ],
+      "hours": null,
+      "officialHours": false,
+      "requiresOpeningConfirmation": true
+    },
+    "boucherie-abdelkbir": {
+      "urls": [
+        "https://marocindex.com/marrakech/restaurant/boucherie-abdelkbir",
+        "https://www.waze.com/fil/live-map/directions/ma/marrakech-safi/marrakech/boucherie-abdelkbir?to=place.ChIJMx41sQzsrw0Ry1A5m_730Mw",
+        "https://fr.restaurantguru.com/Boucherie-Chwaya-Al-Massar-Marrakesh"
+      ],
+      "hours": [
+        [
+          0,
+          6,
+          "09:00",
+          "00:00"
+        ]
+      ],
+      "officialHours": false,
+      "requiresOpeningConfirmation": false
+    }
+  }
+}
