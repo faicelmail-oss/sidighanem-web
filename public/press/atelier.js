@@ -25,8 +25,13 @@ art.addEventListener('touchend',e=>{if(!start||!e.changedTouches.length)return;
 const search=document.getElementById('search'),heading=document.getElementById('register-title'),results=document.getElementById('annuaire');
 if(!search||!heading||!results)return;
 const original=heading.textContent;
+const undo=document.createElement('button');
+undo.className='leaf-all';undo.type='button';undo.hidden=true;
+undo.textContent={en:'Show all businesses',fr:'Voir toutes les entreprises',ar:'عرض جميع المؤسسات'}[document.documentElement.lang];
+heading.after(undo);
+undo.onclick=()=>{document.querySelector('.desk-sectors button.reset')?.click();heading.focus({preventScroll:true})};
 let term='';
-const clearTitle=()=>{if(term&&search.value!==term){heading.textContent=original;term=''}};
+const clearTitle=()=>{if(term&&search.value!==term){heading.textContent=original;undo.hidden=true;term=''}};
 search.addEventListener('input',clearTitle);
 document.addEventListener('click',clearTitle);
 book.querySelectorAll('.leaf-lookup').forEach(a=>a.addEventListener('click',e=>{
@@ -35,7 +40,7 @@ book.querySelectorAll('.leaf-lookup').forEach(a=>a.addEventListener('click',e=>{
  e.preventDefault();
  reset.click();term=search.value=a.dataset.term;
  search.dispatchEvent(new Event('input',{bubbles:true}));
- heading.textContent=a.textContent;
+ heading.textContent=a.textContent;undo.hidden=false;
  results.scrollIntoView({block:'start'});heading.focus({preventScroll:true});
 }));
 })();

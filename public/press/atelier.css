@@ -17,7 +17,7 @@
 .atelier-book .leaf-lookup{font:700 14px/1.4 Arial,sans-serif;display:inline-flex;align-items:center;gap:7px;color:var(--pencil);padding:10px 0;text-align:center}
 .leaf-lookup:hover{color:var(--text)}
 .leaf-choices{position:absolute;inset-inline-start:3.3%;top:48%;transform:translateY(-50%);display:flex;flex-direction:column;gap:20px;z-index:1}
-.leaf-choices button{position:relative;width:clamp(46px,4.7vw,74px);aspect-ratio:1;padding:13%;background:none;display:grid;place-items:center}
+.leaf-choices button{position:relative;width:clamp(46px,4.7vw,74px);aspect-ratio:1;padding:clamp(6px,.64vw,10px);background:none;display:grid;place-items:center}
 .leaf-choices img{width:100%;height:auto;mix-blend-mode:multiply;opacity:.72}
 .leaf-choices [aria-pressed=true] img,.leaf-choices button:hover img{opacity:1}
 .leaf-ring{position:absolute;inset:-9%;width:118%;height:118%;pointer-events:none;color:var(--pencil);stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .35s ease}
@@ -44,8 +44,8 @@
 [dir=rtl] .leaf-copy .leaf-note{transform:rotate(1deg)}
 @media(max-width:980px){
  .atelier-book{grid-template-columns:46fr 54fr}
- .atelier-book:after{transform:translateX(-4%)}
- [dir=rtl] .atelier-book:after{transform:translateX(4%)}
+ .atelier-book:after{inset-inline-end:8%}
+ [dir=rtl] .atelier-book:after{inset-inline-end:8%}
  .leaf-copy,.atelier-book .leaf-copy{padding-inline:8% 7%}
  .leaf-art,.atelier-book .leaf-art{padding-inline:7%}
  .leaf-choices{position:static;transform:none;flex-direction:row;order:2;gap:24px;margin-top:18px}
@@ -74,3 +74,12 @@
 }
 @media(prefers-reduced-motion:no-preference){.leaf-art figure:not([hidden]),.leaf-copy [data-leaf]:not([hidden]){animation:leafShow .32s ease-out}@keyframes leafShow{from{opacity:.3;transform:translateY(4px)}to{opacity:1;transform:none}}}
 @media(prefers-reduced-motion:reduce){.leaf-ring{transition:none}}
+.atelier-book .leaf-ring,.atelier-book .leaf-ring path{fill:none}
+.atelier-book .leaf-choices{mix-blend-mode:multiply}
+.atelier-book .leaf-art figure{position:relative}
+.atelier-book .leaf-lookup:before{content:"";position:absolute;inset:0;touch-action:pan-y pinch-zoom}
+.atelier-book .leaf-lookup:focus-visible:before{outline:2px solid currentColor;outline-offset:3px}
+.atelier-book .leaf-copy nav a b{font-variant-numeric:lining-nums}
+.desk-tools button.leaf-all{font:600 14px/1.5 Arial,sans-serif;background:transparent;color:#9e351f;padding:8px 0;text-align:start}
+.desk-tools button.leaf-all[hidden]{display:none}
+@media(max-width:740px){.leaf-art figure{max-width:100%}.leaf-image{max-width:100%}.leaf-copy nav a span{min-width:0;overflow-wrap:anywhere}.leaf-art .leaf-choices button{padding:6px}}
