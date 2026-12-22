@@ -6,6 +6,7 @@ import sharp from 'sharp';
 const scrypt=promisify(sc), allowed=new Set(['https://sidighanem.com','https://www.sidighanem.com','https://sidighanem.onrender.com']);
 const db=new pg.Pool({connectionString:process.env.DATABASE_URL,max:5});
 const kinds=new Set(['factory','warehouse','workshop','showroom','commercial','office','industrial-land','land','investment','apartment','villa','house','riad','other']);
+const intakeOpen=process.env.ESTATE_INTAKE_OPEN==='true';
 const types=new Set(['sale','rent']), statuses=new Set(['pending','published','rejected','withdrawn']);
 const logo='<svg xmlns="http://www.w3.org/2000/svg" width="220" height="90" viewBox="0 0 220 90"><rect x="0" y="0" width="220" height="90" rx="6" fill="white" opacity=".58"/><g transform="translate(9 5) scale(.068) translate(-409 -545)"><path fill="#121b24" d="M883 820H707A205 205 0 0 0 523 1114A205 205 0 0 0 614 1503H902V1367H614A69 69 0 0 1 614 1229H1638V880H1510V1094H1399V906H1271V1094H1160V932H1032V1094H707A69 69 0 0 1 707 956H883Z"/><path fill="#ce4c31" d="M665 545H793V682H665Z"/></g><text x="99" y="47" font-family="sans-serif" font-size="12" font-weight="bold" fill="#121b24">SidiGhanem.com</text></svg>';
 const hash=s=>createHash('sha256').update(s).digest('hex');
@@ -30,11 +31,12 @@ async function photo(raw){if(typeof raw!=='string'||!/^data:image\/(jpeg|png|web
 http.createServer(async(req,res)=>{const u=new URL(req.url,'http://localhost'),origin=req.headers.origin;const send=(status,body)=>{res.writeHead(status,{'Content-Type':'application/json','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'});res.end(JSON.stringify(body))};try{
 if(origin&&allowed.has(origin)){res.setHeader('Access-Control-Allow-Origin',origin);res.setHeader('Vary','Origin');res.setHeader('Access-Control-Allow-Methods','GET,POST,OPTIONS');res.setHeader('Access-Control-Allow-Headers','Content-Type,Authorization')}
 if(req.method==='OPTIONS')return send(allowed.has(origin)?204:403,{});
-if(u.pathname==='/health')return send(await ready?200:503,{ready:await ready});
+if(u.pathname==='/health')return send(await ready?200:503,{ready:await ready,intakeOpen});
 if(!(await ready))return send(503,{error:'Storage unavailable'});
 if(origin&&!allowed.has(origin))fail(403,'Origin not allowed');
 const ip=(req.headers['x-forwarded-for']||req.socket.remoteAddress||'').split(',').pop().trim(),path=u.pathname;
 if(req.method==='POST'){if(!allowed.has(origin))fail(403,'Origin not allowed');const key=ip+':'+path,n=(rates.get(key)||0)+1;rates.set(key,n);if(n>18||rates.size>10000)fail(429,'Try again later');if(!String(req.headers['content-type']).startsWith('application/json'))fail(415,'JSON required')}
+if(req.method==='POST'&&['/register','/listing','/request'].includes(path)&&!intakeOpen)fail(503,'Submissions are not open yet');
 if(req.method==='POST'&&path==='/register'){const b=await read(req),email=clean(b.email).toLowerCase(),name=clean(b.name);if(!emailOk(email)||!name||typeof b.password!=='string'||b.password.length<12||b.password.length>128||!b.privacy)fail(422,'Complete account details (password: minimum 12 characters)');const salt=randomBytes(16).toString('hex'),value=(await scrypt(b.password,salt,64)).toString('hex'),a={id:randomUUID(),email,name};try{await db.query('INSERT INTO re_accounts(id,email,name,password) VALUES($1,$2,$3,$4)',[a.id,email,name,salt+':'+value])}catch(e){if(e.code==='23505')fail(409,'Account exists; sign in');throw e}return send(201,await session(a))}
 if(req.method==='POST'&&path==='/login'){const b=await read(req),email=clean(b.email).toLowerCase();if(typeof b.password!=='string'||b.password.length>128)fail(401,'Invalid credentials');const {rows}=await db.query('SELECT id,email,name,password FROM re_accounts WHERE email=$1',[email]);const a=rows[0],parts=(a?.password||'00000000000000000000000000000000:'+('00'.repeat(64))).split(':'),v=await scrypt(b.password,parts[0],64);if(!a||!timingSafeEqual(v,Buffer.from(parts[1],'hex')))fail(401,'Invalid credentials');return send(200,await session(a))}
 if(req.method==='POST'&&path==='/logout'){await db.query('DELETE FROM re_sessions WHERE token=$1',[hash(authToken(req))]);return send(200,{ok:true})}
