@@ -1,0 +1,36 @@
+{
+  "purpose": "Illustrative editorial category photography, not representations of listed businesses or addresses in Sidi Ghanem.",
+  "license": "https://www.pexels.com/license/",
+  "assets": [
+    {
+      "file": "workshop.webp",
+      "photographer": "Anna Shvets",
+      "source": "https://www.pexels.com/photo/crop-craftsman-working-with-table-saw-in-workshop-5710840/"
+    },
+    {
+      "file": "interiors.webp",
+      "photographer": "casa lalla takerkoust",
+      "source": "https://www.pexels.com/photo/cozy-moroccan-interior-with-rustic-wooden-table-31111362/"
+    },
+    {
+      "file": "distribution.webp",
+      "photographer": "Ryan Klaus",
+      "source": "https://www.pexels.com/photo/low-angle-shot-of-boxes-standing-on-the-shelves-in-a-warehouse-27111449/"
+    },
+    {
+      "file": "kitchen.webp",
+      "photographer": "Bruno Makori",
+      "source": "https://www.pexels.com/photo/commercial-kitchen-with-stainless-steel-equipment-28704740/"
+    },
+    {
+      "file": "laboratory.webp",
+      "photographer": "Anna Shvets",
+      "source": "https://www.pexels.com/photo/a-person-holding-a-dropper-5682668/"
+    },
+    {
+      "file": "machinery.webp",
+      "photographer": "Mazhar Ulazhar",
+      "source": "https://www.pexels.com/photo/industrial-factory-floor-with-machinery-31352672/"
+    }
+  ]
+}
