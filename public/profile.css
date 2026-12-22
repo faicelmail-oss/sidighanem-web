@@ -1,0 +1,24 @@
+.book .identity{isolation:isolate;position:relative;overflow:hidden;background:linear-gradient(108deg,#0e253b 20%,#193b56);border-inline-start-width:4px}
+.identity .sectorname{color:#f3f6fa;font-weight:600;line-height:1.45}
+.identity .sectorname svg{flex:none;color:#ffa18a}
+.identity h1{margin-top:15px;text-wrap:balance}
+.identity .firstaction a{background:#fff;color:#10283f;border-radius:2px;line-height:1.4;text-align:center}
+.identity .firstaction a:hover{background:#fcece6;color:#813218}
+.book .company,.book .company>div,.book .company>aside{min-width:0;align-content:start}
+.book .company .range>p{font-size:clamp(17px,1.35vw,21px);line-height:1.65;max-width:62ch;margin:20px 0 24px;text-wrap:pretty;color:#17364f}
+.book .range ul{counter-reset:offer;gap:0;grid-template-columns:1fr;margin:0}
+.book .range li{counter-increment:offer;align-items:baseline;line-height:1.5;gap:18px;border:0;border-top:1px solid #dfe5eb;padding-block:14px;overflow-wrap:anywhere}
+.book .range li:before{content:counter(offer,decimal-leading-zero);color:#a03922;font:600 13px/1.5 ui-monospace,monospace;width:auto;height:auto;background:none;font-variant-numeric:tabular-nums}
+.book .range li:last-child{padding-bottom:0}
+.book .range .ranges{margin-top:20px;align-items:baseline}
+.book .direct a{line-height:1.55}
+.book .box h2{color:#10283f;font-size:clamp(19px,1.4vw,23px)}
+.book .box dl>div{line-height:1.45;gap:10px}
+.book .box dd bdi{font-variant-numeric:tabular-nums}
+.book .box dd{overflow-wrap:anywhere}
+.book a:focus-visible{outline:3px solid #df6745;outline-offset:3px}
+.book .profilemap{height:clamp(320px,34vw,470px)}
+.book .coitem{overflow-wrap:anywhere}
+html[dir=rtl] .book h1{letter-spacing:normal;line-height:1.4}
+html[dir=rtl] .book .range>p{line-height:1.9}
+@media(max-width:760px){.book .identity{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}.identity .firstaction{max-width:100%;justify-self:start}.identity .firstaction a{padding:10px 16px}.book .company{display:flex;flex-direction:column;align-items:stretch}.book .company>div{display:contents}.book .profilemap{order:3;height:300px}.book .range li{gap:12px;padding-block:12px}.book .range>p{margin-top:14px}.book .crumb{flex-wrap:wrap;gap:7px}.book .box{overflow-wrap:anywhere}}
