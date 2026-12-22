@@ -216,3 +216,21 @@ html[lang=ar] .hpe-projects .hpe-project-intro h2,html[lang=ar] .hpe-projects .h
   .hpe-specialist-links .hpe-text-link{grid-template-columns:minmax(92px,.7fr) minmax(0,1.2fr);gap:13px}
   .hpe-specialist-links .hpe-text-link p{font-size:13px}
 }
+
+/* A balanced six-service photo grid avoids an empty half-column. */
+.hpe-specialist-layout{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px;align-items:start}
+.hpe-specialist-aside,.hpe-specialist-pair,.hpe-specialist-links{display:contents}
+.hpe-specialist-layout .hpe-feature,.hpe-specialist-layout .hpe-text-link{display:block;padding:0;border:0}
+.hpe-specialist-layout .hpe-photo{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hpe-specialist-layout .hpe-copy{padding:0;margin:13px 0 0}
+.hpe-specialist-layout .hpe-copy h3{font-size:clamp(17px,1.56vw,22px);line-height:1.27;margin-bottom:6px;letter-spacing:-.02em}
+.hpe-specialist-layout .hpe-copy p{font-size:14px;line-height:1.55}
+@media(max-width:900px){.hpe-specialist-layout{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 18px}}
+@media(max-width:520px){
+ .hpe-specialist-layout{grid-template-columns:1fr;gap:21px}
+ .hpe-specialist-layout .hpe-feature,.hpe-specialist-layout .hpe-text-link{display:grid;grid-template-columns:minmax(94px,.7fr) minmax(0,1.2fr);align-items:center;gap:14px}
+ .hpe-specialist-layout .hpe-photo{aspect-ratio:5/4}
+ .hpe-specialist-layout .hpe-copy{margin:0}
+ .hpe-specialist-layout .hpe-copy h3{font-size:17px!important}
+ .hpe-specialist-layout .hpe-copy p{font-size:13px}
+}
