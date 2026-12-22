@@ -37,6 +37,16 @@ if(origin&&!allowed.has(origin))fail(403,'Origin not allowed');
 const ip=(req.headers['x-forwarded-for']||req.socket.remoteAddress||'').split(',').pop().trim(),path=u.pathname;
 if(req.method==='POST'){if(!allowed.has(origin))fail(403,'Origin not allowed');const key=ip+':'+path,n=(rates.get(key)||0)+1;rates.set(key,n);if(n>18||rates.size>10000)fail(429,'Try again later');if(!String(req.headers['content-type']).startsWith('application/json'))fail(415,'JSON required')}
 if(req.method==='POST'&&['/register','/listing','/request'].includes(path)&&!intakeOpen)fail(503,'Submissions are not open yet');
+if(req.method==='POST'&&path==='/commercial-request'){
+if(!intakeOpen)fail(503,'Submissions are not open yet');
+const b=await read(req),category=clean(b.Category,80),categories=new Set(['hotel-procurement','private-label','commercial-fitout','equipment-trade','business-transfers','technical-installations','general-project']);
+if(!categories.has(category)||b.Consent!==true)fail(422,'Choose project type and confirm consent');
+if(clean(b.webpage))fail(422,'Invalid request');
+const email=clean(b.Email,254).toLowerCase(),name=clean(b.Name,120),message=clean(b.Message,6000),destination=clean(b.Destination,160),topic=clean(b.Topic,250);
+if(!emailOk(email)||!name||!message||!destination||!topic)fail(422,'Complete your project and contact information');
+const data={title:topic,name,email,description:message,company:clean(b.Company,160),phone:clean(b.Phone,80),destination,budget:clean(b.Budget,80),currency:clean(b.Currency,10),timing:clean(b.Timing,120),stage:clean(b.Stage,120),consent:{privacy:true,version:'2026-12-22',at:new Date().toISOString()}};
+const id=randomUUID();await db.query("INSERT INTO re_items(id,account,kind,operation,category,data) VALUES($1,NULL,'commercial','enquiry',$2,$3)",[id,category,data]);return send(201,{saved:true,id});
+}
 if(req.method==='POST'&&path==='/register'){const b=await read(req),email=clean(b.email).toLowerCase(),name=clean(b.name);if(!emailOk(email)||!name||typeof b.password!=='string'||b.password.length<12||b.password.length>128||!b.privacy)fail(422,'Complete account details (password: minimum 12 characters)');const salt=randomBytes(16).toString('hex'),value=(await scrypt(b.password,salt,64)).toString('hex'),a={id:randomUUID(),email,name};try{await db.query('INSERT INTO re_accounts(id,email,name,password) VALUES($1,$2,$3,$4)',[a.id,email,name,salt+':'+value])}catch(e){if(e.code==='23505')fail(409,'Account exists; sign in');throw e}return send(201,await session(a))}
 if(req.method==='POST'&&path==='/login'){const b=await read(req),email=clean(b.email).toLowerCase();if(typeof b.password!=='string'||b.password.length>128)fail(401,'Invalid credentials');const {rows}=await db.query('SELECT id,email,name,password FROM re_accounts WHERE email=$1',[email]);const a=rows[0],parts=(a?.password||'00000000000000000000000000000000:'+('00'.repeat(64))).split(':'),v=await scrypt(b.password,parts[0],64);if(!a||!timingSafeEqual(v,Buffer.from(parts[1],'hex')))fail(401,'Invalid credentials');return send(200,await session(a))}
 if(req.method==='POST'&&path==='/logout'){await db.query('DELETE FROM re_sessions WHERE token=$1',[hash(authToken(req))]);return send(200,{ok:true})}
