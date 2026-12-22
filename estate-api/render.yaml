@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: sidighanem-estate
+    runtime: node
+    plan: free
+    region: frankfurt
+    branch: real-estate-launch
+    rootDir: estate-api
+    buildCommand: npm install --omit=dev && npm test
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeployTrigger: 'off'
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: sidighanem-real-estate-db
+          property: connectionString
+      - key: ESTATE_ADMIN_TOKEN
+        generateValue: true
