@@ -123,3 +123,5 @@ body:has(#sg-top){background:#f5f7f9;color:#142437;font-family:Arial,"Noto Sans 
 .portal-sectionbar p button:hover{color:#a83b23;text-decoration-color:currentColor}
 .portal-sectionbar p button:disabled{opacity:.55;cursor:default;text-decoration:none}
 @media(max-width:600px){.portal-sectionbar p{gap:0 10px}.portal-sectionbar p button{font-size:11px}.portal-sectionbar a{padding:5px 0}}
+
+@media(min-width:981px){#sg-top nav:has(.sg-dining-nav){gap:2px;flex-wrap:nowrap}#sg-top nav:has(.sg-dining-nav)>a,#sg-top nav:has(.sg-dining-nav)>.sg-business-menu>summary{padding-inline:clamp(6px,.65vw,12px);font-size:clamp(12px,1vw,14px);white-space:nowrap}}
