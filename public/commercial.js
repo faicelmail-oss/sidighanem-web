@@ -1,6 +1,7 @@
 (()=>{
 const $=id=>document.getElementById(id),form=$('brief'),type=$('kind'),review=$('review'),body=$('body'),t=JSON.parse($('words').textContent),u=JSON.parse($('extra').textContent);
-const contact=form.dataset.mode!=='project',endpoint='https://sidighanem-intake.onrender.com';
+const contact=form.dataset.mode!=='project',endpoint=contact?'https://sidighanem-intake.onrender.com':'https://sidighanem-estate.onrender.com',language=document.documentElement.lang;
+if(!contact&&!$('projectConsent')){const label=document.createElement('label'),box=document.createElement('input'),span=document.createElement('span');box.type='checkbox';box.id='projectConsent';box.required=true;label.className='sg-project-consent';span.textContent=({ar:'أوافق على معالجة معلوماتي لدراسة طلبي والرد عليه.',fr:'J’accepte le traitement de mes informations pour étudier ma demande et y répondre.',en:'I agree to the processing of my information to review and respond to my enquiry.'})[language]||'I agree to the processing of my enquiry.';label.append(box,span);form.insertBefore(label,form.querySelector('button'))}
 const kinds=JSON.parse($('kinds').textContent);
 function adapt(){
  const i=type.selectedIndex;
@@ -36,7 +37,7 @@ function display(){
  if(ready===false)notice.textContent=u[52];
 }
 async function check(){
- try{const r=await fetch(endpoint+'/health',{signal:AbortSignal.timeout(60000)});ready=r.ok&&(await r.json()).ready===true}catch{ready=false}
+ try{const r=await fetch(endpoint+'/health',{signal:AbortSignal.timeout(60000)});const h=await r.json();ready=r.ok&&h.ready===true&&(contact||h.intakeOpen===true)}catch{ready=false}
  display()
 }
 const val=id=>$(id)?.value.trim()||'';
@@ -55,14 +56,14 @@ form.onsubmit=e=>{
  const mail='mailto:contact@sidighanem.com?subject='+encodeURIComponent('Sidi Ghanem · '+form.dataset.topic+' · '+val('kind'))+'&body='+encodeURIComponent(body.value);
  $('emailDraft').href=mail.length<=1900?mail:'mailto:contact@sidighanem.com';
  $('long').hidden=mail.length<=1900;$('fallback').open=false;
- payload={Name:val('name'),Email:val('email'),Company:val('company'),Topic:(form.dataset.topic+' / '+val('kind')).slice(0,250),Message:[val('details'),...['quantity','frequency'].filter(id=>val(id)).map(id=>$(id).labels[0].querySelector('span').textContent+' — '+val(id)),list].filter(Boolean).join('\n\n'),Destination:val('location'),Budget:val('budget'),Currency:val('currency'),Timing:val('time'),Stage:val('stage'),webpage:val('webpage')};
+ payload={Name:val('name'),Email:val('email'),Company:val('company'),Topic:(form.dataset.topic+' / '+val('kind')).slice(0,250),Message:[val('details'),...['quantity','frequency'].filter(id=>val(id)).map(id=>$(id).labels[0].querySelector('span').textContent+' — '+val(id)),...[...form.querySelectorAll('[data-project-field]')].filter(el=>el.value.trim()).map(el=>el.labels[0].querySelector('span').textContent+' — '+el.value.trim()),list].filter(Boolean).join('\n\n'),Destination:val('location'),Budget:val('budget'),Currency:val('currency'),Timing:val('time'),Stage:val('stage'),webpage:val('webpage'),...(!contact?{Category:form.dataset.category||'general-project',Consent:$('projectConsent').checked,Phone:val('phone')}: {})};
  $('status').textContent='';show(false);display()
 };
 $('send').onclick=async()=>{
  if(!ready||!payload)return;
  $('send').disabled=$('edit').disabled=true;notice.textContent=u[49];
  try{
-  const res=await fetch(endpoint+'/request',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal:AbortSignal.timeout(70000)});
+  const res=await fetch(endpoint+(contact?'/request':'/commercial-request'),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal:AbortSignal.timeout(70000)});
   if(!res.ok||!(await res.json()).saved)throw Error();
   payload=null;$('fallback').hidden=true;notice.textContent=u[50];$('send').hidden=$('edit').hidden=true;$('title').textContent=u[50];notice.hidden=true;$('title').focus()
  }catch{$('fallback').open=true;notice.textContent=u[51];$('send').disabled=$('edit').disabled=false}
