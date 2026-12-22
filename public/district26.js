@@ -2,9 +2,9 @@
 (()=>{
 const $=s=>document.querySelector(s),lang=document.documentElement.lang;
 const [favorites,save,mapped,more,reset,none]={
- ar:['مفضلة هذا المتصفح','حفظ في هذا المتصفح','على الخريطة','عرض المزيد','مسح الفلاتر','لم تحفظ أي مؤسسة بعد. استخدم رمز الحفظ في بطاقة المؤسسة.'],
- fr:['Favoris sur ce navigateur','Enregistrer sur ce navigateur','Sur la carte','Voir plus','Réinitialiser','Aucun favori. Utilisez le marque-page sur une fiche pour la retrouver ici.'],
- en:['Saved in this browser','Save in this browser','On the map','Show more','Reset filters','No saved places yet. Use the bookmark on a business to save it here.']
+ ar:['المفضلة','حفظ في المفضلة','على الخريطة','عرض المزيد','مسح الفلاتر','لم تحفظ أي مؤسسة بعد. استخدم رمز الحفظ في بطاقة المؤسسة.'],
+ fr:['Mes favoris','Ajouter aux favoris','Sur la carte','Voir plus','Réinitialiser','Aucun favori. Utilisez le marque-page sur une fiche pour la retrouver ici.'],
+ en:['My favorites','Add to favorites','On the map','Show more','Reset filters','No saved places yet. Use the bookmark on a business to save it here.']
 }[lang];
 const q=$('#search'),category=$('#category'),frame=$('iframe'),empty=$('#desk-empty'),original=empty.textContent,sector=$('#desk-sector-link');
 const key=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[أإآ]/g,'ا').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
@@ -12,17 +12,17 @@ const mark='<svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor
 function button(host,label,fn,cls){
  const b=document.createElement('button');b.type='button';b.textContent=label;b.className=cls;b.onclick=fn;host.append(b);return b
 }
-let saved=new Set(),onlySaved=false,onlyMap=false,limit=12,signedIn=false;const API='https://sidighanem-estate.onrender.com',session=()=>sessionStorage.getItem('sg-estate-session')||'',accountWords={ar:['مفضلتي','حفظ في المفضلة','تُحفظ المفضلة في حسابك.','تعذر حفظ المفضلة، حاول مجدداً.'],fr:['Mes favoris','Ajouter aux favoris','Vos favoris sont enregistrés dans votre compte.','Impossible de modifier les favoris. Réessayez.'],en:['My favorites','Add to favorites','Favorites are saved to your account.','Unable to update favorites. Please try again.']}[lang];async function api(path,body){let h={Authorization:'Bearer '+session()};if(body!==undefined)h['Content-Type']='application/json';let r=await fetch(API+path,{method:body===undefined?'GET':'POST',headers:h,...(body===undefined?{}:{body:JSON.stringify(body)}),signal:AbortSignal.timeout(10000)});if(!r.ok){let e=new Error('Favorites unavailable');e.status=r.status;throw e}return r.json()}async function syncSaved(){if(!session()){signedIn=false;read();note.textContent=savedNote;filter();return}try{let data=await api('/community/mine');saved=new Set(data.favourites);signedIn=true;note.textContent=accountWords[2];filter()}catch(e){if(e.status===401){sessionStorage.removeItem('sg-estate-session');signedIn=false;read();filter()}else note.textContent=accountWords[3]}}
-function read(){try{saved=new Set(JSON.parse(localStorage.getItem('sg-save-v1')||'[]'))}catch{}}
+let saved=new Set(),onlySaved=false,onlyMap=false,limit=12,signedIn=false;const API='https://sidighanem-estate.onrender.com',session=()=>sessionStorage.getItem('sg-estate-session')||'',accountWords={ar:['مفضلتي','حفظ في المفضلة','تُحفظ المفضلة في حسابك.','تعذر حفظ المفضلة، حاول مجدداً.'],fr:['Mes favoris','Ajouter aux favoris','Vos favoris sont enregistrés dans votre compte.','Impossible de modifier les favoris. Réessayez.'],en:['My favorites','Add to favorites','Favorites are saved to your account.','Unable to update favorites. Please try again.']}[lang];async function api(path,body){let h={Authorization:'Bearer '+session()};if(body!==undefined)h['Content-Type']='application/json';let r=await fetch(API+path,{method:body===undefined?'GET':'POST',headers:h,...(body===undefined?{}:{body:JSON.stringify(body)}),signal:AbortSignal.timeout(10000)});if(!r.ok){let e=new Error('Favorites unavailable');e.status=r.status;throw e}return r.json()}async function syncSaved(){if(!session()){signedIn=false;read();note.textContent=savedNote;onlySaved=false;filter();return}try{let data=await api('/community/mine');saved=new Set(data.favourites);signedIn=true;note.textContent=accountWords[2];filter()}catch(e){if(e.status===401){sessionStorage.removeItem('sg-estate-session');signedIn=false;read();onlySaved=false;note.textContent=savedNote;filter()}else note.textContent=accountWords[3]}}
+function read(){saved=new Set()}
 read();
 const cards=[...document.querySelectorAll('.card')].map(c=>{
- const id=c.dataset.id,b=button(c,'',async()=>{if(session()){b.disabled=true;try{if(!signedIn){let d=await api('/community/mine');saved=new Set(d.favourites);signedIn=true}let next=!saved.has(id);await api('/community/save',{business:id,saved:next});next?saved.add(id):saved.delete(id);note.textContent=accountWords[2]}catch(e){note.textContent=accountWords[3]}finally{b.disabled=false;filter()}}else{saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('sg-save-v1',JSON.stringify([...saved]))}catch{}filter()}},'bookmark');b.innerHTML=mark;b.setAttribute('aria-label',save+' · '+c.querySelector('h3').textContent);
+ const id=c.dataset.id,b=button(c,'',async()=>{let name=c.querySelector('h3').textContent;if(!session()){promptSave(id,name,b);return}b.disabled=true;try{if(!signedIn){let d=await api('/community/mine');saved=new Set(d.favourites);signedIn=true}let next=!saved.has(id);await api('/community/save',{business:id,saved:next});next?saved.add(id):saved.delete(id);note.textContent=accountWords[2];window.dispatchEvent(new CustomEvent('sg-favorite-notice',{detail:{name,saved:next}}))}catch(e){if(e.status===401){sessionStorage.removeItem('sg-estate-session');signedIn=false;read();promptSave(id,name,b)}else note.textContent=accountWords[3]}finally{b.disabled=false;filter()}},'bookmark');b.innerHTML=mark;b.setAttribute('aria-label',save+' · '+c.querySelector('h3').textContent);
  return {c,id,b,pin:c.hasAttribute('data-pin'),text:key(c.dataset.search+' '+c.textContent)}
 });
 
 const blockIds=new Set(["scenes-de-lin","youssef-impressions","marrakech-fine-food","studio-lid","les-artisans-createurs","sketch-design","medflex-decoration","atelier-maloukti","acotec","li-zine-zine","primaconfort","artisanat-bladna-tissus","maison-ach","galerie-f","dar-cuisines","ar-chic","kim-garo","kasbah-design","maitre-cirier","pil-poele","kaviar-crossfit","design-and-co","le-matelas","mimosa-collection","visilium","elegance-kitchen","luna-sarah","teak-house","galerie-pop","chic-print","luminaires-art-deco","um-mami","lab-shop","galerie-des-tanneurs","bibi-home","hightech-events","nuit-et-confort","wagarzam-tiss","deluxe-design","natus","atelier-sana","oriental-legend","stella-h","made-in-diva","jocker-cuir","nour-bougie","planet-kitchen","les-dix-doigts","maroc-fournitures-info","elite-et-chic","trendy-interiors","vision-originale","pretty-linge","cr-alu","moroccan-touch","verre-et-fusion","maison-d-ete","cmt","editions-vetiver","arzen","angie","stean-art-floral","sissi-morocco","florence-teillet","w-home","kader-oudainia"]);
 
-const savedNote={en:'Bookmarks stay in this browser. You can include them in your project request without an account.',fr:'Vos favoris restent dans ce navigateur. Vous pouvez les joindre à votre demande sans créer de compte.',ar:'تبقى المفضلة في هذا المتصفح ويمكنك إرفاقها بطلبك دون إنشاء حساب.'}[lang];
+const savedNote={en:'Sign in to access your favorites on any device.',fr:'Connectez-vous pour retrouver vos favoris sur tous vos appareils.',ar:'سجّل الدخول للوصول إلى مفضلتك من أي جهاز.'}[lang];function promptSave(business,name,trigger,onSuccess){let e=new CustomEvent('sg-save-intent',{cancelable:true,detail:{business,name,trigger,onSuccess}});if(window.dispatchEvent(e)){let u={ar:'/compte/',fr:'/fr/compte/',en:'/en/account/'}[lang];location.assign(business?u+'?business='+encodeURIComponent(business)+'&action=save':u+'?view=saved')}}
 const note=document.createElement('p');note.className='bookmark-note';note.textContent=savedNote;
 $('.desk-tools').after(note);
 const chips=[...document.querySelectorAll('.sgcat')];
@@ -31,7 +31,7 @@ chips.forEach(a=>{
 
  a.onclick=e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();category.value=category.value===a.dataset.key?'':a.dataset.key;refresh()}
 });
-const tools=$('.desk-filter'),fav=button(tools,'',()=>{onlySaved=!onlySaved;refresh()},'filter');
+const tools=$('.desk-filter'),fav=button(tools,'',()=>{if(!session()){promptSave(null,'',fav,()=>{onlySaved=true;refresh()});return}onlySaved=!onlySaved;refresh()},'filter');
 const clear=button($('.desk-sectors h2'),reset,()=>{q.value=category.value=info.value='';onlySaved=onlyMap=false;refresh()},'reset');
 const moreBtn=button($('.desk-results'),more,()=>{limit+=12;filter()},'more');
 const undo=button($('.desk-results'),reset,()=>clear.click(),'more');
@@ -156,7 +156,7 @@ function filter(){
  chips.forEach(a=>a.classList.toggle('chosen',category.value===a.dataset.key));
  const current=chips.find(a=>a.classList.contains('chosen'));
  sector.hidden=!current;if(current)sector.href=current.href;
- fav.innerHTML=mark+(signedIn?accountWords[0]:favorites)+' ('+saved.size+')';fav.setAttribute('aria-pressed',onlySaved);
+ fav.innerHTML=mark+(signedIn?accountWords[0]+' ('+saved.size+')':favorites);fav.setAttribute('aria-pressed',onlySaved);
  $('#desk-clear').hidden=!q.value;clear.hidden=!(info.value||onlyMap||onlySaved||category.value||q.value);
  empty.hidden=undo.hidden=n>0;empty.textContent=onlySaved&&!saved.size?none:original;
  moreBtn.hidden=n<=limit;
