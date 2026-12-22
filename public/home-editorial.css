@@ -58,7 +58,7 @@ html[lang=ar] body.sg-portal:has(#sg-top){font-family:DistrictArabic,Tahoma,Aria
 .hpe-small-feature .hpe-copy h3{font-size:clamp(17px,1.5vw,21px)}
 .hpe-small-feature .hpe-copy p{font-size:14px}
 .hpe-specialist-links{display:grid;gap:10px 24px;grid-template-columns:repeat(2,minmax(0,1fr))}
-.hpe-specialist-links .hpe-text-link:last-child{grid-column:1/-1}
+.hpe-specialist-links .hpe-text-link:last-child{grid-column:auto}
 .hpe-projects{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.55fr);gap:30px 60px;padding:clamp(22px,3vw,42px) 0}
 .hpe-project-intro .hpe-label{font-size:13px;letter-spacing:.015em;font-weight:750;color:var(--hpe-accent);margin-bottom:11px}
 .hpe-project-intro h2{margin-bottom:12px}
