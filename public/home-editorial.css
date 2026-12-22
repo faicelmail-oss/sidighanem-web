@@ -234,3 +234,44 @@ html[lang=ar] .hpe-projects .hpe-project-intro h2,html[lang=ar] .hpe-projects .h
  .hpe-specialist-layout .hpe-copy h3{font-size:17px!important}
  .hpe-specialist-layout .hpe-copy p{font-size:13px}
 }
+
+/* The district's business index uses transparent technical line illustrations,
+   not stock photography. Existing copy, routes, and map are unchanged. */
+.hpe-service-icon{width:47px;height:47px;display:block;flex:none;color:#294a5b}
+.hpe-section.hpe-commercial{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 36px;
+}
+.hpe-commercial .hpe-heading{grid-column:1/-1}
+.hpe-commercial .hpe-feature-layout,.hpe-commercial .hpe-feature-aside,.hpe-commercial .hpe-tertiary{display:contents}
+.hpe-commercial .hpe-feature,.hpe-commercial .hpe-text-link,
+.hpe-specialist-layout .hpe-feature,.hpe-specialist-layout .hpe-text-link,
+.hpe-projects .hpe-project-link{
+  display:grid;grid-template-columns:52px minmax(0,1fr);align-content:start;align-items:start;
+  gap:17px;padding:24px 0 26px;border-top:1px solid #c8d0d5;
+}
+.hpe-commercial .hpe-copy,.hpe-specialist-layout .hpe-copy,.hpe-projects .hpe-project-link .hpe-copy{margin:0;padding:0}
+.hpe-commercial .hpe-copy h3,.hpe-specialist-layout .hpe-copy h3,.hpe-projects .hpe-project-link h3{
+  font-size:clamp(17px,1.35vw,22px);font-weight:730;letter-spacing:-.018em;line-height:1.28;margin:0 0 8px;
+}
+.hpe-commercial .hpe-copy p,.hpe-specialist-layout .hpe-copy p,.hpe-projects .hpe-project-link p{font-size:14px;line-height:1.57;margin:0}
+.hpe-specialists{background:#e8edf0}
+.hpe-specialist-layout{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 30px}
+.hpe-projects .hpe-project-links{gap:0 34px}
+.hpe-projects .hpe-project-link{border-color:#375062}
+.hpe-projects .hpe-service-icon{color:#d8e4ed}
+.hpe-projects .hpe-project-intro{margin-bottom:26px}
+.hpe-projects .hpe-more{margin-top:8px}
+.hpe-commercial .hpe-feature:hover .hpe-service-icon,.hpe-commercial .hpe-text-link:hover .hpe-service-icon,.hpe-specialist-layout a:hover .hpe-service-icon{color:var(--hpe-accent)}
+.hpe-projects .hpe-project-link:hover .hpe-service-icon{color:#e7ad88}
+html[lang=ar] .hpe-commercial .hpe-copy h3,html[lang=ar] .hpe-specialist-layout .hpe-copy h3,html[lang=ar] .hpe-projects .hpe-copy h3{letter-spacing:0}
+@media(max-width:900px){
+ .hpe-section.hpe-commercial,.hpe-specialist-layout,.hpe-projects .hpe-project-links{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:26px}
+}
+@media(max-width:540px){
+ .hpe-section.hpe-commercial,.hpe-specialist-layout,.hpe-projects .hpe-project-links{grid-template-columns:1fr;gap:0}
+ .hpe-commercial .hpe-heading{grid-column:auto}
+ .hpe-commercial .hpe-feature,.hpe-commercial .hpe-text-link,.hpe-specialist-layout .hpe-feature,.hpe-specialist-layout .hpe-text-link,.hpe-projects .hpe-project-link{
+   grid-template-columns:42px minmax(0,1fr);gap:14px;padding:19px 0;
+ }
+ .hpe-service-icon{width:39px;height:39px}
+}
