@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-22",
+  "venues": [
+    {
+      "id": "maison-sarayan",
+      "sources": [
+        "https://sidi-ghanem.com/maison-sarayan/",
+        "https://www.madein.city/marrakech/fr/places/maison-sarayan-s4hintnuuvaw0wwl6vrpifbk/"
+      ],
+      "status": "active",
+      "coordinates": [
+        -8.0432552,
+        31.6648582
+      ]
+    },
+    {
+      "id": "um-mami",
+      "sources": [
+        "https://www.ummami.org/accueil",
+        "https://www.visitmarrakech.com/fr/restaurants/um-mami-marrakech-hub-culinaire-experiences-gastronomiques-a-sidi-ghanem"
+      ],
+      "status": "active",
+      "coordinates": null
+    },
+    {
+      "id": "oriental-legend",
+      "sources": [
+        "https://oriental-legend.net/nos-boutiques",
+        "https://noma.ma/food/oriental-legend-sidi-ghanem"
+      ],
+      "status": "active",
+      "coordinates": [
+        -8.0482136,
+        31.6757484
+      ]
+    },
+    {
+      "id": "fiasom",
+      "sources": [
+        "https://www.linkedin.com/company/fiasom/",
+        "https://remembrew.com/cafes/fiasom-marrakech/"
+      ],
+      "status": "active",
+      "coordinates": null
+    },
+    {
+      "id": "gelato-art",
+      "sources": [
+        "https://latribunedemarrakech.com/gelato-art-litalie-au-coeur-de-marrakech/",
+        "https://morocco.worldplaces.me/review/99384966-gelato-art.html"
+      ],
+      "status": "active",
+      "coordinates": [
+        -8.04864,
+        31.67785
+      ]
+    },
+    {
+      "id": "comptoir-paysan",
+      "sources": [
+        "https://www.petitfute.com/v48159-marrakech/c650-produits-gourmands-vins/c1185-bio/1691496-comptoir-paysan.html",
+        "https://www.tripadvisor.fr/Restaurant_Review-g293734-d23187312-Reviews-Comptoir_Paysan-Marrakech_Marrakech_Safi.html"
+      ],
+      "status": "active",
+      "coordinates": [
+        -8.0427986,
+        31.66692
+      ]
+    },
+    {
+      "id": "la-cantina",
+      "sources": [
+        "https://sidi-ghanem.com/la-cantina/",
+        "https://traiteur-marrakech.com/coupe-des-gourmets-2025/"
+      ],
+      "status": "active",
+      "coordinates": null
+    },
+    {
+      "id": "mosaic-traiteur",
+      "sources": [
+        "https://mosaic-morocco.com/"
+      ],
+      "status": "active",
+      "coordinates": null
+    },
+    {
+      "id": "temps-des-saveurs",
+      "sources": [
+        "https://www.marrakechcode.com/traiteurs-marrakech/temps-des-saveurs/",
+        "https://www.telecontact.ma/liens/epicerie-fine-gros/marrakech.php"
+      ],
+      "status": "check",
+      "coordinates": null
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Bakkal Table",
+      "reason": "replaced by La Cantina; reported closed",
+      "source": "https://sidi-ghanem.com/category/restaurant/"
+    },
+    {
+      "name": "Chez Gaëlle",
+      "reason": "reported permanently closed in local place data"
+    },
+    {
+      "name": "Maison Driss",
+      "reason": "reported permanently closed",
+      "source": "https://fr.restaurantguru.com/Maison-Driss-Marrakech-Marrakesh"
+    },
+    {
+      "name": "Les Glaces de Marie",
+      "reason": "reported permanently closed",
+      "source": "https://fr.restaurantguru.com/Les-Glaces-de-Marie-Morocco"
+    },
+    {
+      "name": "Dar Chef Bearzatto",
+      "reason": "Chef Olivier Bearzatto operates La Cantina; distinct public location not established",
+      "source": "https://sidi-ghanem.com/restaurant-la-cantina-sidi-ghanem/"
+    }
+  ]
+}
