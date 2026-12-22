@@ -125,3 +125,19 @@ body:has(#sg-top){background:#f5f7f9;color:#142437;font-family:Arial,"Noto Sans 
 @media(max-width:600px){.portal-sectionbar p{gap:0 10px}.portal-sectionbar p button{font-size:11px}.portal-sectionbar a{padding:5px 0}}
 
 @media(min-width:981px){#sg-top nav:has(.sg-dining-nav){gap:2px;flex-wrap:nowrap}#sg-top nav:has(.sg-dining-nav)>a,#sg-top nav:has(.sg-dining-nav)>.sg-business-menu>summary{padding-inline:clamp(6px,.65vw,12px);font-size:clamp(12px,1vw,14px);white-space:nowrap}}
+
+/* Consistent editorial header; controls never inherit image sizing. */
+#sg-top .sg-account-menu{flex:0 0 auto;min-width:0;margin:0}
+#sg-top .sg-account-menu summary{display:flex;align-items:center;gap:6px;list-style:none;padding:7px 8px;min-height:40px;line-height:1.3;white-space:nowrap;cursor:pointer}
+#sg-top .sg-account-menu summary::-webkit-details-marker{display:none}
+#sg-top .sg-account-menu summary svg{display:block;width:19px;height:19px;max-width:19px;max-height:19px;flex:0 0 19px}
+#sg-top .sg-mobile-toggle svg{width:23px;height:23px;max-width:23px;max-height:23px}
+#sg-top .bar{min-height:72px}
+#sg-top .switch{gap:0}
+#sg-top .sgname{font-size:clamp(17px,1.55vw,22px)}
+#sg-top nav:has(.sg-dining-nav){gap:1px}
+#sg-base{background:#fff;color:#142437;border-top:2px solid #142437}
+#sg-base b:first-child{color:#142437}
+#sg-base p,#sg-base a{color:#41566b}
+#sg-base .bar>div:first-child>b:before{background-image:url(/sg-mark.svg)}
+@media(max-width:600px){#sg-top .sg-account-menu summary{padding:6px;min-height:38px}#sg-top .sg-account-menu summary .sg-account-text{display:none}}

@@ -113,3 +113,10 @@ html[lang=ar] :is(.commercial h1,.commercial h2,.commercial h3,.sg-commercial-in
  .sg-commercial-hub .cc-link span{font-size:14px}
  #sg-top nav a.cc-nav{display:inline-flex!important;justify-content:center;color:#fff;background:var(--cc-ink);padding-inline:10px}
 }
+
+.commercial .c-intro{grid-template-columns:1fr;gap:12px;padding:14px 0 20px;align-items:start;border-top:0;border-bottom:2px solid #142437}
+.commercial .c-intro h1{font-size:clamp(28px,3.1vw,43px);line-height:1.2;letter-spacing:-.02em}
+.commercial .c-intro p{font-size:16px;max-width:88ch;line-height:1.65;margin:0 0 12px}
+.commercial .c-entry{grid-template-columns:1fr;gap:0}
+.commercial .c-num{display:none}
+@media(max-width:600px){.commercial .c-intro h1{font-size:29px}.commercial .c-intro{padding:10px 0 16px}}

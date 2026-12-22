@@ -86,3 +86,39 @@ html[lang=ar] body.sg-portal:has(#sg-top){font-family:Tahoma,Arial,system-ui,san
 @media(max-width:380px){#sg-top nav{justify-content:center}#sg-top nav a{padding-inline:6px}#sg-top .sgname{font-size:16px}}
 
 .range .ranges{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;border-top:1px solid #c6d0d8;padding-top:16px}.range .ranges a{font-size:15px;line-height:1.55;font-weight:700;color:#9c361f;text-decoration:underline;text-underline-offset:4px;padding-block:5px}.range .ranges a:hover,.range .ranges a:focus-visible{color:#10283f}
+/* Compact document-style titles and open project index, not coloured banners. */
+body.sg-portal:has(#sg-top){background:#f8f9fa}
+.district-desk .desk-search{background:transparent;color:#142437;border:0;border-bottom:1px solid #c8d1d9;border-radius:0;padding:14px 0 18px;margin:12px 0 16px}
+.district-desk .desk-search #desk-title{color:#142437;font-size:clamp(28px,3vw,42px);letter-spacing:-.02em}
+.desk-search .desk-identity p{color:#546474}
+.desk-search .desk-identity p:before{background:#b64028}
+.desk-search .portal-lookup>div{border:1px solid #bac6d0;background:#fff}
+.desk-search .portal-lookup .desk-clear{background:transparent;color:#142437}
+.district-desk .sgp{background:transparent;color:#142437;border:0;border-block-start:2px solid #142437;border-block-end:1px solid #c8d1d9;padding:22px 0;margin-top:24px;border-radius:0;gap:20px;grid-template-columns:1fr}
+.district-desk .sgp small{color:#a63a23}
+.district-desk .sgp h2{color:#142437;font-size:clamp(23px,2.4vw,32px);line-height:1.3;margin:4px 0 8px}
+.district-desk .sgp p{color:#526372;margin:0}
+.district-desk .sgp nav{gap:0;border-top:1px solid #c8d1d9}
+.district-desk .sgp nav a,.district-desk .sgp nav a:first-child{display:grid;grid-template-columns:32px 1fr;column-gap:11px;align-items:start;background:none;color:#142437;border:0;border-bottom:1px solid #c8d1d9;border-radius:0;padding:15px 12px}
+.district-desk .sgp nav a:not(:nth-child(3n)){border-inline-end:1px solid #c8d1d9}
+.district-desk .sgp nav a svg{grid-row:span 2;color:#ad381f;margin:1px 0}
+.district-desk .sgp nav a b{font-size:16px}
+.district-desk .sgp nav a span{color:#526372;margin:4px 0 0}
+.district-desk .sgp nav a:hover,.district-desk .sgp nav a:focus-visible{background:#f0f3f5;color:#142437;outline-color:#ad381f}
+.district-desk .sgp .more-needs{border:0;padding:0;gap:8px 20px}
+.district-desk .sgp .more-needs a{color:#142437;text-decoration:underline;text-underline-offset:3px}
+.book .identity{background:transparent;color:#142437;border:0;border-bottom:2px solid #142437;padding:4px 0 20px;border-radius:0;gap:20px}
+.book .identity h1{font-size:clamp(27px,3vw,42px);line-height:1.2;letter-spacing:-.02em;margin:5px 0}
+.book .identity .sectorname{color:#526372;font-size:13px;font-weight:650;margin-bottom:6px}
+.book .identity .sectorname svg{width:18px;height:18px;color:#a83c25}
+.book .identity p{color:#536576;font-size:16px;margin-top:6px}
+.book .identity .firstaction a{background:#142437;color:white;border:1px solid #142437;padding:10px 16px;border-radius:2px}
+.book .identity .firstaction a:hover{background:#a83c25;color:#fff;border-color:#a83c25}
+.market .brief aside{background:transparent;color:#142437;border:0;border-top:2px solid #142437;padding:16px 0;border-radius:0}
+.market .brief aside small,.market .brief aside .sgpath a{color:#a83c25}
+.market .brief aside p,.market .brief aside a{color:#41566b}
+.market .brief aside .sgpath{border-color:#c8d1d9}
+@media(max-width:980px){.district-desk .sgp nav a:not(:nth-child(3n)){border-inline-end:0}.district-desk .sgp nav a:nth-child(odd){border-inline-end:1px solid #c8d1d9}.district-desk .desk-search{padding:12px 0}.book .identity{padding-bottom:16px}}
+@media(max-width:680px){.district-desk .sgp nav{grid-template-columns:1fr}.district-desk .sgp nav a:nth-child(odd){border-inline-end:0}.district-desk .sgp nav a{padding:12px 0}.district-desk .sgp{padding:16px 0}.book .identity h1{font-size:28px}.book .identity p{font-size:15px}}
+
+#sg-base{background:#fff;color:#142437;border-top:2px solid #142437}#sg-base b:first-child{color:#142437}#sg-base p,#sg-base a{color:#41566b}#sg-base .bar>div:first-child>b:before{background-image:url(/sg-mark.svg)}

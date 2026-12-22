@@ -22,3 +22,12 @@
 html[dir=rtl] .book h1{letter-spacing:normal;line-height:1.4}
 html[dir=rtl] .book .range>p{line-height:1.9}
 @media(max-width:760px){.book .identity{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}.identity .firstaction{max-width:100%;justify-self:start}.identity .firstaction a{padding:10px 16px}.book .company{display:flex;flex-direction:column;align-items:stretch}.book .company>div{display:contents}.book .profilemap{order:3;height:300px}.book .range li{gap:12px;padding-block:12px}.book .range>p{margin-top:14px}.book .crumb{flex-wrap:wrap;gap:7px}.book .box{overflow-wrap:anywhere}}
+.book .identity{background:transparent;overflow:visible;border-inline-start:0;border-bottom:2px solid #142437;padding:4px 0 20px}
+.book .identity .sectorname{color:#526372;font-size:13px;margin:0 0 5px}
+.book .identity .sectorname svg{width:18px;height:18px;color:#a83c25}
+.book .identity h1{font-size:clamp(28px,3vw,42px);font-weight:730;line-height:1.25;margin:6px 0;text-wrap:pretty}
+.book .identity p{color:#536576;font-size:16px}
+.book .identity .firstaction a{background:#142437;color:#fff;padding:10px 16px}
+.book .range li:before{content:"";width:6px;height:6px;background:#a83c25;flex:none}
+.book .range li{gap:10px}
+@media(max-width:760px){.book .identity{gap:12px;padding:4px 0 16px}.book .identity h1{font-size:28px}.book .identity p{font-size:15px}}
