@@ -31,3 +31,16 @@ html[dir=rtl] .book .range>p{line-height:1.9}
 .book .range li:before{content:"";width:6px;height:6px;background:#a83c25;flex:none}
 .book .range li{gap:10px}
 @media(max-width:760px){.book .identity{gap:12px;padding:4px 0 16px}.book .identity h1{font-size:28px}.book .identity p{font-size:15px}}
+
+.book .identity{background:#fff;border:0;border-radius:8px;box-shadow:0 1px 3px #1424370b;padding:18px 22px}
+.book .identity .sectorname{color:#a83c25;font-size:13px}
+.book .identity h1{font-size:clamp(28px,3vw,40px);margin:5px 0}
+.book .identity .firstaction a{border-radius:5px}
+.book .company .range>p{font-size:16px;line-height:1.65;margin:4px 0 14px;color:#41566b}
+.book .range ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:6px}
+.book .range li,.book .range li:last-child{border:0;background:#f2efe9;border-radius:4px;padding:9px 10px;gap:7px;font-size:14px}
+.book .range li:before{content:none}
+.book .range .ranges{border:0;padding-top:0;margin-top:14px}
+.book .box h2{padding:0 0 7px;border:0}
+.book .box dl>div{border:0;padding:5px 0}
+@media(max-width:760px){.book .identity{padding:15px;gap:12px}.book .identity h1{font-size:28px}.book .company .range>p{font-size:15px}.book .range li,.book .range li:last-child{padding:8px 10px}}
