@@ -12,15 +12,11 @@ const mark='<svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor
 function button(host,label,fn,cls){
  const b=document.createElement('button');b.type='button';b.textContent=label;b.className=cls;b.onclick=fn;host.append(b);return b
 }
-let saved=new Set(),onlySaved=false,onlyMap=false,limit=12;
+let saved=new Set(),onlySaved=false,onlyMap=false,limit=12,signedIn=false;const API='https://sidighanem-estate.onrender.com',session=()=>sessionStorage.getItem('sg-estate-session')||'',accountWords={ar:['مفضلتي','حفظ في المفضلة','تُحفظ المفضلة في حسابك.','تعذر حفظ المفضلة، حاول مجدداً.'],fr:['Mes favoris','Ajouter aux favoris','Vos favoris sont enregistrés dans votre compte.','Impossible de modifier les favoris. Réessayez.'],en:['My favorites','Add to favorites','Favorites are saved to your account.','Unable to update favorites. Please try again.']}[lang];async function api(path,body){let h={Authorization:'Bearer '+session()};if(body!==undefined)h['Content-Type']='application/json';let r=await fetch(API+path,{method:body===undefined?'GET':'POST',headers:h,...(body===undefined?{}:{body:JSON.stringify(body)}),signal:AbortSignal.timeout(10000)});if(!r.ok){let e=new Error('Favorites unavailable');e.status=r.status;throw e}return r.json()}async function syncSaved(){if(!session()){signedIn=false;read();note.textContent=savedNote;filter();return}try{let data=await api('/community/mine');saved=new Set(data.favourites);signedIn=true;note.textContent=accountWords[2];filter()}catch(e){if(e.status===401){sessionStorage.removeItem('sg-estate-session');signedIn=false;read();filter()}else note.textContent=accountWords[3]}}
 function read(){try{saved=new Set(JSON.parse(localStorage.getItem('sg-save-v1')||'[]'))}catch{}}
 read();
 const cards=[...document.querySelectorAll('.card')].map(c=>{
- const id=c.dataset.id,b=button(c,'',()=>{
- saved.has(id)?saved.delete(id):saved.add(id);
- try{localStorage.setItem('sg-save-v1',JSON.stringify([...saved]))}catch{}
- filter()
- },'bookmark');b.innerHTML=mark;b.setAttribute('aria-label',save+' · '+c.querySelector('h3').textContent);
+ const id=c.dataset.id,b=button(c,'',async()=>{if(session()){b.disabled=true;try{if(!signedIn){let d=await api('/community/mine');saved=new Set(d.favourites);signedIn=true}let next=!saved.has(id);await api('/community/save',{business:id,saved:next});next?saved.add(id):saved.delete(id);note.textContent=accountWords[2]}catch(e){note.textContent=accountWords[3]}finally{b.disabled=false;filter()}}else{saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('sg-save-v1',JSON.stringify([...saved]))}catch{}filter()}},'bookmark');b.innerHTML=mark;b.setAttribute('aria-label',save+' · '+c.querySelector('h3').textContent);
  return {c,id,b,pin:c.hasAttribute('data-pin'),text:key(c.dataset.search+' '+c.textContent)}
 });
 
@@ -152,7 +148,7 @@ function filter(){
  const terms=key(q.value).split(' '),ids=[];
  let n=0;
  for(const {c,b,id,pin,text,record} of cards){
- b.setAttribute('aria-pressed',saved.has(id));b.title=savedNote;b.setAttribute('aria-label',(saved.has(id)?({ar:'إزالة من المفضلة',fr:'Retirer des favoris',en:'Remove bookmark'})[lang]:save)+' · '+c.querySelector('h3').textContent);
+ b.setAttribute('aria-pressed',saved.has(id));b.title=signedIn?accountWords[2]:savedNote;b.setAttribute('aria-label',(saved.has(id)?({ar:'إزالة من المفضلة',fr:'Retirer des favoris',en:'Remove bookmark'})[lang]:(signedIn?accountWords[1]:save))+' · '+c.querySelector('h3').textContent);
  const show=(!info.value||record?.[info.value])&&(!category.value||category.value===c.dataset.cat)&&(!onlySaved||saved.has(id))&&(!onlyMap||pin)&&terms.every(x=>text.includes(x));
  c.hidden=!show||++n>limit;
  if(show)ids.push(id)
@@ -160,7 +156,7 @@ function filter(){
  chips.forEach(a=>a.classList.toggle('chosen',category.value===a.dataset.key));
  const current=chips.find(a=>a.classList.contains('chosen'));
  sector.hidden=!current;if(current)sector.href=current.href;
- fav.innerHTML=mark+favorites+' ('+saved.size+')';fav.setAttribute('aria-pressed',onlySaved);
+ fav.innerHTML=mark+(signedIn?accountWords[0]:favorites)+' ('+saved.size+')';fav.setAttribute('aria-pressed',onlySaved);
  $('#desk-clear').hidden=!q.value;clear.hidden=!(info.value||onlyMap||onlySaved||category.value||q.value);
  empty.hidden=undo.hidden=n>0;empty.textContent=onlySaved&&!saved.size?none:original;
  moreBtn.hidden=n<=limit;
@@ -171,7 +167,7 @@ function refresh(){limit=12;filter()}
 q.oninput=category.onchange=refresh;
 $('#desk-clear').onclick=()=>{q.value='';refresh();q.focus()};
 $('.portal-lookup').onsubmit=e=>{e.preventDefault();$('#register-title').focus({preventScroll:true});$('#annuaire').scrollIntoView()};
-window.addEventListener('storage',()=>{read();filter()});
+window.addEventListener('storage',()=>{if(!session()){read();filter()}});window.addEventListener('sg-account-change',syncSaved);window.addEventListener('pageshow',syncSaved);
 window.addEventListener('message',e=>{if(e.origin===location.origin&&e.source===frame.contentWindow&&e.data==='district-ready')filter()});
-filter()
+filter();if(session())syncSaved()
 })();
