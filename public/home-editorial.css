@@ -136,3 +136,62 @@ html[lang=ar] body.sg-portal:has(#sg-top){font-family:DistrictArabic,Tahoma,Aria
 }
 @media(max-width:355px){.hpe-project-links,.hpe-specialist-pair{grid-template-columns:1fr}.hpe-side{gap:12px}.hpe-specialists{padding-inline:13px}}
 @media(prefers-reduced-motion:reduce){.hpe-section *{transition:none!important}}
+
+/* Projects: an image-led editorial panel distinct from the commercial indexes above. */
+.hpe-section.hpe-projects{
+  display:block;background:#112a3c;color:#fff;padding:clamp(28px,4vw,58px);
+  margin-block:clamp(48px,6.6vw,92px);border-radius:4px;
+}
+.hpe-projects .hpe-project-intro{
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);
+  gap:20px 52px;align-items:end;margin-bottom:clamp(25px,3vw,42px);
+}
+.hpe-projects .hpe-project-intro .hpe-label{
+  color:#e7ad88;margin:0 0 10px;font-size:13px;font-weight:650;letter-spacing:0;
+}
+.hpe-projects .hpe-project-intro h2{
+  color:#fff;font-size:clamp(29px,3.8vw,48px);letter-spacing:-.032em;
+  line-height:1.13;margin:0;text-wrap:balance;
+}
+.hpe-projects .hpe-project-summary{
+  display:flex;flex-direction:column;align-items:flex-start;gap:14px;
+}
+.hpe-projects .hpe-project-summary p{
+  margin:0;color:#d9e3eb;font-size:15px;line-height:1.6;max-width:48ch;
+}
+.hpe-projects .hpe-primary{
+  color:#112a3c;background:#fff;margin:0;border-radius:3px;min-height:44px;
+  padding:10px 20px;box-shadow:none;
+}
+.hpe-projects .hpe-primary:hover{background:#e7ad88;color:#112a3c}
+.hpe-projects .hpe-project-links{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 24px}
+.hpe-projects .hpe-project-link{color:#fff;display:block;position:relative}
+.hpe-projects .hpe-project-photo{aspect-ratio:5/3;object-fit:cover;width:100%;height:auto;display:block;border-radius:2px;background:#233e51;transition:filter .2s ease}
+.hpe-projects .hpe-project-link .hpe-copy{padding:13px 0 0}
+.hpe-projects .hpe-project-link h3{
+  color:#fff;font-size:clamp(17px,1.45vw,22px);font-weight:730;line-height:1.28;margin:0 0 5px;
+  text-wrap:pretty;letter-spacing:-.014em;
+}
+.hpe-projects .hpe-project-link p{color:#c3d2df;font-size:14px;line-height:1.5;margin:0}
+.hpe-projects .hpe-project-link:hover h3{color:#e7ad88}
+.hpe-projects .hpe-project-link:hover .hpe-project-photo{filter:brightness(1.09)}
+.hpe-projects .hpe-project-link:focus-visible,.hpe-projects .hpe-primary:focus-visible,.hpe-projects .hpe-more a:focus-visible{outline:2px solid #e7ad88;outline-offset:5px}
+.hpe-projects .hpe-more{border-top:1px solid #375062;margin-top:30px;padding:20px 0 0;gap:12px 24px}
+.hpe-projects .hpe-more a{color:#d9e3eb;text-decoration:none}
+.hpe-projects .hpe-more a:hover{color:#fff;text-decoration:underline}
+html[lang=ar] .hpe-projects .hpe-project-intro h2,html[lang=ar] .hpe-projects .hpe-project-link h3{letter-spacing:0}
+@media(max-width:900px){
+  .hpe-projects .hpe-project-intro{grid-template-columns:1fr;gap:15px}
+  .hpe-projects .hpe-project-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px}
+}
+@media(max-width:520px){
+  .hpe-section.hpe-projects{padding:26px 18px}
+  .hpe-projects .hpe-project-intro{margin-bottom:26px}
+  .hpe-projects .hpe-project-links{grid-template-columns:1fr;gap:0}
+  .hpe-projects .hpe-project-link{display:grid;grid-template-columns:minmax(94px,.7fr) minmax(0,1.25fr);align-items:center;gap:14px;padding:14px 0;border-top:1px solid #375062}
+  .hpe-projects .hpe-project-link .hpe-copy{padding:0}
+  .hpe-projects .hpe-project-photo{aspect-ratio:5/4}
+  .hpe-projects .hpe-project-link h3{font-size:17px}
+  .hpe-projects .hpe-project-link p{font-size:13px}
+  .hpe-projects .hpe-more{margin-top:16px;justify-content:flex-start;font-size:13px}
+}
