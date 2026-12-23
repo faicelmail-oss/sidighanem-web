@@ -298,15 +298,6 @@
       "officialHours": false,
       "requiresOpeningConfirmation": true
     },
-    "la-maison-du-pain": {
-      "urls": [
-        "https://mapcarta.com/fr/N4258561755",
-        "https://mapcarta.com/fr/N3269553483"
-      ],
-      "hours": null,
-      "officialHours": false,
-      "requiresOpeningConfirmation": true
-    },
     "sidi": {
       "urls": [
         "https://www.tripadvisor.com/Restaurant_Review-g293734-d10021868-Reviews-Sidi-Marrakech_Marrakech_Safi.html",

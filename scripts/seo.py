@@ -44,7 +44,7 @@ advice={
 'beauty':['للطلبات المهنية، اطلب قائمة المكونات وأحجام العبوات والحد الأدنى للطلب.','Pour un achat professionnel, demandez la composition, les formats et les quantités minimales.','For wholesale enquiries, ask about ingredients, packaging sizes and minimum quantities.'],
 'services':['تحقق من الوثائق المطلوبة وإمكانية إنجاز الخدمة عن بعد.','Renseignez-vous sur les documents à fournir et les démarches possibles à distance.','Check which documents you need and whether the service is available remotely.'],
 'other':['تأكد من طبيعة النشاط والعنوان الدقيق قبل التنقل.','Confirmez l’activité et l’adresse exacte avant votre déplacement.','Confirm the business activity and exact address before travelling.']}
-special={'marrakech-sidi-ghanem':'PostOffice','le-zinc':'Restaurant','iki-restaurant':'Restaurant','le-pavillon-jit':'Restaurant','rpm-garage':'AutoRepair','la-maison-du-pain':'Bakery','oriental-legend':'IceCreamShop','attijariwafa-bank':'BankOrCreditUnion','bank-of-africa':'BankOrCreditUnion','kaviar-crossfit':'ExerciseGym','gueliz-pneus':'TireShop'}
+special={'marrakech-sidi-ghanem':'PostOffice','le-zinc':'Restaurant','iki-restaurant':'Restaurant','le-pavillon-jit':'Restaurant','rpm-garage':'AutoRepair','oriental-legend':'IceCreamShop','attijariwafa-bank':'BankOrCreditUnion','bank-of-africa':'BankOrCreditUnion','kaviar-crossfit':'ExerciseGym','gueliz-pneus':'TireShop'}
 def schema_business(r,body,label,about):
  slug=r['id']
  typ=special.get(slug,{'art':'ArtGallery','auto':'AutomotiveBusiness'}.get(r['category'],'LocalBusiness'))
