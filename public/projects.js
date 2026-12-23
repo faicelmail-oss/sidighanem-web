@@ -1,6 +1,6 @@
 (()=>{
 const $=id=>document.getElementById(id),form=$('brief'),type=$('kind'),review=$('review'),body=$('body'),t=JSON.parse($('words').textContent),u=JSON.parse($('extra').textContent);
-const contact=form.dataset.mode!=='project',endpoint='https://sidighanem-intake.onrender.com';
+const contact=form.dataset.mode!=='project',endpoint='https://sidighanem-estate.onrender.com';
 const kinds=JSON.parse($('kinds').textContent);
 function adapt(){
  const i=type.selectedIndex;
@@ -35,7 +35,7 @@ function display(){
  $('fallback').open=ready!==true;
 }
 async function check(){
- try{const r=await fetch(endpoint+'/health',{signal:AbortSignal.timeout(60000)});ready=r.ok&&(await r.json()).ready===true}catch{ready=false}
+ try{const r=await fetch(endpoint+'/health',{signal:AbortSignal.timeout(60000)});const h=await r.json();ready=r.ok&&h.ready===true&&h.intakeOpen===true&&h.emailReady===true}catch{ready=false}
  display()
 }
 const val=id=>$(id)?.value.trim()||'';
@@ -54,14 +54,14 @@ form.onsubmit=e=>{
  const mail='mailto:contact@sidighanem.com?subject='+encodeURIComponent('Sidi Ghanem · '+val('kind'))+'&body='+encodeURIComponent(body.value);
  $('emailDraft').href=mail.length<=1900?mail:'mailto:contact@sidighanem.com';
  $('long').hidden=mail.length<=1900;$('fallback').open=false;
- payload={Name:val('name'),Email:val('email'),Company:val('company'),Topic:val('kind'),Message:[val('details'),...['area','supplierCity'].filter(id=>val(id)).map(id=>$(id).labels[0].querySelector('span').textContent+' — '+val(id)),list].filter(Boolean).join('\n\n'),Destination:val('location'),Budget:val('budget'),Currency:val('currency'),Timing:val('time'),Stage:val('stage'),webpage:val('webpage')};
+ payload={FormType:form.dataset.mode,Name:val('name'),Email:val('email'),Company:val('company'),Topic:val('kind'),Message:[val('details'),...['area','supplierCity'].filter(id=>val(id)).map(id=>$(id).labels[0].querySelector('span').textContent+' — '+val(id)),list].filter(Boolean).join('\n\n'),Destination:val('location'),Budget:val('budget'),Currency:val('currency'),Timing:val('time'),Stage:val('stage'),webpage:val('webpage')};
  $('status').textContent='';show(false);display()
 };
 $('send').onclick=async()=>{
  if(!ready||!payload)return;
  $('send').disabled=$('edit').disabled=true;notice.textContent=u[49];
  try{
-  const res=await fetch(endpoint+'/request',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal:AbortSignal.timeout(70000)});
+  const res=await fetch(endpoint+'/contact-request',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal:AbortSignal.timeout(70000)});
   if(!res.ok||!(await res.json()).saved)throw Error();
   payload=null;$('fallback').hidden=true;notice.textContent=u[50];$('send').hidden=$('edit').hidden=true;$('title').textContent=u[50];notice.hidden=true;$('title').focus()
  }catch{$('fallback').open=true;notice.textContent=u[51];$('send').disabled=$('edit').disabled=false}
