@@ -3,7 +3,7 @@ import {randomBytes,randomUUID,scrypt as sc,timingSafeEqual,createHash} from 'no
 import {promisify} from 'node:util';
 import pg from 'pg';
 import sharp from 'sharp';
-import {mailConfigured,sendNotification} from './mail.mjs';
+import {mailConfigured,sendNotification,sendVerification} from './mail.mjs';
 const scrypt=promisify(sc), allowed=new Set(['https://sidighanem.com','https://www.sidighanem.com','https://sidighanem.onrender.com']);
 const db=new pg.Pool({connectionString:process.env.DATABASE_URL,max:5});
 const kinds=new Set(['factory','warehouse','workshop','showroom','commercial','office','industrial-land','land','investment','apartment','villa','house','riad','other']);
@@ -21,6 +21,10 @@ CREATE TABLE IF NOT EXISTS re_items(id uuid PRIMARY KEY,account uuid REFERENCES 
 CREATE TABLE IF NOT EXISTS re_photos(id uuid PRIMARY KEY,item uuid REFERENCES re_items(id) ON DELETE CASCADE,image bytea NOT NULL,position integer NOT NULL);
 CREATE INDEX IF NOT EXISTS re_items_status ON re_items(status,kind);
 ALTER TABLE re_accounts ADD COLUMN IF NOT EXISTS role text NOT NULL DEFAULT 'individual';
+ALTER TABLE re_accounts ADD COLUMN IF NOT EXISTS email_verified_at timestamptz;
+CREATE TABLE IF NOT EXISTS re_email_verifications(email text PRIMARY KEY, token_hash text NOT NULL UNIQUE, name text NOT NULL, role text NOT NULL, expires timestamptz NOT NULL,last_sent timestamptz NOT NULL,day_start date NOT NULL,sends int NOT NULL);
+CREATE INDEX IF NOT EXISTS re_email_verifications_expiry ON re_email_verifications(expires);
+DELETE FROM re_email_verifications WHERE expires < now()-interval '7 days';
 CREATE TABLE IF NOT EXISTS re_favourites(account uuid REFERENCES re_accounts(id) ON DELETE CASCADE,business text NOT NULL,created timestamptz DEFAULT now(),PRIMARY KEY(account,business));
 CREATE UNIQUE INDEX IF NOT EXISTS re_verified_business_unique ON re_items(category) WHERE kind='business-claim' AND status='published';
 CREATE TABLE IF NOT EXISTS re_mail_outbox(item uuid PRIMARY KEY REFERENCES re_items(id) ON DELETE CASCADE,sent_at timestamptz,attempts int NOT NULL DEFAULT 0,next_attempt timestamptz NOT NULL DEFAULT now());
@@ -48,7 +52,17 @@ setInterval(drain,60000).unref();
 async function read(req){let bytes=0,parts=[];for await(const b of req){bytes+=b.length;if(bytes>12_000_000)throw Object.assign(Error('Payload too large'),{status:413});parts.push(b)}let result;try{result=JSON.parse(Buffer.concat(parts).toString())}catch{throw Object.assign(Error('Invalid JSON'),{status:400})}if(!result||Array.isArray(result)||typeof result!=='object')throw Object.assign(Error('Invalid input'),{status:400});return result}
 function fail(status,msg){throw Object.assign(Error(msg),{status})}
 function authToken(req){return (req.headers.authorization||'').replace(/^Bearer /,'')}
-async function account(req){const token=authToken(req);if(!/^[a-f0-9]{64}$/.test(token))fail(401,'Sign in required');const {rows}=await db.query('SELECT a.id,a.email,a.name,a.role FROM re_sessions s JOIN re_accounts a ON a.id=s.account WHERE s.token=$1 AND s.expires>now()',[hash(token)]);if(!rows.length)fail(401,'Sign in required');return rows[0]}
+function validVerificationEmail(email){return email.length<=254&&/^[a-z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-z0-9-]+(?:\.[a-z0-9-]+)+$/i.test(email)}
+async function issueVerification(email,name,role,lang){
+ if(!mailConfigured())fail(503,'Verification email unavailable; try later');
+ const token=randomBytes(32).toString('hex'),client=await db.connect();
+ try{await client.query('BEGIN');await client.query('SELECT pg_advisory_xact_lock(58392043)');
+ const {rows}=await client.query("SELECT COALESCE(sum(sends),0)::int AS total FROM re_email_verifications WHERE day_start=CURRENT_DATE");if(rows[0].total>=100)fail(429,'Verification limit reached; try later');
+ const r=await client.query(`INSERT INTO re_email_verifications(email,token_hash,name,role,expires,last_sent,day_start,sends) VALUES($1,$2,$3,$4,now()+interval '30 minutes',now(),CURRENT_DATE,1) ON CONFLICT(email) DO UPDATE SET token_hash=EXCLUDED.token_hash,name=EXCLUDED.name,role=EXCLUDED.role,expires=EXCLUDED.expires,last_sent=now(),day_start=CURRENT_DATE,sends=CASE WHEN re_email_verifications.day_start=CURRENT_DATE THEN re_email_verifications.sends+1 ELSE 1 END WHERE re_email_verifications.last_sent<now()-interval '2 minutes' AND (re_email_verifications.day_start<>CURRENT_DATE OR re_email_verifications.sends<3) RETURNING email`,[email,hash(token),name,role]);if(!r.rowCount)fail(429,'Please wait before requesting another verification email');await client.query('COMMIT');
+ }catch(e){await client.query('ROLLBACK');throw e}finally{client.release()}
+ try{await sendVerification(email,token,lang);console.info('Account verification email accepted')}catch{console.error('Account verification email failed');fail(503,'Verification email unavailable; try again in a few minutes')}
+}
+async function account(req){const token=authToken(req);if(!/^[a-f0-9]{64}$/.test(token))fail(401,'Sign in required');const {rows}=await db.query('SELECT a.id,a.email,a.name,a.role FROM re_sessions s JOIN re_accounts a ON a.id=s.account WHERE s.token=$1 AND s.expires>now() AND a.email_verified_at IS NOT NULL',[hash(token)]);if(!rows.length)fail(401,'Sign in required');return rows[0]}
 async function session(a){const token=randomBytes(32).toString('hex');await db.query("INSERT INTO re_sessions VALUES($1,$2,now()+interval '7 days')",[hash(token),a.id]);return {token,name:a.name,email:a.email}}
 function admin(req){let actual=authToken(req),expected=process.env.ESTATE_ADMIN_TOKEN||'';if(!expected||actual.length!==expected.length||!timingSafeEqual(Buffer.from(actual),Buffer.from(expected)))fail(401,'Unauthorized')}
 function dataValidation(body,kind){const category=clean(body.category),operation=clean(body.operation);if(!kinds.has(category)||!types.has(operation))fail(422,'Choose transaction and property type');const data={};for(const k of ['location','surface','surfaceMax','price','priceMax','priceMode','title','description','contact','phone','role','availability','currency','conditions','funding','timing','locale'])data[k]=clean(body[k],k==='description'?4000:250);if(!data.location||!data.phone||!data.contact)fail(422,'Location and contact required');if(!body.privacy||body.consentVersion!=='2026-12-22')fail(422,'Consent required');if(kind==='listing'&&(!body.rights||!body.authority||!body.partnership||!data.title||!data.description||!data.surface||!data.role))fail(422,'Listing details and declarations required');if(kind==='request'&&!data.description)fail(422,'Describe your requirements');for(const k of ['surface','surfaceMax','price','priceMax'])if(data[k]&&(!/^\d+(\.\d{1,2})?$/.test(data[k])||Number(data[k])<=0))fail(422,'Invalid amount');if(data.priceMode==='public'&&!data.price)fail(422,'Price required');if(!['public','private','negotiable',''].includes(data.priceMode))fail(422,'Invalid price visibility');data.currency=['MAD','EUR','USD'].includes(data.currency)?data.currency:'MAD';data.details={};if(body.details&&typeof body.details==='object'&&!Array.isArray(body.details))for(const [k,v] of Object.entries(body.details).slice(0,40)){if(/^[a-zA-Z0-9_-]{1,50}$/.test(k))data.details[k]=clean(v,500)}data.consent={privacy:true,rights:!!body.rights,authority:!!body.authority,partnership:!!body.partnership,version:body.consentVersion,at:new Date().toISOString()};return {category,operation,data}}
@@ -79,8 +93,32 @@ if(!emailOk(email)||!name||!message||!destination||!topic)fail(422,'Complete you
 const data={title:topic,name,email,description:message,company:clean(b.Company,160),phone:clean(b.Phone,80),destination,budget:clean(b.Budget,80),currency:clean(b.Currency,10),timing:clean(b.Timing,120),stage:clean(b.Stage,120),consent:{privacy:true,version:'2026-12-22',at:new Date().toISOString()}};
 const id=randomUUID();await db.query("INSERT INTO re_items(id,account,kind,operation,category,data) VALUES($1,NULL,'commercial','enquiry',$2,$3)",[id,category,data]);await notify(id);return send(201,{saved:true,id});
 }
-if(req.method==='POST'&&path==='/register'){const b=await read(req),email=clean(b.email).toLowerCase(),name=clean(b.name);if(!emailOk(email)||!name||typeof b.password!=='string'||b.password.length<12||b.password.length>128||!b.privacy)fail(422,'Complete account details (password: minimum 12 characters)');const role=memberRoles.has(b.role)?b.role:'individual',salt=randomBytes(16).toString('hex'),value=(await scrypt(b.password,salt,64)).toString('hex'),a={id:randomUUID(),email,name};try{await db.query('INSERT INTO re_accounts(id,email,name,password,role) VALUES($1,$2,$3,$4,$5)',[a.id,email,name,salt+':'+value,role])}catch(e){if(e.code==='23505')fail(409,'Account exists; sign in');throw e}return send(201,await session(a))}
-if(req.method==='POST'&&path==='/login'){const b=await read(req),email=clean(b.email).toLowerCase();if(typeof b.password!=='string'||b.password.length>128)fail(401,'Invalid credentials');const {rows}=await db.query('SELECT id,email,name,password FROM re_accounts WHERE email=$1',[email]);const a=rows[0],parts=(a?.password||'00000000000000000000000000000000:'+('00'.repeat(64))).split(':'),v=await scrypt(b.password,parts[0],64);if(!a||!timingSafeEqual(v,Buffer.from(parts[1],'hex')))fail(401,'Invalid credentials');return send(200,await session(a))}
+if(req.method==='POST'&&path==='/register'){
+ const b=await read(req),email=clean(b.email,254).toLowerCase(),name=clean(b.name,120),role=memberRoles.has(b.role)?b.role:'individual';
+ if(!validVerificationEmail(email)||!name||b.privacy!==true&&b.privacy!=='on')fail(422,'Complete account details');
+ const {rows}=await db.query('SELECT email_verified_at FROM re_accounts WHERE email=$1',[email]);
+ // Never replace a verified account or disclose whether the address is registered.
+ if(!rows[0]?.email_verified_at)await issueVerification(email,name,role,b.lang);
+ return send(202,{verificationRequired:true});
+}
+if(req.method==='POST'&&path==='/login'){
+ const b=await read(req),email=clean(b.email,254).toLowerCase();if(typeof b.password!=='string'||b.password.length>128)fail(401,'Invalid credentials');
+ const {rows}=await db.query('SELECT id,email,name,password,role,email_verified_at FROM re_accounts WHERE email=$1',[email]),a=rows[0],parts=(a?.password||'00000000000000000000000000000000:'+('00'.repeat(64))).split(':'),v=await scrypt(b.password,parts[0],64);
+ if(!a||!timingSafeEqual(v,Buffer.from(parts[1],'hex')))fail(401,'Invalid credentials');
+ if(!a.email_verified_at){await issueVerification(a.email,a.name,a.role,b.lang);return send(202,{verificationRequired:true})}
+ return send(200,await session(a))
+}
+if(req.method==='POST'&&path==='/verify-email'){
+ const b=await read(req),code=clean(b.token,64),password=b.password,name=clean(b.name,120);if(!/^[a-f0-9]{64}$/.test(code)||typeof password!=='string'||password.length<12||password.length>128||!name)fail(422,'Complete your details and choose a password of at least 12 characters');
+ const salt=randomBytes(16).toString('hex'),value=(await scrypt(password,salt,64)).toString('hex'),client=await db.connect();let a;
+ try{await client.query('BEGIN');const {rows}=await client.query('UPDATE re_email_verifications SET expires=now() WHERE token_hash=$1 AND expires>now() RETURNING email,name,role',[hash(code)]);if(!rows.length)fail(400,'Verification link is invalid or expired');const pending=rows[0];
+ const existing=await client.query('SELECT id,email,name,email_verified_at FROM re_accounts WHERE email=$1 FOR UPDATE',[pending.email]);
+ if(existing.rows[0]?.email_verified_at)fail(409,'Account already verified; please sign in');
+ if(existing.rows.length){a=existing.rows[0];await client.query('UPDATE re_accounts SET name=$2,password=$3,email_verified_at=now() WHERE id=$1',[a.id,name,salt+':'+value]);await client.query('DELETE FROM re_sessions WHERE account=$1',[a.id]);a.name=name}
+ else{a={id:randomUUID(),email:pending.email,name};await client.query('INSERT INTO re_accounts(id,email,name,password,role,email_verified_at) VALUES($1,$2,$3,$4,$5,now())',[a.id,a.email,a.name,salt+':'+value,pending.role])}
+ await client.query('COMMIT')}catch(e){await client.query('ROLLBACK');throw e}finally{client.release()}
+ return send(200,{verified:true})
+}
 if(req.method==='POST'&&path==='/logout'){await db.query('DELETE FROM re_sessions WHERE token=$1',[hash(authToken(req))]);return send(200,{ok:true})}
 
 if(req.method==='GET'&&path==='/community/public'){

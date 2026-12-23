@@ -29,10 +29,8 @@ export function formatNotification(row){
  body.push('','Manage the submission: https://sidighanem.com/estate-admin/');
  return {fromAddress:inbox,toAddress:inbox,subject:'Sidi Ghanem · '+type+' · '+title+' ['+String(row.id).slice(0,8)+']',content:body.join('\n'),mailFormat:'plaintext',encoding:'UTF-8'};
 }
-export async function sendNotification(row){
+async function sendMail(message){
  if(!mailConfigured())throw Error('Email not configured');
- const message=formatNotification(row);
- // Recipient is deliberately fixed to the owner; never permit a public form to specify recipients or sender.
  let response;
  for(let retry=0;retry<2;retry++){
   response=await fetch('https://mail.zoho.eu/api/accounts/'+encodeURIComponent(config().account)+'/messages',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Zoho-oauthtoken '+await token()},body:JSON.stringify(message),signal:AbortSignal.timeout(20000)});
@@ -41,4 +39,17 @@ export async function sendNotification(row){
  const result=await response.json();
  if(!response.ok||(result.status&&Number(result.status.code)!==200))throw Error('Zoho send failed ('+response.status+')');
  return true;
+}
+
+export async function sendNotification(row){return sendMail(formatNotification(row))}
+export async function sendVerification(email,code,lang){
+ if(!/^[a-z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-z0-9-]+(?:\.[a-z0-9-]+)+$/i.test(email))throw Error('Invalid email');
+ if(!/^[a-f0-9]{64}$/.test(code))throw Error('Invalid verification token');
+ const locale=['en','fr','ar'].includes(lang)?lang:'en',link='https://sidighanem.com/verify-email/#token='+code+'&lang='+locale;
+ const copy={
+ en:['Verify your Sidi Ghanem account','Confirm your email address and choose your password using the link below. The link expires in 30 minutes. If you did not request an account, you can ignore this email.'],
+ fr:['Confirmez votre compte Sidi Ghanem','Confirmez votre adresse e-mail et choisissez votre mot de passe à l’aide du lien ci-dessous. Le lien expire après 30 minutes. Si vous n’avez pas demandé de compte, ignorez cet e-mail.'],
+ ar:['تأكيد حسابك في سيدي غانم','أكد عنوان بريدك الإلكتروني واختر كلمة المرور عبر الرابط أدناه. تنتهي صلاحية الرابط بعد 30 دقيقة. إذا لم تطلب إنشاء حساب، يمكنك تجاهل هذه الرسالة.']
+ }[locale];
+ return sendMail({fromAddress:inbox,toAddress:email,subject:copy[0],content:copy[1]+'\n\n'+link+'\n\nSidiGhanem.com',mailFormat:'plaintext',encoding:'UTF-8'});
 }
