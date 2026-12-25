@@ -597,21 +597,52 @@
       "email": "contact@lesartisanscreateurs-maroc.com",
       "offers": [
         [
-          "Mobilier sur commande",
-          "Made-to-order furniture",
-          "أثاث حسب الطلب"
+          "Ébénisterie et mobilier en bois",
+          "Cabinetmaking and wooden furniture",
+          "نجارة الأثاث الخشبي"
         ],
         [
-          "Projets d’ameublement intérieur",
-          "Interior furnishing projects",
-          "تأثيث المساحات الداخلية"
+          "Meubles personnalisés et dimensions sur mesure",
+          "Custom furniture and dimensions",
+          "أثاث مخصص بمقاسات حسب الطلب"
+        ],
+        [
+          "Sculpture et moulures",
+          "Carving and moldings",
+          "النحت والزخرفة"
+        ],
+        [
+          "Tapisserie et garniture",
+          "Upholstery and trimming",
+          "التنجيد والتكسية"
+        ],
+        [
+          "Luminaires et accessoires en métal",
+          "Metal lighting and accessories",
+          "وحدات إنارة وإكسسوارات معدنية"
+        ],
+        [
+          "Conception d’ameublement intérieur",
+          "Interior furnishing design",
+          "تصميم وتأثيث المساحات الداخلية"
+        ],
+        [
+          "Échantillons de finitions au showroom",
+          "Showroom finish samples",
+          "عينات التشطيبات في المعرض"
         ]
       ],
       "details": [
-        "L’atelier réalise du mobilier sur commande, de la pièce individuelle à l’ameublement d’un intérieur.",
-        "The workshop makes furniture to order, from individual pieces to coordinated interiors."
+        "Fondé en 2008, Les Artisans Créateurs conçoit et fabrique à Marrakech du mobilier et des luminaires pour les particuliers et les professionnels de la décoration. L’atelier réunit ébénisterie, travail du métal, sculpture, moulures, tapisserie et finitions. Les collections utilisent notamment le noyer, le cèdre, le cuivre et le maillechort. Le showroom de 200 m² au 342 de Sidi Ghanem permet de découvrir les collections et de choisir des échantillons de finitions. Les modèles peuvent être adaptés en dimensions, tissus et matières; l’entreprise réalise également des créations à partir d’un dessin et des projets d’aménagement intérieur.",
+        "Founded in 2008, Les Artisans Créateurs designs and makes furniture and lighting in Marrakech for private clients and interior-design professionals. Its workshop combines cabinetmaking, metalwork, carving, moldings, upholstery and finishing. Materials include walnut, cedar, copper and nickel silver. The 200-square-meter showroom at 342 Sidi Ghanem presents collections and finish samples. Pieces can be tailored in size, fabric and material; the studio also creates pieces from drawings and undertakes interior furnishing projects."
       ],
-      "detailsAr": "تصنع الورشة الأثاث حسب الطلب، من قطعة واحدة إلى تأثيث فضاء متكامل."
+      "detailsAr": "تأسست ليز أرتيزان كرياتور سنة 2008، وتصمم وتصنع بمراكش الأثاث ووحدات الإنارة للأفراد ومهنيي الديكور. تجمع الورشة بين نجارة الأثاث والنحت والزخرفة وتشكيل المعادن والتنجيد والتشطيبات. ومن المواد المستعملة خشب الجوز والأرز والنحاس وسبيكة النحاس والنيكل. يتيح معرض الشركة البالغ 200 متر مربع بالرقم 342 بسيدي غانم الاطلاع على التشكيلات وعينات التشطيبات. ويمكن تعديل المقاسات والأقمشة والمواد، أو تصميم قطعة انطلاقا من رسم، أو إنجاز مشروع تأثيث داخلي متكامل.",
+      "extraSources": [
+        "https://www.lesartisanscreateurs-maroc.com/apropos/",
+        "https://www.lesartisanscreateurs-maroc.com/contactez-nous/",
+        "https://www.lesartisanscreateurs-maroc.com/"
+      ],
+      "profileCheckedOn": "2026-12-25"
     },
     {
       "id": "d-co-art-gallery",
@@ -3531,25 +3562,45 @@
       "source": "https://moroccantravertine.com/contact",
       "website": "https://moroccantravertine.com/contact",
       "sourceType": "official",
-      "phone": "",
+      "phone": "+212621922283",
       "email": "moroccantravertine@gmail.com",
       "coordinates": null,
       "ar": "ورشة ومعرض حجر",
       "offers": [
         [
-          "Assises et tables",
-          "Seating and tables",
-          "مقاعد وطاولات"
+          "Tables, consoles et tables d’appoint",
+          "Tables, consoles and side tables",
+          "طاولات وكونسولات وطاولات جانبية"
         ],
         [
-          "Miroirs et éclairage",
+          "Tabourets en travertin et bancs",
+          "Travertine stools and benches",
+          "مقاعد من الترافرتين ومصاطب"
+        ],
+        [
+          "Assises rembourrées",
+          "Upholstered seating",
+          "أثاث جلوس منجد"
+        ],
+        [
+          "Miroirs et luminaires",
           "Mirrors and lighting",
-          "مرايا وإنارة"
+          "مرايا ووحدات إنارة"
         ],
         [
-          "Objets décoratifs artisanaux",
-          "Handmade decorative objects",
-          "قطع ديكور يدوية"
+          "Vases, plateaux et objets décoratifs",
+          "Vases, trays and decorative objects",
+          "مزهريات وصوان وقطع ديكور"
+        ],
+        [
+          "Mobilier sur mesure pour habitat et hôtellerie",
+          "Bespoke residential and hospitality furniture",
+          "أثاث حسب الطلب للمنازل والفنادق"
+        ],
+        [
+          "Échantillons et dessins de conception",
+          "Material samples and design drawings",
+          "عينات المواد ورسوم التصميم"
         ]
       ],
       "rangeLinks": [
@@ -3559,10 +3610,19 @@
         ]
       ],
       "details": [
-        "Le showroom de l’atelier de pierre présente tables et assises, miroirs, luminaires et objets faits main.",
-        "The stone showroom presents tables and seating alongside mirrors, lights and smaller handmade objects."
+        "Moroccan Travertine présente une collection de mobilier et d’objets en pierre naturelle, bois massif et métal. L’atelier-showroom indiqué au numéro 45 de Sidi Ghanem propose des tables et consoles, des tabourets en travertin, des assises rembourrées, des miroirs, des luminaires et des accessoires pour l’intérieur. Les commandes sur mesure peuvent inclure des dimensions et finitions spécifiques, ainsi que des ensembles coordonnés pour projets résidentiels et hôteliers. Des échantillons et dessins peuvent être étudiés en amont; les visites de l’atelier se préparent sur rendez-vous.",
+        "Moroccan Travertine presents furniture and accessories in natural stone, solid wood and metal. Its listed workshop and showroom at number 45 in Sidi Ghanem offers tables and consoles, travertine stools, upholstered seating, mirrors, lighting and interior accessories. Bespoke orders may involve specific dimensions and finishes or coordinated pieces for homes and hospitality projects. Material samples and drawings can be reviewed in advance; workshop visits are arranged by appointment."
       ],
-      "detailsAr": "يعرض مشغل الحجر طاولات ومقاعد ومرايا ووحدات إنارة وقطعاً يدوية صغيرة."
+      "detailsAr": "يعرض موروكان ترافرتين أثاثا وقطع ديكور من الحجر الطبيعي والخشب الصلب والمعادن. تضم تشكيلة الورشة والمعرض المعلن عنهما بالرقم 45 بسيدي غانم طاولات وكونسولات، ومقاعد من الترافرتين، وأثاثا منجدا، ومرايا وإنارة وإكسسوارات داخلية. ويمكن طلب مقاسات وتشطيبات خاصة أو مجموعات متناسقة للمشاريع السكنية والفندقية. وتدرس عينات المواد والرسوم قبل التنفيذ، مع ترتيب زيارة الورشة بموعد مسبق.",
+      "extraSources": [
+        "https://moroccantravertine.com/contact",
+        "https://moroccantravertine.com/about",
+        "https://moroccantravertine.com/",
+        "https://moroccantravertine.com/tables-consoles",
+        "https://moroccantravertine.com/seating",
+        "https://moroccantravertine.com/decor"
+      ],
+      "profileCheckedOn": "2026-12-25"
     },
     {
       "id": "rigotang-art-gallery",
@@ -4585,27 +4645,47 @@
       "source": "https://asducarrelage.com/",
       "website": "https://asducarrelage.com/",
       "sourceType": "official",
-      "phone": "",
+      "phone": "+212624446458",
       "email": "contact@asducarrelage.com",
       "coordinates": null,
       "ar": "بلاط وتجهيزات صحية",
       "offers": [
         [
-          "Carreaux de sol et de mur",
-          "Floor and wall tiles",
-          "بلاط أرضيات وجدران"
+          "Carrelage intérieur pour sols et murs",
+          "Indoor floor and wall tiles",
+          "بلاط الأرضيات والجدران الداخلية"
         ],
         [
-          "Sanitaires",
-          "Sanitary ware",
-          "تجهيزات صحية"
+          "Revêtements pour terrasses et façades",
+          "Outdoor terrace and façade tiles",
+          "بلاط التراسات والواجهات"
+        ],
+        [
+          "Baignoires îlot et sanitaires",
+          "Freestanding baths and sanitary ware",
+          "أحواض استحمام مستقلة وتجهيزات صحية"
+        ],
+        [
+          "Conseils sur les formats et finitions",
+          "Tile size and finish advice",
+          "استشارة حول المقاسات والتشطيبات"
+        ],
+        [
+          "Conseils de pose et d’entretien",
+          "Installation and maintenance advice",
+          "نصائح التركيب والصيانة"
         ]
       ],
       "details": [
-        "L’As du Carrelage fournit des revêtements carrelés pour sols et murs ainsi que des sanitaires pour salles de bains.",
-        "L’As du Carrelage supplies tiles for floors and walls alongside sanitary ware for bathrooms."
+        "L’As du Carrelage fournit les revêtements et équipements sanitaires pour les projets résidentiels et professionnels. Le showroom du lot 25, zone 3, présente des carreaux pour sols et murs, des finitions pour terrasses et façades, ainsi que des baignoires et équipements de salle de bains. L’équipe conseille les clients sur les formats, les finitions, l’usage et l’entretien des matériaux. Pour une rénovation ou une construction, le choix des références, des quantités et des accessoires peut être précisé dans un devis.",
+        "L’As du Carrelage supplies tiles and bathroom fixtures for residential and commercial projects. Its showroom at lot 25, zone 3, covers floor and wall finishes, outdoor tiles for terraces and façades, and bathtubs and bathroom fittings. Staff advise on sizes, finishes, intended use and maintenance. Renovation and construction customers can specify the exact products, quantities and accessories when requesting a quotation."
       ],
-      "detailsAr": "يوفر المتجر بلاط الأرضيات والجدران والتجهيزات الصحية للحمامات."
+      "detailsAr": "يوفر لاس دو كارلاج البلاط والتجهيزات الصحية للمشاريع السكنية والمهنية. يعرض المحل الموجود بالقطعة 25 بالمنطقة 3 بلاط الأرضيات والجدران، وكسوات التراسات والواجهات، وأحواض الاستحمام وتجهيزات الحمامات. يقدم الفريق المشورة بشأن المقاسات والتشطيبات والاستخدام وطرق العناية بالمواد. ويمكن تحديد المراجع والكميات والملحقات المطلوبة عند طلب عرض سعر لمشروع بناء أو تجديد.",
+      "extraSources": [
+        "https://asducarrelage.com/",
+        "https://asducarrelage.com/produits/"
+      ],
+      "profileCheckedOn": "2026-12-25"
     },
     {
       "id": "atelier-zellige",
@@ -4624,21 +4704,56 @@
       "ar": "زليج يدوي",
       "offers": [
         [
-          "Zellige marocain artisanal",
-          "Handcrafted Moroccan zellige",
-          "زليج مغربي تقليدي"
+          "Zellige en terre cuite émaillée",
+          "Handmade glazed terracotta zellige",
+          "زليج الطين المزجج المصنوع يدويا"
         ],
         [
-          "Carreaux en terre cuite émaillée",
-          "Glazed terracotta tiles",
-          "بلاط طيني مزجج"
+          "Carreaux pour cuisines et salles de bains",
+          "Kitchen and bathroom tiles",
+          "زليج المطابخ والحمامات"
+        ],
+        [
+          "Revêtements muraux et de sol",
+          "Wall and floor tiles",
+          "كسوة الجدران والأرضيات"
+        ],
+        [
+          "Zellige pour fontaines et décoration",
+          "Zellige for fountains and decorative projects",
+          "زليج النوافير والديكور"
+        ],
+        [
+          "Tables en zellige",
+          "Zellige tables",
+          "طاولات من الزليج"
+        ],
+        [
+          "Échantillons de couleurs et finitions",
+          "Color and finish samples",
+          "عينات الألوان والتشطيبات"
+        ],
+        [
+          "Commandes professionnelles et export",
+          "Professional and export orders",
+          "طلبات مهنية وتصدير"
         ]
       ],
       "details": [
-        "L’atelier se consacre au zellige marocain, des carreaux de terre cuite émaillée fabriqués à la main.",
-        "The workshop specialises in Moroccan zellige, with handmade tiles in glazed terracotta."
+        "Au numéro 230 de Sidi Ghanem, Atelier Zellige fabrique et commercialise des carreaux émaillés en terre cuite façonnés à la main. Les collections sont destinées aux murs, sols, cuisines, salles de bains, fontaines et projets décoratifs; l’atelier propose également des tables en zellige et des échantillons de couleurs et de finitions. Il travaille avec des particuliers et des professionnels de l’aménagement, notamment auprès de projets en France et en Europe. Les variations de teinte et de dimensions sont caractéristiques du matériau artisanal; les formats, motifs, quantités et délais sont à définir pour chaque commande.",
+        "Atelier Zellige makes and sells handmade glazed terracotta tiles at number 230 in Sidi Ghanem. Its collections serve wall and floor installations, kitchens, bathrooms, fountains and decorative projects; the workshop also offers zellige tables and finish samples. It works with private and design-industry clients, including projects in France and Europe. Variations in tone and size are characteristic of handmade zellige; dimensions, patterns, quantities and delivery times should be specified for each order."
       ],
-      "detailsAr": "تتخصص الورشة في الزليج المغربي المصنوع يدوياً من الطين المحروق والمزجج."
+      "detailsAr": "تصنع ورشة الزليج في الرقم 230 بسيدي غانم البلاط الطيني المزجج يدويا وتعرضه للبيع. تشمل تشكيلاتها زليج الجدران والأرضيات والمطابخ والحمامات والنوافير ومشاريع الديكور، إلى جانب طاولات الزليج وعينات الألوان والتشطيبات. تتعامل الورشة مع الأفراد ومهنيي التصميم والتجهيز، بما في ذلك مشاريع بفرنسا وأوروبا. اختلاف اللون والمقاس من خصائص الزليج اليدوي، وتحدد المقاسات والنقوش والكميات وآجال التسليم حسب الطلب.",
+      "extraSources": [
+        "https://zelijmaroc.com/",
+        "https://zelijmaroc.com/nos-produits",
+        "https://zelijmaroc.com/export-b2b",
+        "https://zelijmaroc.com/terms-and-conditions"
+      ],
+      "additionalPhones": [
+        "+212661241337"
+      ],
+      "profileCheckedOn": "2026-12-25"
     },
     {
       "id": "kim-garo",
@@ -4866,26 +4981,60 @@
       "ar": "أنظمة نقاط البيع",
       "offers": [
         [
-          "Logiciels de caisse",
-          "Point-of-sale software",
-          "برامج نقاط البيع"
+          "Balances et bascules industrielles",
+          "Industrial scales and weighing systems",
+          "موازين وأنظمة وزن صناعية"
         ],
         [
-          "Caisses pour cafés et restaurants",
-          "Café and restaurant tills",
-          "أنظمة أداء للمقاهي والمطاعم"
+          "Équipements agroalimentaires",
+          "Food-processing machinery",
+          "معدات الصناعات الغذائية"
         ],
         [
-          "Gestion de commerces",
-          "Retail management",
-          "تدبير المتاجر"
+          "Terminaux de caisse tactiles",
+          "Touchscreen POS terminals",
+          "أجهزة نقاط البيع بشاشات لمس"
+        ],
+        [
+          "Imprimantes de tickets et lecteurs de codes-barres",
+          "Receipt printers and barcode readers",
+          "طابعات وصولات وقارئات الرموز الشريطية"
+        ],
+        [
+          "ERP et digitalisation des opérations",
+          "ERP and operations digitization",
+          "أنظمة تدبير الموارد ورقمنة العمليات"
+        ],
+        [
+          "Installation et mise en service",
+          "Installation and commissioning",
+          "تركيب وتشغيل المعدات"
+        ],
+        [
+          "Maintenance préventive et réparation électronique",
+          "Preventive maintenance and electronic repair",
+          "الصيانة الوقائية وإصلاح الإلكترونيات"
+        ],
+        [
+          "Étalonnage et connexion des machines",
+          "Calibration and machine connectivity",
+          "معايرة وربط الآلات"
         ]
       ],
       "details": [
-        "GouarTech développe des logiciels d’encaissement et de gestion pour boutiques, cafés et restaurants.",
-        "GouarTech develops checkout and retail management software for shops, cafés and restaurants."
+        "GouarTech fournit des équipements de pesage, des solutions agroalimentaires et des systèmes numériques aux commerces, entrepôts, grandes surfaces et usines. Son catalogue comprend notamment des balances et bascules industrielles, des terminaux de caisse tactiles et leurs périphériques (tiroirs, imprimantes de tickets, lecteurs de codes-barres). L’entreprise accompagne aussi l’installation, la mise en service, la maintenance préventive, la réparation électronique et la connexion des équipements aux systèmes ERP. Ses bureaux se trouvent au premier étage du lot 14 Al Karam, à Sidi Ghanem.",
+        "GouarTech supplies weighing equipment, food-processing machinery and digital systems to retailers, warehouses, supermarkets and factories. Its catalog includes industrial scales and touchscreen POS systems with cash drawers, receipt printers and barcode scanners. Technical services include installation, commissioning, preventive maintenance, electronic repairs and ERP integration. Its offices are on the first floor of lot 14 Al Karam in Sidi Ghanem."
       ],
-      "detailsAr": "تطور الشركة برامج نقاط البيع وتدبير المحلات والمقاهي والمطاعم."
+      "detailsAr": "توفر غوار تيك معدات الوزن والآلات الغذائية والأنظمة الرقمية للمتاجر والمستودعات والأسواق الكبرى والمصانع. يضم الكتالوج موازين صناعية وأنظمة نقاط بيع بشاشات لمس مع أدراج نقدية وطابعات وصولات وقارئات الرموز الشريطية. وتشمل الخدمات التقنية التركيب والتشغيل والصيانة الوقائية وإصلاح الإلكترونيات وربط المعدات بأنظمة تدبير موارد المؤسسات. توجد مكاتب الشركة بالطابق الأول من القطعة 14 الكرم بسيدي غانم.",
+      "extraSources": [
+        "https://www.gouartech.com/",
+        "https://www.gouartech.com/contact/",
+        "https://www.gouartech.com/product/pack-systeme-de-caisse-pos-complet-professionnel/"
+      ],
+      "additionalPhones": [
+        "+212663001364"
+      ],
+      "profileCheckedOn": "2026-12-25"
     },
     {
       "id": "losning-company",
