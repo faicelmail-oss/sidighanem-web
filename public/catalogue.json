@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-26",
   "records": [
     {
       "id": "chabi-chic",
@@ -4570,7 +4570,7 @@
       "street": "",
       "fr": "Café et torréfaction",
       "en": "Coffee factory and café",
-      "source": "https://hesperis.ma/contact-hours",
+      "source": "https://hesperis.ma/",
       "website": "https://hesperis.ma/contact-hours",
       "sourceType": "official",
       "phone": "+212524202202",
@@ -4586,53 +4586,70 @@
         "08:00–19:00",
         "08:00–19:00",
         "08:00–19:00",
-        null,
+        "08:00–19:00",
         "closed"
       ],
       "ar": "تحميص القهوة ومقهى",
       "offers": [
         [
-          "Torréfaction",
-          "Coffee roasting",
-          "تحميص البن"
+          "Torréfaction de cafés HESPERIS et AMANTIS",
+          "HESPERIS and AMANTIS coffee roasting",
+          "تحميص قهوة HESPERIS وAMANTIS"
         ],
         [
-          "Café et restaurant",
-          "Coffee bar and restaurant",
-          "مقهى ومطعم"
+          "Cafés d’origine et assemblages espresso",
+          "Single-origin coffees and espresso blends",
+          "قهوة أحادية المصدر وخلطات الإسبريسو"
         ],
         [
-          "Formation barista",
-          "Barista training",
-          "تكوين باريستا"
+          "Café arabe, café turc, filtre et cold brew",
+          "Arabic, Turkish, filter and cold-brew coffee",
+          "قهوة عربية وتركية ومقطرة وباردة"
         ],
         [
-          "Vente de café",
-          "Retail coffee",
-          "بيع القهوة"
+          "Vente de grains et boutique",
+          "Coffee beans and retail shop",
+          "بيع حبوب القهوة ومتجر"
         ],
         [
-          "Petit-déjeuner et déjeuner",
-          "Breakfast and lunch",
-          "فطور وغداء"
+          "Petit-déjeuner, déjeuner et pâtisserie maison",
+          "Breakfast, lunch and house-made pastries",
+          "فطور وغداء ومعجنات محضرة في المكان"
         ],
         [
-          "Pâtisseries et desserts",
-          "Pastries and desserts",
-          "معجنات وحلويات"
+          "Formation barista et dégustations guidées",
+          "Barista training and guided tastings",
+          "تكوين باريستا وجلسات تذوق"
+        ],
+        [
+          "Salle privée et traiteur sur demande",
+          "Private room and catering on request",
+          "قاعة خاصة وخدمات إطعام عند الطلب"
         ]
       ],
       "rangeLinks": [
         [
-          "https://hesperis.ma/menu",
-          "Café menu|Carte du café|قائمة المقهى"
+          "https://hesperis.ma/our-roastery",
+          "Roastery coffees|Les cafés de la torréfaction|أنواع البن المحمص"
+        ],
+        [
+          "https://hesperis.ma/beverages-1",
+          "Drinks menu|Carte des boissons|قائمة المشروبات"
         ]
       ],
       "details": [
-        "HESPERIS réunit un atelier de torréfaction et un café. La carte propose des boissons à base d’espresso, également en décaféiné, des petits-déjeuners, des déjeuners et des pâtisseries.",
-        "HESPERIS combines a roastery and a café. Its menu includes espresso drinks with a decaf option, breakfast, lunch and pastries."
+        "Au 243 de Sidi Ghanem, HESPERIS réunit une torréfaction, un café de spécialité, un restaurant, une boutique et une académie du café. L’atelier torréfie les gammes HESPERIS et AMANTIS, dont des cafés d’origine, des mélanges pour espresso et des cafés arabes et turcs. Le café sert aussi des extractions filtre, cold brew, matcha, viennoiseries, petits-déjeuners et déjeuners ; les pains et pâtisseries sont préparés sur place. L’académie accueille amateurs et professionnels pour des cours de préparation, de dégustation et de techniques de barista. Une salle privée de dix personnes et des prestations traiteur peuvent être réservées sur demande.",
+        "At lot 243 in Sidi Ghanem, HESPERIS combines a roastery, specialty coffee house, restaurant, retail shop and coffee academy. Its roastery works with HESPERIS and AMANTIS coffees, including single-origin beans, espresso blends and Arabic and Turkish coffee. The café serves filter brews, cold brew, matcha, pastries, breakfast and lunch; bread and pastries are prepared on site. Coffee academy sessions cover preparation, tasting and barista skills for enthusiasts and professionals. A private room for up to ten guests and catering can be arranged upon request."
       ],
-      "detailsAr": "يجمع هيسبيريس بين محمصة ومقهى. وتضم القائمة مشروبات الإسبريسو مع خيار القهوة منزوعة الكافيين، إضافة إلى الفطور والغداء والحلويات."
+      "detailsAr": "يجمع هيسبيريس في القطعة 243 بسيدي غانم بين محمصة ومقهى للقهوة المختصة ومطعم ومتجر وأكاديمية للقهوة. تحمص الورشة قهوة HESPERIS وAMANTIS، من حبوب أحادية المصدر وخلطات الإسبريسو إلى القهوة العربية والتركية. ويقدم المقهى القهوة المقطرة والقهوة الباردة والماتشا والمعجنات والفطور والغداء، مع إعداد الخبز والحلويات في المكان. وتنظم الأكاديمية دورات للهواة والمهنيين في التحضير والتذوق وتقنيات الباريستا. كما تتوفر قاعة خاصة تتسع لعشرة أشخاص وخدمات إطعام للمناسبات عند الطلب.",
+      "extraSources": [
+        "https://hesperis.ma/",
+        "https://hesperis.ma/our-roastery",
+        "https://hesperis.ma/coffee-house",
+        "https://hesperis.ma/faq",
+        "https://hesperis.ma/private-dining"
+      ],
+      "profileCheckedOn": "2026-12-26"
     },
     {
       "id": "l-as-du-carrelage",
@@ -4889,7 +4906,7 @@
       "street": "",
       "fr": "Impression et communication",
       "en": "Printing and communication",
-      "source": "https://www.comtoprint.ma/fr/contact/3",
+      "source": "https://www.comtoprint.ma/",
       "website": "https://www.comtoprint.ma/fr/contact/3",
       "sourceType": "official",
       "phone": "+212524355193",
@@ -4903,27 +4920,60 @@
           "طباعة أوفست ورقمية"
         ],
         [
-          "Présentoirs de vente",
-          "Retail displays",
-          "حوامل العرض"
+          "Cartes, flyers, brochures et catalogues",
+          "Cards, flyers, brochures and catalogs",
+          "بطاقات ومنشورات وكتيبات وكتالوجات"
         ],
         [
-          "Cadeaux d’entreprise",
-          "Corporate gifts",
-          "هدايا شركات"
+          "Affiches et impression grand format",
+          "Posters and large-format printing",
+          "ملصقات وطباعة بأحجام كبيرة"
+        ],
+        [
+          "Emballages, étuis et étiquettes",
+          "Packaging, boxes and labels",
+          "عبوات وعلب وملصقات تعريفية"
+        ],
+        [
+          "Signalétique, habillage et PLV",
+          "Signage, wraps and point-of-sale displays",
+          "لافتات وتلبيس وحوامل عرض"
+        ],
+        [
+          "Roll-up, stands, photocalls",
+          "Roll-up banners, stands and photo backdrops",
+          "رول أب وأجنحة وخلفيات تصوير"
+        ],
+        [
+          "Objets et cadeaux d’entreprise",
+          "Promotional items and corporate gifts",
+          "مواد إعلانية وهدايا للشركات"
+        ],
+        [
+          "Supports imprimés pour hôtels et riads",
+          "Print materials for hotels and riads",
+          "مطبوعات للفنادق والرياضات"
         ]
       ],
       "rangeLinks": [
         [
           "https://www.comtoprint.ma/fr/nos-produits/4",
-          "Product catalogue|Catalogue de produits|كتالوج المنتجات"
+          "Product catalog|Catalogue des produits|كتالوج المنتجات"
         ]
       ],
       "details": [
-        "Com To Print assure les tirages offset et numériques et réalise des présentoirs de magasin et des cadeaux d’entreprise.",
-        "Com To Print produces offset and digital print runs as well as shop displays and branded gifts."
+        "Com To Print & Design est une imprimerie professionnelle installée au lotissement Taissir n° 25, route de Safi. L’entreprise accompagne les entreprises, hôtels, riads et professionnels du tourisme dans la création de supports imprimés adaptés à leur identité : cartes, brochures, affiches, catalogues, emballages et étiquettes. Elle combine l’impression offset pour les séries importantes avec le numérique pour les tirages courts et personnalisés. Les prestations comprennent également la signalétique, les présentoirs, l’habillage et les articles publicitaires, ainsi que des supports pour événements tels que les roll-up et photocalls. Pour un devis, préciser le format, la quantité, le support, les finitions et le délai souhaité.",
+        "Com To Print & Design is a professional print shop at Taissir lot 25 on Route de Safi. It helps businesses, hotels, riads and tourism professionals produce branded print materials, including cards, brochures, posters, catalogs, packaging and labels. It combines offset printing for larger runs with digital printing for short and personalized orders. Services also include signage, display stands, wraps, promotional items and event materials such as roll-up banners and photo backdrops. A quote should specify format, quantity, substrate, finish and required delivery date."
       ],
-      "detailsAr": "تنفذ الشركة الطباعة الرقمية والأوفست وتصنع حوامل العرض والهدايا الدعائية للشركات."
+      "detailsAr": "كوم تو برينت آند ديزاين مطبعة مهنية في تجزئة التيسير رقم 25 بطريق آسفي. ترافق الشركات والفنادق والرياضات والمهنيين في السياحة لإنتاج مطبوعات تعكس هويتهم، مثل البطاقات والكتيبات والملصقات والكتالوجات والعبوات والملصقات التعريفية. تجمع بين طباعة الأوفست للكميات الكبيرة والطباعة الرقمية للطلبات الصغيرة والمخصصة. وتشمل خدماتها كذلك اللافتات وحوامل العرض والتلبيس والمواد الإعلانية ومستلزمات الفعاليات مثل حوامل الرول أب وخلفيات التصوير. لطلب عرض سعر، يُحدد المقاس والكمية والخامة والتشطيب والموعد المطلوب.",
+      "extraSources": [
+        "https://www.comtoprint.ma/",
+        "https://www.comtoprint.ma/fr/contact/3",
+        "https://www.comtoprint.ma/fr/nos-produits/4",
+        "https://www.comtoprint.ma/fr/emballage/13",
+        "https://www.comtoprint.ma/fr/%C3%89venementiel/7"
+      ],
+      "profileCheckedOn": "2026-12-26"
     },
     {
       "id": "kasbah-design",
@@ -6865,34 +6915,73 @@
       "lot": "240",
       "street": "",
       "block": 6,
-      "source": "",
-      "sourceType": "directory",
+      "source": "https://www.planetkitchen.ma/contacts/",
+      "sourceType": "official",
       "website": "https://www.planetkitchen.ma/",
       "coordinates": null,
       "locationPending": true,
-      "phone": "+212662143294",
+      "phone": "+212524336666",
       "offers": [
         [
-          "Équipement de cuisine professionnelle",
-          "Professional kitchen supplies",
-          "تجهيز المطابخ المهنية"
+          "Fours mixtes, fourneaux et matériel de cuisson",
+          "Combi ovens, ranges and cooking equipment",
+          "أفران مركبة ومواقد ومعدات طهي"
         ],
         [
-          "Couteaux et ustensiles",
-          "Cutlery and utensils",
-          "سكاكين وأدوات طبخ"
+          "Armoires, comptoirs et vitrines réfrigérés",
+          "Refrigerated cabinets, counters and displays",
+          "خزائن وطاولات وواجهات عرض مبردة"
         ],
         [
-          "Vaisselle et verrerie",
-          "Tableware and glassware",
-          "أوان وزجاجيات"
+          "Boulangerie et pâtisserie",
+          "Bakery and pastry equipment",
+          "معدات المخابز والحلويات"
+        ],
+        [
+          "Machines à café et équipements de bar",
+          "Coffee machines and bar equipment",
+          "آلات قهوة ومعدات بار"
+        ],
+        [
+          "Préparation, laverie et inox",
+          "Preparation, washing and stainless-steel equipment",
+          "معدات التحضير والغسل والفولاذ المقاوم للصدأ"
+        ],
+        [
+          "Ustensiles, coutellerie et verrerie",
+          "Utensils, cutlery and glassware",
+          "أدوات طبخ وسكاكين وزجاجيات"
+        ],
+        [
+          "Vaisselle et équipement des collectivités",
+          "Tableware and institutional kitchen supplies",
+          "أواني ومعدات المطابخ الجماعية"
         ]
       ],
       "details": [
-        "Planet Kitchen équipe les cuisines professionnelles et les salles de restaurant, des ustensiles de préparation aux verres de service.",
-        "Planet Kitchen supplies professional kitchens and dining rooms, from preparation utensils to glassware for table service."
+        "Planet Kitchen fournit aux hôtels, cafés, restaurants, boulangeries, pâtisseries et collectivités du matériel de cuisine professionnelle. Son catalogue regroupe la cuisson, le froid commercial, la préparation, la laverie, l’inox et l’art de la table. On y trouve notamment des fours mixtes vapeur, des fourneaux à gaz, des armoires et comptoirs réfrigérés, des vitrines de pâtisserie, des machines à café et des équipements de boulangerie. Les fiches techniques permettent de comparer dimensions, capacité et alimentation avant de demander un devis. La disponibilité des références, la livraison et les prestations d’installation doivent être convenues pour chaque projet.",
+        "Planet Kitchen supplies professional kitchen equipment to hotels, cafés, restaurants, bakeries, pastry shops and institutional kitchens. Its catalog covers cooking, refrigeration, food preparation, washing equipment, stainless-steel fixtures and tableware. Examples include combi steam ovens, gas ranges, refrigerated cabinets and counters, pastry display cases, coffee machines and bakery equipment. Product specifications help buyers compare dimensions, capacity and power requirements before requesting a quote. Confirm model availability, delivery and installation scope for each project."
       ],
-      "detailsAr": "تجهز الشركة المطابخ المهنية وقاعات المطاعم من أدوات التحضير إلى كؤوس التقديم."
+      "detailsAr": "تزود بلانيت كيتشن الفنادق والمقاهي والمطاعم والمخابز ومحلات الحلويات والمطابخ الجماعية بمعدات المطابخ المهنية. يشمل كتالوجها معدات الطهي والتبريد التجاري والتحضير والغسل ومنتجات الفولاذ المقاوم للصدأ وأواني المائدة. ومن أمثلتها الأفران المركبة بالبخار ومواقد الغاز والخزائن والطاولات المبردة وواجهات عرض الحلويات وآلات القهوة ومعدات المخابز. وتتيح المواصفات الفنية مقارنة الأبعاد والسعة ومتطلبات الطاقة قبل طلب عرض سعر. ويُتفق على توفر المعدات والتوصيل ونطاق التركيب لكل مشروع.",
+      "extraSources": [
+        "https://www.planetkitchen.ma/contacts/",
+        "https://www.planetkitchen.ma/about/",
+        "https://www.planetkitchen.ma/",
+        "https://www.planetkitchen.ma/categorie-produit/restaurants/",
+        "https://www.planetkitchen.ma/categorie-produit/cafes-et-glaciers/",
+        "https://www.kerix.net/fr/annuaire-entreprise/planet-kitchen"
+      ],
+      "profileCheckedOn": "2026-12-26",
+      "rangeLinks": [
+        [
+          "https://www.planetkitchen.ma/categorie-produit/restaurants/",
+          "Restaurant equipment|Matériel de restauration|معدات المطاعم"
+        ],
+        [
+          "https://www.planetkitchen.ma/categorie-produit/cafes-et-glaciers/",
+          "Café and ice cream equipment|Matériel de café et glacier|معدات المقاهي ومحلات المثلجات"
+        ]
+      ]
     },
     {
       "id": "itrane-marbre",
@@ -7465,8 +7554,8 @@
       "lot": "317",
       "street": "",
       "block": 8,
-      "source": "",
-      "sourceType": "directory",
+      "source": "https://prettylinge.com/fr/",
+      "sourceType": "official",
       "website": "https://prettylinge.com/",
       "coordinates": null,
       "locationPending": true,
@@ -7474,26 +7563,75 @@
       "email": "contact@prettylinge.com",
       "offers": [
         [
-          "Draps-housses et draps plats",
-          "Fitted and flat sheets",
-          "أغطية مراتب وملاءات"
+          "Draps plats, draps-housses et parures",
+          "Flat sheets, fitted sheets and bed sets",
+          "ملاءات وأغطية مراتب وأطقم أسرّة"
         ],
         [
-          "Housses de couette",
-          "Duvet covers",
-          "أغلفة ألحفة"
+          "Housses de couette et taies",
+          "Duvet covers and pillowcases",
+          "أغطية ألحفة ووسائد"
         ],
         [
-          "Taies d’oreiller",
-          "Pillowcases",
-          "أغلفة وسائد"
+          "Serviettes de bain et de piscine",
+          "Bath and pool towels",
+          "مناشف حمام ومسبح"
+        ],
+        [
+          "Peignoirs, tapis de bain et gants",
+          "Bathrobes, bath mats and washcloths",
+          "أرواب حمام وحصائر وقفازات غسل"
+        ],
+        [
+          "Linge de bébé et ponchos",
+          "Baby linens and ponchos",
+          "منسوجات الرضع وبونشو"
+        ],
+        [
+          "Pochons, chaussons et accessoires",
+          "Pouches, slippers and accessories",
+          "حقائب صغيرة ونعال وإكسسوارات"
+        ],
+        [
+          "Broderie et linge personnalisé",
+          "Embroidery and custom linens",
+          "تطريز ومنسوجات حسب الطلب"
+        ],
+        [
+          "Linge hôtelier, riads et spas",
+          "Linens for hotels, riads and spas",
+          "منسوجات للفنادق والرياضات والسبا"
         ]
       ],
       "details": [
-        "Pretty Linge se consacre au linge de lit, des draps plats et draps-housses aux housses de couette et taies.",
-        "Pretty Linge specialises in bed linen, from fitted and flat sheets to duvet covers and pillowcases."
+        "Pretty Linge crée et confectionne du linge de maison au 317, route de Safi, à Sidi Ghanem. Ses collections couvrent les parures de lit, les textiles de bain et de piscine, le linge pour bébés ainsi que les accessoires assortis. Des modèles sont proposés en percale de coton 200 fils et en satin de coton 300 fils, avec des motifs brodés à la main ou à la machine selon les références. Les options de personnalisation portent notamment sur les dimensions, les finitions, les coloris et les fils de broderie. L’entreprise travaille aussi sur le linge sur mesure destiné aux hôtels, riads et spas. Le point de contact de Sidi Ghanem se trouve au premier étage du n° 317.",
+        "Pretty Linge designs and makes home textiles at lot 317 on Route de Safi in Sidi Ghanem. Its collections span bed linens, bath and pool textiles, baby linens and matching accessories. Selected designs use 200-thread-count cotton percale and 300-thread-count cotton sateen, with hand or machine embroidery depending on the product. Custom orders can cover dimensions, finishes, colors and embroidery threads. The company also makes tailored linens for hotels, riads and spas. The Sidi Ghanem business contact is on the first floor of no. 317."
       ],
-      "detailsAr": "يتخصص المتجر في بياضات الأسرّة من الملاءات المسطحة والمطاطية إلى أغطية اللحف والوسائد."
+      "detailsAr": "تصمم بريتي لينج وتنتج المنسوجات المنزلية في القطعة 317 بطريق آسفي في سيدي غانم. تشمل مجموعاتها بياضات الأسرّة ومنسوجات الحمام والمسابح ولوازم الرضع والإكسسوارات المتناسقة. وتتوفر بعض الموديلات من قطن البركال بكثافة 200 خيط وساتان القطن بكثافة 300 خيط، مع تطريز يدوي أو آلي حسب المنتج. ويمكن تخصيص المقاسات والتشطيبات والألوان وخيوط التطريز حسب الطلب، بما في ذلك تجهيز الفنادق والرياضات والمنتجعات الصحية. يقع مقر التواصل بسيدي غانم في الطابق الأول من الرقم 317.",
+      "extraSources": [
+        "https://prettylinge.com/fr/",
+        "https://prettylinge.com/fr/nous-contacter",
+        "https://prettylinge.com/fr/magasins",
+        "https://prettylinge.com/fr/linge-de-lit/82-sultane-.html",
+        "https://latribunedemarrakech.com/pretty-linge-fabricant-et-createur-de-linge-de-maison-haut-de-gamme/",
+        "https://www.couleursmaroc-magazine.com/pretty-linge-intemporel-et-raffine/"
+      ],
+      "profileCheckedOn": "2026-12-26",
+      "rangeLinks": [
+        [
+          "https://prettylinge.com/fr/",
+          "Collections and products|Collections et produits|المجموعات والمنتجات"
+        ]
+      ],
+      "hours": [
+        "09:00–13:00 / 14:00–18:00",
+        "09:00–13:00 / 14:00–18:00",
+        "09:00–13:00 / 14:00–18:00",
+        "09:00–13:00 / 14:00–18:00",
+        "09:00–13:00 / 14:00–18:00",
+        "09:00–13:00",
+        "closed"
+      ]
     },
     {
       "id": "cr-alu",
