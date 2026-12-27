@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-26",
+  "asOf": "2026-12-27",
   "records": [
     {
       "id": "chabi-chic",
@@ -2775,7 +2775,7 @@
       "source": "https://www.themakersmarrakech.com/pages/appointment-contact",
       "website": "https://www.themakersmarrakech.com/pages/appointment-contact",
       "sourceType": "official",
-      "phone": "+212652951508",
+      "phone": "+212643113313",
       "coordinates": [
         -8.0466056,
         31.6714808
@@ -2792,14 +2792,24 @@
       "coordinateSourceAddress": "247 Rue Sidi Ghanem, Quartier Industrielle",
       "offers": [
         [
-          "Vêtements et chaussures",
-          "Apparel and shoes",
-          "ملابس وأحذية"
+          "Vêtements unisexes et broderie",
+          "Unisex clothing and embroidery",
+          "ملابس للجنسين وتطريز"
         ],
         [
-          "Sacs et accessoires",
-          "Bags and accessories",
-          "حقائب وإكسسوارات"
+          "Sacs, chaussures et accessoires",
+          "Bags, shoes and accessories",
+          "حقائب وأحذية وإكسسوارات"
+        ],
+        [
+          "Développement de collections avec des artisans",
+          "Collection development with artisans",
+          "تطوير تشكيلات بالتعاون مع الحرفيين"
+        ],
+        [
+          "Ateliers créatifs sur réservation",
+          "Bookable creative workshops",
+          "ورشات إبداعية بالحجز"
         ]
       ],
       "rangeLinks": [
@@ -2809,10 +2819,18 @@
         ]
       ],
       "details": [
-        "The Makers réunit vêtements, chaussures, sacs et petits accessoires de mode.",
-        "The Makers brings clothing and footwear together with bags and smaller accessories."
+        "The Makers est un studio de création et un concept store installé au 247 de la rue principale de Sidi Ghanem. La collection mêle vêtements unisexes, broderie, accessoires et pièces de maroquinerie, dans une approche de mode intemporelle. Le showroom permet de découvrir les créations et le travail des artisans. Le studio met aussi en relation designers, artisans et ateliers pour développer des collections, et organise sur réservation des ateliers créatifs, notamment de peinture décorative traditionnelle et de travail du laiton.",
+        "The Makers is a design studio and concept store at 247 Rue Sidi Ghanem. Its fashion combines unisex clothing, embroidery, accessories and leather pieces, with an emphasis on clothing that can be worn across seasons. The showroom introduces visitors to the designs and craftsmanship behind them. The studio also connects designers with local artisans and workshops to develop collections, and offers bookable creative sessions such as traditional decorative painting and brasswork."
       ],
-      "detailsAr": "يضم المتجر ملابس وأحذية وحقائب وإكسسوارات للأزياء."
+      "detailsAr": "ذا ميكرز استوديو تصميم ومتجر متخصص في الإبداعات الحرفية في رقم 247 بسيدي غانم. تجمع تشكيلاته بين الملابس المناسبة للجنسين والتطريز والإكسسوارات والقطع الجلدية، بأسلوب يناسب مختلف المواسم. يتيح المعرض اكتشاف التصاميم والعمل الحرفي وراءها. ويربط الاستوديو أيضاً المصممين بالحرفيين والورشات لتطوير تشكيلات خاصة، وينظم ورشات إبداعية بالحجز في فن الزواق وتشكيل النحاس الأصفر.",
+      "profileCheckedOn": "2026-12-27",
+      "extraSources": [
+        "https://www.themakersmarrakech.com/",
+        "https://www.themakersmarrakech.com/pages/appointment-contact",
+        "https://www.themakersmarrakech.com/pages/workshops",
+        "https://www.themakersmarrakech.com/products/brass-workshop-with-nourdine",
+        "https://www.themakersmarrakech.com/collections/workshops/products/zwaq-painting-workshop-with-toufik"
+      ]
     },
     {
       "id": "galerie-f",
@@ -3955,26 +3973,44 @@
       "placement": "mapped-point",
       "offers": [
         [
-          "Meubles de cuisine",
-          "Kitchen units",
-          "أثاث مطبخ"
+          "Caissons bas, hauts et colonnes",
+          "Base, wall and tall cabinets",
+          "هياكل خزائن سفلية وعلوية وطويلة"
         ],
         [
-          "Caissons",
-          "Cabinet carcasses",
-          "هياكل خزائن"
+          "Façades, portes et panneaux",
+          "Fronts, doors and panels",
+          "واجهات وأبواب وألواح"
         ],
         [
-          "Portes",
-          "Doors",
-          "أبواب"
+          "Cuisines intégrées et rangements",
+          "Fitted kitchens and storage",
+          "مطابخ مجهزة وحلول تخزين"
+        ],
+        [
+          "Meubles sur mesure",
+          "Custom furniture",
+          "أثاث حسب الطلب"
+        ],
+        [
+          "Conception, mesure et montage",
+          "Design, measuring and assembly",
+          "تصميم وقياس وتركيب"
         ]
       ],
       "details": [
-        "Caisson Meuble fournit les éléments de cuisine intégrée, des caissons aux portes de placard.",
-        "Caisson Meuble supplies the units that make up a fitted kitchen, including cabinet bodies and doors."
+        "Au lot 351, Caisson Meuble accompagne les projets de cuisine et de rangement, depuis la conception jusqu’au choix des éléments. L’entreprise, rattachée à Nait Tazzarine Bois SARL, propose des caissons bas, hauts et colonnes, des façades de cuisine, des portes et des composants de meubles en bois. Le showroom permet de comparer les configurations, dimensions et finitions ; l’offre comprend également des meubles sur mesure et des prestations de mesure et de montage à convenir pour chaque projet. Les clients peuvent notamment préparer un projet complet ou rechercher des composants séparés.",
+        "At lot 351, Caisson Meuble supports kitchen and storage projects from planning to component selection. Part of Nait Tazzarine Bois SARL, it supplies base, wall and tall cabinet units, kitchen fronts, doors and wooden furniture components. The showroom lets customers compare layouts, sizes and finishes. Its offer also includes custom furniture and measurement and assembly services arranged for each project. Customers can plan a complete kitchen or source individual pieces."
       ],
-      "detailsAr": "توفر الشركة مكونات المطابخ المجهزة من هياكل الخزائن إلى أبوابها."
+      "detailsAr": "تواكب كيسون موبل في القطعة 351 مشاريع المطابخ والتخزين من التصميم إلى اختيار المكونات. وهي تابعة لشركة نايت تازارين بوا، وتوفر هياكل الخزائن السفلية والعلوية والطويلة وواجهات المطابخ والأبواب ومكونات الأثاث الخشبي. يتيح المعرض مقارنة التوزيعات والأبعاد والتشطيبات، وتشمل الخدمات الأثاث حسب الطلب والقياس والتركيب وفق كل مشروع. ويمكن للزبون إعداد مطبخ متكامل أو اقتناء قطع منفصلة.",
+      "profileCheckedOn": "2026-12-27",
+      "extraSources": [
+        "https://www.caissonmeuble.com/contact/",
+        "https://www.caissonmeuble.com/qui-somme-nous/",
+        "https://www.caissonmeuble.com/le-magasin/",
+        "https://www.caissonmeuble.com/cuisine/visitez-notre-showroom/",
+        "https://www.caissonmeuble.com/cuisine/acheter/"
+      ]
     },
     {
       "id": "cote-bougie",
@@ -5636,8 +5672,8 @@
       "lot": "145",
       "street": "",
       "block": 1,
-      "source": "",
-      "sourceType": "directory",
+      "source": "https://pilpoele.ma/contact-us/",
+      "sourceType": "official",
       "website": "https://pilpoele.ma/",
       "coordinates": null,
       "locationPending": true,
@@ -5645,26 +5681,49 @@
       "email": "contact@pilpoele.ma",
       "offers": [
         [
-          "Poêles à bois",
-          "Wood stoves",
-          "مواقد حطب"
+          "Foyers fermés et inserts",
+          "Enclosed fireplaces and inserts",
+          "مدافئ مغلقة ووحدات مدمجة"
         ],
         [
-          "Cheminées",
-          "Fireplaces",
-          "مدافئ"
+          "Poêles à bois et à granulés",
+          "Wood and pellet stoves",
+          "مواقد الحطب والحبيبات"
         ],
         [
-          "Barbecues et ramonage",
-          "Barbecues and chimney sweeping",
-          "شوايات وتنظيف المداخن"
+          "Cheminées suspendues et décoratives",
+          "Suspended and decorative fireplaces",
+          "مدافئ معلقة وتزيينية"
+        ],
+        [
+          "Barbecues et braseros",
+          "Barbecues and fire pits",
+          "شوايات ومواقد خارجية"
+        ],
+        [
+          "Fumisterie, installation et entretien",
+          "Flues, installation and maintenance",
+          "قنوات الدخان والتركيب والصيانة"
+        ],
+        [
+          "Ramonage et service après-vente",
+          "Chimney sweeping and after-sales support",
+          "تنظيف المداخن وخدمة ما بعد البيع"
         ]
       ],
       "details": [
-        "Pil Poêle propose poêles à bois, cheminées et barbecues ainsi qu’un service de ramonage.",
-        "Pil Poêle supplies wood-burning stoves, fireplaces and barbecues and also offers chimney sweeping."
+        "Pil’Poêle reçoit ses clients au showroom de Sidi Ghanem, au 145 rue principale. L’entreprise distribue des équipements de chauffage et de cuisson extérieure : foyers fermés, inserts, poêles à bois ou à granulés, cheminées suspendues, solutions décoratives et barbecues. Elle accompagne les particuliers, architectes, professionnels du bâtiment et établissements touristiques dans le choix d’un appareil et de son installation. L’activité comprend aussi les conduits de fumée, l’entretien, le ramonage et le service après-vente. Les prestations sont à définir selon la configuration et les exigences techniques du projet.",
+        "Pil’Poêle welcomes customers at its 145 Rue Principale showroom in Sidi Ghanem. It distributes heating and outdoor cooking equipment: enclosed fireboxes, inserts, wood and pellet stoves, suspended fireplaces, decorative systems and barbecues. It works with homeowners, architects, building professionals and hospitality businesses to choose equipment and plan installation. Its activities also cover chimney flues, upkeep, chimney sweeping and after-sales support. The exact service depends on the project's layout and technical requirements."
       ],
-      "detailsAr": "يوفر المتجر مدافئ الحطب والمواقد والشوايات وخدمة تنظيف المداخن."
+      "detailsAr": "يستقبل بيل بوال زبائنه في معرضه برقم 145 من الشارع الرئيسي بسيدي غانم. يوزع تجهيزات التدفئة والطهي الخارجي، منها المدافئ المغلقة والوحدات المدمجة ومواقد الحطب والحبيبات والمدافئ المعلقة والحلول التزيينية والشوايات. ويواكب الأفراد والمهندسين المعماريين ومهنيي البناء والمنشآت السياحية في اختيار التجهيز والتخطيط لتركيبه. كما تشمل أنشطته قنوات الدخان والصيانة وتنظيف المداخن وخدمة ما بعد البيع. تحدد الخدمات وفق تصميم المشروع ومتطلباته التقنية.",
+      "profileCheckedOn": "2026-12-27",
+      "extraSources": [
+        "https://pilpoele.ma/contact-us/",
+        "https://pilpoele.ma/nos-produits/",
+        "https://pilpoele.ma/services/",
+        "https://pilpoele.ma/a-propos/",
+        "https://pilpoele.ma/louverture-du-magasin-de-marrakech/"
+      ]
     },
     {
       "id": "ks-event",
@@ -6621,35 +6680,62 @@
       "lot": "214",
       "street": "",
       "block": 6,
-      "source": "",
-      "sourceType": "directory",
+      "source": "https://www.oriental-legend.net/contact",
+      "sourceType": "official",
       "website": "https://www.oriental-legend.net/",
       "coordinates": null,
       "locationPending": true,
-      "phone": "+212662244490",
+      "phone": "+212767712786",
       "email": "contact@oriental-legend.net",
       "offers": [
         [
-          "Glaces",
-          "Ice cream",
-          "مثلجات"
+          "Crèmes glacées et sorbets",
+          "Ice cream and sorbets",
+          "مثلجات وسوربيه"
         ],
         [
-          "Desserts glacés",
-          "Frozen desserts",
-          "حلويات مجمدة"
+          "Saveurs inspirées du terroir marocain",
+          "Flavors inspired by Moroccan ingredients",
+          "نكهات مستوحاة من مكونات مغربية"
         ],
         [
-          "Bûches glacées de saison",
-          "Seasonal ice cream logs",
-          "كعكات مثلجة موسمية"
+          "Pâtisseries et bûches glacées",
+          "Frozen pastries and ice cream logs",
+          "حلويات وقوالب مثلجة"
+        ],
+        [
+          "Retrait à l’atelier",
+          "Workshop order collection",
+          "استلام الطلبات من الورشة"
+        ],
+        [
+          "Créations et commandes événementielles",
+          "Custom creations and event orders",
+          "ابتكارات وطلبات المناسبات"
         ]
       ],
       "details": [
-        "Oriental Legend prépare glaces et desserts glacés, dont des bûches en saison.",
-        "Oriental Legend makes ice cream and frozen desserts, with ice cream logs available seasonally."
+        "Oriental Legend dispose au 214 rue Sidi Ghanem de son atelier de fabrication de glaces. La maison prépare des crèmes glacées, des sorbets et des pâtisseries glacées en petites séries, avec des parfums classiques et des inspirations marocaines comme l’amlou, la fleur d’oranger ou le safran. L’atelier est une adresse de production et de retrait distincte des boutiques du Menara Mall et de Jemaa El Fna. Des commandes événementielles et des créations personnalisées peuvent être étudiées pour les particuliers et les professionnels de la restauration.",
+        "Oriental Legend's ice cream production workshop is at 214 Rue Sidi Ghanem. It makes small-batch ice creams, sorbets and frozen pastries, with classic flavors alongside Moroccan inspirations such as amlou, orange blossom and saffron. The workshop is a production and collection address, separate from the Menara Mall and Jemaa El Fna shops. It also considers event orders and custom creations for individuals and hospitality professionals."
       ],
-      "detailsAr": "يقدم المتجر المثلجات والحلويات المجمدة ومنها قوالب البوش المثلجة في موسمها."
+      "detailsAr": "توجد ورشة إنتاج مثلجات أوريونتال ليجند في رقم 214 بسيدي غانم. تحضر الدار المثلجات والسوربيه والحلويات المجمدة بكميات صغيرة، بنكهات كلاسيكية وأخرى مستوحاة من المغرب مثل أملو وزهر البرتقال والزعفران. هذا العنوان مخصص للإنتاج واستلام الطلبات، وهو منفصل عن متجري المنارة مول وجامع الفنا. ويمكن دراسة طلبات المناسبات والابتكارات الخاصة للأفراد ومهنيي المطاعم والفنادق.",
+      "profileCheckedOn": "2026-12-27",
+      "extraSources": [
+        "https://www.oriental-legend.net/contact",
+        "https://www.oriental-legend.net/nos-boutiques",
+        "https://www.oriental-legend.net/",
+        "https://www.oriental-legend.net/glaces",
+        "https://www.oriental-legend.net/glaces/saveurs-marocaines"
+      ],
+      "hours": [
+        "09:00–18:00",
+        "09:00–18:00",
+        "09:00–18:00",
+        "09:00–18:00",
+        "09:00–18:00",
+        "09:00–14:00",
+        "closed"
+      ]
     },
     {
       "id": "stella-h",
@@ -7767,8 +7853,8 @@
       "lot": "326",
       "street": "",
       "block": 8,
-      "source": "",
-      "sourceType": "directory",
+      "source": "https://gleenaturals.com/fr/contact-us/",
+      "sourceType": "official",
       "website": "https://gleenaturals.com/",
       "coordinates": [
         -8.0376871,
@@ -7787,26 +7873,43 @@
       "email": "info@gleenaturals.com",
       "offers": [
         [
-          "Soins de la peau",
-          "Skincare",
-          "عناية بالبشرة"
+          "Soins du visage, du corps et des cheveux",
+          "Face, body and hair care",
+          "العناية بالوجه والجسم والشعر"
         ],
         [
-          "Soins du corps",
-          "Body care",
-          "منتجات الجسم"
+          "Savon noir et rhassoul",
+          "Black soap and rhassoul",
+          "صابون بلدي وغاسول"
         ],
         [
-          "Produits de hammam",
-          "Hammam products",
-          "مستحضرات الحمام"
+          "Huiles de massage et gommages",
+          "Massage oils and exfoliants",
+          "زيوت التدليك والمقشرات"
+        ],
+        [
+          "Formats professionnels pour spas et hôtels",
+          "Professional formats for spas and hotels",
+          "أحجام مهنية للسبا والفنادق"
+        ],
+        [
+          "Formules adaptées et formation aux soins",
+          "Tailored formulas and product-use training",
+          "تركيبات ملائمة وتكوين حول العناية"
         ]
       ],
       "details": [
-        "Glee Naturals associe soins du visage et du corps aux produits pour le hammam.",
-        "Glee Naturals offers facial and body care alongside products for the hammam."
+        "Glee Naturals est la marque de soins du Laboratoire Magic Bio SARL, basée au 326 à Sidi Ghanem. Ses gammes s’articulent autour des soins du visage, du corps et des cheveux, avec une place particulière pour les rituels du hammam marocain, l’huile d’argan, le savon noir et le rhassoul. L’entreprise dispose d’un laboratoire de recherche et développement et propose également aux spas et hôtels des formats professionnels, des formules adaptées à leurs protocoles et des formations à l’utilisation des produits. Le showroom permet de découvrir les différentes familles de soins.",
+        "Glee Naturals is the skincare brand of Laboratoire Magic Bio SARL at 326 Sidi Ghanem. Its collections cover face, body and hair care, with a particular focus on Moroccan hammam rituals and ingredients such as argan oil, black soap and rhassoul. The company has a research and development laboratory and also works with spas and hotels, offering professional-sized products, formulas tailored to their treatment protocols and product-use training. Its showroom presents the different product ranges."
       ],
-      "detailsAr": "تقدم الدار منتجات العناية بالوجه والجسم ومستلزمات الحمام المغربي."
+      "detailsAr": "غلي ناتشورالز علامة للعناية تابعة لشركة مختبر ماجيك بيو، ومقرها رقم 326 بسيدي غانم. تشمل تشكيلاتها العناية بالوجه والجسم والشعر، مع اهتمام بطقوس الحمام المغربي ومكونات مثل زيت الأركان والصابون البلدي والغاسول. وتتوفر الشركة على مختبر للبحث والتطوير، كما تقدم للفنادق ومراكز السبا أحجاماً مهنية وتركيبات ملائمة لبروتوكولات العناية وتكويناً حول استعمال المنتجات. يتيح المعرض التعرف على مختلف مجموعات العناية.",
+      "profileCheckedOn": "2026-12-27",
+      "extraSources": [
+        "https://gleenaturals.com/fr/contact-us/",
+        "https://gleenaturals.com/fr/about-us/",
+        "https://gleenaturals.com/fr/boutique/",
+        "https://gleenaturals.com/fr/spa-wellness/"
+      ]
     },
     {
       "id": "verre-et-fusion",
