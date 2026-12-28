@@ -25,7 +25,7 @@ const blockIds=new Set(["scenes-de-lin","youssef-impressions","marrakech-fine-fo
 const savedNote={en:'Sign in to access your favorites on any device.',fr:'Connectez-vous pour retrouver vos favoris sur tous vos appareils.',ar:'سجّل الدخول للوصول إلى مفضلتك من أي جهاز.'}[lang];function promptSave(business,name,trigger,onSuccess){let e=new CustomEvent('sg-save-intent',{cancelable:true,detail:{business,name,trigger,onSuccess}});if(window.dispatchEvent(e)){let u={ar:'/compte/',fr:'/fr/compte/',en:'/en/account/'}[lang];location.assign(business?u+'?business='+encodeURIComponent(business)+'&action=save':u+'?view=saved')}}
 const note=document.createElement('p');note.className='bookmark-note';note.textContent=savedNote;
 $('.desk-tools').after(note);
-const chips=[...document.querySelectorAll('.sgcat')];
+const chips=[...document.querySelectorAll('.sgcat:not(.sg-worship)')];
 chips.forEach(a=>{
  a.dataset.key=a.pathname.split('/').filter(Boolean).pop();
 
@@ -38,10 +38,15 @@ const undo=button($('.desk-results'),reset,()=>clear.click(),'more');
 
 const form=$('.portal-lookup'),suggest=document.createElement('div');
 suggest.className='matches';suggest.hidden=true;form.append(suggest);
+
+const civicBase={"ar":"/mosques/","fr":"/fr/mosquees/","en":"/en/mosques/"},civicTitle={"ar":"المساجد القريبة من سيدي غانم","fr":"Mosquées près de Sidi Ghanem","en":"Mosques near Sidi Ghanem"},civicLabel={"ar":"المساجد","fr":"Mosquées","en":"Mosques"},civicPlaces=[{"id":"al-massar","names":{"ar":"مسجد المسار","fr":"Mosquée Al Massar","en":"Al Massar Mosque"},"area":{"ar":"حي المسار · طريق آسفي","fr":"Quartier Al Massar · Route de Safi","en":"Al Massar neighborhood · Route de Safi"},"aliases":"massar al massar tayssir tissir المسار"},{"id":"al-jawhar","names":{"ar":"مسجد الجوهر","fr":"Mosquée Al Jawhar","en":"Al Jawhar Mosque"},"area":{"ar":"محور تاركة – سيدي غانم","fr":"Route reliant Targa et Sidi Ghanem","en":"Road connecting Targa and Sidi Ghanem"},"aliases":"jawhar jouhar جوهر الجوهر تarga تاركة"},{"id":"al-izdihar","names":{"ar":"مسجد الازدهار","fr":"Mosquée Al Izdihar","en":"Al Izdihar Mosque"},"area":{"ar":"حي الازدهار · شرق سيدي غانم","fr":"Quartier Al Izdihar · à l’est de Sidi Ghanem","en":"Al Izdihar neighborhood · east of Sidi Ghanem"},"aliases":"izdihar imran iimran العمران الإزدهار ازدهار"},{"id":"khalid-ibn-al-walid","names":{"ar":"مسجد خالد بن الوليد","fr":"Mosquée Khalid Ibn Al Walid","en":"Khalid Ibn Al Walid Mosque"},"area":{"ar":"حي الصنوبر · شرق سيدي غانم","fr":"Lotissement Sanaoubar · à l’est de Sidi Ghanem","en":"Sanaoubar neighborhood · east of Sidi Ghanem"},"aliases":"khalid walid oualid sanaoubar sanawbar خالد الوليد صنوبر الصنوبر"}];
+function civicMatches(value){const term=key(value);if(!term)return null;const isGeneric=/(^| )(mosqu[eé]es?|mosques?|masjids?|masajid|مسجد|مساجد|المساجد|جامع|جوامع|صلاة|prayer)( |$)/u.test(term)||['mosq','mosqu','masj','مسج'].includes(term);const words=term.split(' ').filter(x=>!['mosque','mosquee','mosques','mosquees','masjid','مسجد','جامع','near','de','du','the','sidi','ghanem','سيدي','غانم'].includes(x));const specific=words.length?civicPlaces.filter(p=>words.every(w=>key(Object.values(p.names).join(' ')+' '+p.aliases).includes(w))):[];const identified=specific.length>0&&(isGeneric||term.length>=4);return isGeneric||identified?{rows:specific.length?specific:civicPlaces,hub:civicBase[lang]}:null;}
+function civicLink(name,location,href){const a=document.createElement('a');a.href=href;const h=document.createElement('h3');h.textContent=name;const small=document.createElement('small');small.textContent=location;a.append(h,small);suggest.append(a)}
 function suggestPlaces(){
  suggest.replaceChildren();
  const rows=cards.filter(row=>!row.c.hidden);
  if(!q.value.trim()||!form.contains(document.activeElement)){suggest.hidden=true;return}
+ const civic=civicMatches(q.value);if(civic){civicLink(civicTitle[lang],civicLabel[lang],civic.hub);for(const p of civic.rows.slice(0,4))civicLink(p.names[lang],p.area[lang],civic.hub+p.id+'/');suggest.hidden=false;return}
  for(const {c} of rows.slice(0,4)){
   const a=document.createElement('a');a.href=c.querySelector('a').href;
   a.append(c.querySelector('h3').cloneNode(true),c.querySelector('.sg-row-location small').cloneNode(true));suggest.append(a)
@@ -158,7 +163,7 @@ function filter(){
  sector.hidden=!current;if(current)sector.href=current.href;
  fav.innerHTML=mark+(signedIn?accountWords[0]+' ('+saved.size+')':favorites);fav.setAttribute('aria-pressed',onlySaved);
  $('#desk-clear').hidden=!q.value;clear.hidden=!(info.value||onlyMap||onlySaved||category.value||q.value);
- empty.hidden=undo.hidden=n>0;empty.textContent=onlySaved&&!saved.size?none:original;
+ empty.hidden=undo.hidden=n>0;empty.textContent=onlySaved&&!saved.size?none:original;const civic=civicMatches(q.value);if(civic&&!n){empty.hidden=false;empty.replaceChildren();const a=document.createElement('a');a.href=civic.hub;a.textContent=civicTitle[lang];empty.append(a);undo.hidden=true;}
  moreBtn.hidden=n<=limit;
  suggestPlaces();
  frame.contentWindow.postMessage({type:'district-filter',ids},location.origin)
@@ -166,7 +171,7 @@ function filter(){
 function refresh(){limit=12;filter()}
 q.oninput=category.onchange=refresh;
 $('#desk-clear').onclick=()=>{q.value='';refresh();q.focus()};
-$('.portal-lookup').onsubmit=e=>{e.preventDefault();$('#register-title').focus({preventScroll:true});$('#annuaire').scrollIntoView()};
+$('.portal-lookup').onsubmit=e=>{e.preventDefault();const civic=civicMatches(q.value);if(civic){location.assign(civic.hub);return}$('#register-title').focus({preventScroll:true});$('#annuaire').scrollIntoView()};
 window.addEventListener('storage',()=>{if(!session()){read();filter()}});window.addEventListener('sg-account-change',syncSaved);window.addEventListener('pageshow',syncSaved);
 window.addEventListener('message',e=>{if(e.origin===location.origin&&e.source===frame.contentWindow&&e.data==='district-ready')filter()});
 filter();if(session())syncSaved()
